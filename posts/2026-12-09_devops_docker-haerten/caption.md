@@ -4,4 +4,4 @@
 
 Welche Zeile fehlt bei dir noch? / Which one are you missing?
 
-#docker #homelab #selfhosted #devops #containersecurity #linux #dockercompose #sysadmin #itsecurity #opensource
+#docker #homelab #selfhosted #devops #containersecurity

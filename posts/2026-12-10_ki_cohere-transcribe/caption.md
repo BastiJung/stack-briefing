@@ -6,4 +6,4 @@ Wofür würdest du lokale Spracherkennung nutzen? / What would you use local spe
 
 📎 Quelle / Source · Cohere (Hugging Face Model Card und Docs), TechCrunch 07.12.2026
 
-#ai #künstlicheintelligenz #speechtotext #asr #opensource #huggingface #cohere #selfhosted #machinelearning #ainews #python
+#ai #künstlicheintelligenz #speechtotext #asr #opensource

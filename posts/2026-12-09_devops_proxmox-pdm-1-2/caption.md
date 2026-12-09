@@ -6,4 +6,4 @@ Nutzt du schon den PDM oder reicht dir die normale PVE-Oberfläche? / Already us
 
 📎 Quelle / Source · Proxmox Pressemitteilung / press release, 02.12.2026
 
-#proxmox #homelab #selfhosted #virtualization #devops #sysadmin #linux #opensource #ceph #debian
+#proxmox #homelab #selfhosted #virtualization #devops

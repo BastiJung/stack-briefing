@@ -6,4 +6,4 @@ Würdest du eine Fake-Mail mit deinem echten Namen erkennen? / Would you spot a 
 
 📎 Quelle / Source · Woolworths Group via BleepingComputer und eSecurity Planet, 04. bis 07.12.2026
 
-#cybersecurity #databreach #phishing #infosec #itsecurity #datenschutz #security #itnews #reels
+#cybersecurity #databreach #phishing #infosec #datenschutz

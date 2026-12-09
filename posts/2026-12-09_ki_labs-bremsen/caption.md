@@ -6,4 +6,4 @@
 
 📎 Quellen / Sources · OpenAI & Dario Amodei, Essays vom 30.11.2026
 
-#ai #künstlicheintelligenz #openai #anthropic #aisafety #machinelearning #llm #technews #ainews #itnews
+#ai #künstlicheintelligenz #openai #anthropic #aisafety
