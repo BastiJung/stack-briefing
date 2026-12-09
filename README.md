@@ -9,6 +9,9 @@ Bilder und Quellen für den Instagram-Account **@stack.briefing**: tägliche IT-
   - `caption.md`: Caption (DE + EN) mit Hashtags
   - `*_01.png …`: fertige Slides (1080×1350)
 - `tools/render.py`: erzeugt die Slides aus `spec.json`
+- `reels/<datum>_<thema>_<slug>/`: Reels mit `reel.html` (Animation), `reel.mp4` und `caption.md`
+- `tools/render_reel.py`: rendert ein Reel aus `reel.html`
+- `tools/stilcheck.py`: prüft Slides und Captions auf Gedankenstriche, Doppelpunkte und Semikolons
 - `brand/`: Profilbilder
 
 Buffer lädt die Slides über `raw.githubusercontent.com` und legt jeden Post als Entwurf an. Freigegeben wird von Hand in Buffer.

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'Inter',sans-serif;color:#e5e7eb;background:#0b0f14;
+ background-image:radial-gradient(circle at 85% 12%,#b91c1c55 0,transparent 42%),
+ radial-gradient(circle at 10% 90%,#7f1d1d33 0,transparent 40%),
+ linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);
+ background-size:auto,auto,54px 54px,54px 54px;position:relative}
+.top{position:absolute;top:150px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;
+ font-family:'DejaVu Sans Mono',monospace;font-size:30px;color:#9ca3af}
+.tag{color:#f87171;border:2px solid #f87171;padding:10px 22px;border-radius:8px;letter-spacing:3px;font-weight:bold}
+.handle{position:absolute;left:84px;bottom:330px;font-family:'DejaVu Sans Mono',monospace;font-size:30px;color:#6b7280}
+.bar{position:absolute;left:84px;right:84px;bottom:290px;height:6px;background:#ffffff14;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#f87171}
+.scene{position:absolute;left:84px;right:84px;top:330px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.mono{font-family:'DejaVu Sans Mono',monospace;color:#f87171;font-size:36px;margin-bottom:28px}
+.big{font-family:'Inter Display';font-weight:800;color:#f87171;font-size:168px;letter-spacing:-5px;line-height:1}
+.lbl{font-family:'DejaVu Sans Mono',monospace;font-size:44px;color:#9ca3af;margin-top:24px}
+h1{font-family:'Inter Display','Inter';font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-3px;color:#fff}
+h1 em,h2 em{font-style:normal;color:#f87171}
+h2{font-family:'Inter Display','Inter';font-weight:800;font-size:92px;line-height:1.05;letter-spacing:-2px;color:#fff;margin-bottom:56px}
+.sub{font-size:50px;line-height:1.35;color:#cbd5e1;margin-top:44px}
+.item{font-size:58px;line-height:1.25;color:#e5e7eb;padding:22px 0 22px 84px;position:relative;font-weight:600}
+.item::before{content:'';position:absolute;left:0;top:30px;width:46px;height:46px;border-radius:10px}
+.y .item::before{background:#f87171}
+.n .item{color:#9ca3af}
+.n .item::before{border:4px solid #4ade80;background:transparent}
+.n .item s{text-decoration-color:#4ade80;text-decoration-thickness:6px}
+.ok{color:#4ade80}
+.cursor{display:inline-block;width:34px;height:70px;background:#f87171;vertical-align:-8px;margin-left:10px}
+</style></head>
+<body>
+<div class="top"><span class="tag">SECURITY</span><span>09.12.2026</span></div>
+
+<div class="scene" id="s1">
+ <div class="mono">$ breach --size</div>
+ <div class="big" id="count">0</div>
+ <div class="lbl">Kundendatensätze</div>
+</div>
+
+<div class="scene" id="s2">
+ <h1>Woolworths <em>gehackt</em></h1>
+ <div class="sub" data-step>Australiens größte Supermarktkette hat es am 4. Dezember bekannt gemacht.</div>
+ <div class="sub" data-step>Das sind Daten von rund der Hälfte der Bevölkerung.</div>
+</div>
+
+<div class="scene y" id="s3">
+ <h2>Das war <em>drin</em></h2>
+ <div class="item" data-step>Namen</div>
+ <div class="item" data-step>Geburtsdaten</div>
+ <div class="item" data-step>Adressen</div>
+ <div class="item" data-step>E-Mail und Telefon</div>
+ <div class="item" data-step>Rewards-Kartennummern</div>
+</div>
+
+<div class="scene n" id="s4">
+ <h2>Laut Woolworths <span class="ok">nicht</span> betroffen</h2>
+ <div class="item" data-step><s>Zahlungskarten</s></div>
+ <div class="item" data-step><s>Bankdaten</s></div>
+ <div class="item" data-step><s>Passwörter</s></div>
+</div>
+
+<div class="scene" id="s5">
+ <div class="mono">// das eigentliche risiko</div>
+ <h1><em>Phishing</em>, das echt wirkt</h1>
+ <div class="sub" data-step>Mit Name, Adresse und Kartennummer sehen Fake-Mails plötzlich glaubwürdig aus.</div>
+ <div class="sub" data-step>Woolworths bestätigt, dass eine angebliche Datenprobe im Darknet aufgetaucht ist.</div>
+</div>
+
+<div class="scene" id="s6">
+ <div class="mono">$ follow @stack.briefing<span class="cursor" id="cur"></span></div>
+ <h1>Jeden Tag <em style="white-space:nowrap">IT-News</em> zum Swipen</h1>
+ <div class="sub">KI, Security, DevOps und Homelab.</div>
+</div>
+
+<div class="handle">@stack.briefing</div>
+<div class="bar"><i id="bar"></i></div>
+
+<script>
+// scene timeline (seconds)
+const S=[['s1',0,3.2],['s2',3.2,7.4],['s3',7.4,12.2],['s4',12.2,15.6],['s5',15.6,20.4],['s6',20.4,23.4]];
+const TOTAL=23.4;
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+function fmt(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+window.render=function(t){
+ document.getElementById('bar').style.width=(100*t/TOTAL)+'%';
+ for(const [id,a,b] of S){
+  const el=document.getElementById(id);
+  const lt=t-a, dur=b-a;
+  if(t<a||t>=b){el.style.opacity=0;continue}
+  const fin=ease(lt/0.35), fout=1-ease((lt-(dur-0.3))/0.3);
+  el.style.opacity=Math.min(fin,fout);
+  el.style.transform=`translateY(${(1-fin)*40}px)`;
+  const steps=[...el.querySelectorAll('[data-step]')];
+  steps.forEach((s,i)=>{
+   const st=0.45+i*(id==='s3'?0.55:id==='s4'?0.55:1.1);
+   const p=ease((lt-st)/0.3);
+   s.style.opacity=p; s.style.transform=`translateX(${(1-p)*-30}px)`;
+  });
+  if(id==='s1'){
+   const p=ease((lt-0.25)/1.7);
+   document.getElementById('count').textContent=fmt(14000000*p);
+  }
+  if(id==='s6'){document.getElementById('cur').style.opacity=(Math.floor(lt*2.5)%2)?0:1}
+ }
+};
+window.SCENES=S;window.TOTAL=TOTAL;
+render(0);
+</script>
+</body></html>
