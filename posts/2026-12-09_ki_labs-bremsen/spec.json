@@ -1,1 +1,57 @@
-{"slug": "2026-12-09_ki_labs-bremsen", "theme": "ki", "date": "09.12.2026", "sources": ["OpenAI: „People must remain in control of the future“ (30.11.2026)", "Dario Amodei: „We Must Pace the Frontier, Part 2“ (30.11.2026)", "Zusammenfassung: buildfastwithai.com, AI Weekly Recap 06.12.2026"], "slides": [{"type": "cover", "prompt": "$ ai-news --week 49", "title": "OpenAI & Anthropic treten <em>auf die Bremse</em>", "sub": "Beide Labs geben am selben Tag zu: Wir haben bewusst langsamer gemacht.", "hero": "pause"}, {"type": "points", "kicker": "// openai", "title": "Training <em>pausiert</em> – schon im September", "points": ["Training & Tests der <b>stärksten Modelle</b> wurden für Safety- und Security-Arbeit angehalten", "Vorschlag für die Branche: <b>Fähigkeits-Grenzen</b>, die sich anpassen lassen", "Vor jeder Grenze müssen Labs <b>ausreichende Schutzmaßnahmen nachweisen</b>", "OpenAI räumt ein: Die Pause hat Boden gegenüber der Konkurrenz gekostet"]}, {"type": "points", "kicker": "// anthropic", "title": "Nächstes Modell <em>verschoben</em>", "points": ["Pretraining des nächsten Frontier-Modells: <b>mind. 6 Wochen später</b>, Januar statt November", "Gründe: <b>Schutz der Modellgewichte</b> und mehr Alignment-Arbeit vorab", "Gesetzesvorschlag: <b>60–90 Tage Wartezeit</b>, bevor ein Modell beim Bau seines Nachfolgers helfen darf", "Aktuelle Claude-Modelle sind <b>nicht betroffen</b>"]}, {"type": "points", "kicker": "// was offen bleibt", "title": "Viele Fragen, <em>wenig Zahlen</em>", "points": ["Wie lange dauerte OpenAIs Pause, welche Modelle betraf sie? <b>Nicht bekannt</b>", "Konkrete Schwellenwerte? <b>Keine</b>", "Wer soll die Regeln durchsetzen? <b>Offen</b>", "Und der Rest der Branche hat in derselben Woche <b>munter weiter released</b>"]}, {"type": "outro", "title": "Echte Vorsicht oder <em>gutes PR</em>?", "sub": "Schreib deine Meinung in die Kommentare – und folge für tägliche KI-News."}]}
+{
+ "slug": "2026-12-09_ki_labs-bremsen",
+ "theme": "ki",
+ "date": "09.12.2026",
+ "sources": [
+  "OpenAI, „People must remain in control of the future“ (30.11.2026)",
+  "Dario Amodei, „We Must Pace the Frontier, Part 2“ (30.11.2026)",
+  "Zusammenfassung bei buildfastwithai.com, AI Weekly Recap 06.12.2026"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ ai-news --week 49",
+   "title": "OpenAI & Anthropic treten <em>auf die Bremse</em>",
+   "sub": "Beide Labs geben am selben Tag zu, bewusst langsamer gemacht zu haben.",
+   "hero": "pause"
+  },
+  {
+   "type": "points",
+   "kicker": "// openai",
+   "title": "Training <em>pausiert</em>, schon im September",
+   "points": [
+    "Training und Tests der <b>stärksten Modelle</b> wurden für Safety- und Security-Arbeit angehalten",
+    "Vorgeschlagen werden <b>Fähigkeits-Grenzen</b> für die ganze Branche, die sich anpassen lassen",
+    "Vor jeder Grenze müssen Labs <b>ausreichende Schutzmaßnahmen nachweisen</b>",
+    "OpenAI räumt ein, dass die Pause Boden gegenüber der Konkurrenz gekostet hat"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// anthropic",
+   "title": "Nächstes Modell <em>verschoben</em>",
+   "points": [
+    "Das Pretraining des nächsten Frontier-Modells startet <b>mindestens 6 Wochen später</b>, im Januar statt im November",
+    "Gründe sind der <b>Schutz der Modellgewichte</b> und mehr Alignment-Arbeit vorab",
+    "Vorgeschlagen werden <b>60 bis 90 Tage Wartezeit</b>, bevor ein Modell beim Bau seines Nachfolgers helfen darf",
+    "Aktuelle Claude-Modelle sind <b>nicht betroffen</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// was offen bleibt",
+   "title": "Viele Fragen, <em>wenig Zahlen</em>",
+   "points": [
+    "Wie lange OpenAIs Pause dauerte und welche Modelle sie betraf, ist <b>nicht bekannt</b>",
+    "Konkrete Schwellenwerte gibt es <b>keine</b>",
+    "Wer die Regeln durchsetzen soll, ist <b>offen</b>",
+    "Und der Rest der Branche hat in derselben Woche <b>munter weiter released</b>"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Echte Vorsicht oder <em>gutes PR</em>?",
+   "sub": "Schreib deine Meinung in die Kommentare und folge für tägliche KI-News."
+  }
+ ]
+}

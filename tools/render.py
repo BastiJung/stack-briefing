@@ -87,7 +87,7 @@ def slide_html(post, slide, idx, total):
         <div class=sub>{slide.get('sub','')}</div>"""
     elif kind == "outro":
         srcs = "<br>".join(html.escape(s) for s in post.get("sources", []))
-        src_block = f"<div class=src><b>Quellen:</b><br>{srcs}</div>" if srcs else ""
+        src_block = f"<div class=src><b>Quellen</b><br>{srcs}</div>" if srcs else ""
         body = f"""<div class=outro><div class=prompt>$ follow {HANDLE}</div>
         <h1>{slide['title']}</h1><div class=sub>{slide.get('sub','')}</div></div>{src_block}"""
     swipe = "swipe →" if idx < total else "save ✦ share"

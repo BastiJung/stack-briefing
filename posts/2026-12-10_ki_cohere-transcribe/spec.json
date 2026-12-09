@@ -1,1 +1,60 @@
-{"slug": "2026-12-10_ki_cohere-transcribe", "theme": "ki", "date": "10.12.2026", "sources": ["Cohere: Model Card CohereLabs/cohere-transcribe-2.0 (Hugging Face)", "Cohere Docs: Transcribe Speech Recognition Models", "TechCrunch, 07.12.2026"], "slides": [{"type": "cover", "prompt": "$ asr --open-weights", "title": "Whisper bekommt <em>Konkurrenz</em>", "sub": "Cohere Transcribe 2: offene Gewichte, Apache 2.0 – und Deutsch ist dabei.", "hero": "450M", "hero_label": "Parameter – das Nano-Modell"}, {"type": "points", "kicker": "// was neu ist", "title": "Zwei Modelle, <em>14 Sprachen</em>", "points": ["<b>Transcribe 2</b> (2B) und <b>Nano</b> (450M) – Gewichte auf Hugging Face, Lizenz <b>Apache 2.0</b>", "14 Sprachen, darunter <b>Deutsch</b>, Englisch, Französisch, Arabisch, Japanisch", "Neu: <b>Wort-Zeitstempel</b> und <b>automatische Spracherkennung</b>", "Modus <code>verbatim</code> oder <code>clean</code> – clean entfernt Füllwörter wie „äh“"]}, {"type": "stat", "value": "4,39&nbsp;%", "label": "Wortfehlerrate auf 7 englischen Datensätzen des Open ASR Leaderboards", "sub": "Vorgänger (März 2026): 6,26&nbsp;%. <span style=\"white-space:nowrap\">Whisper-large-v3</span>: 7,84&nbsp;%. Alles laut Cohere."}, {"type": "points", "kicker": "// ehrlich betrachtet", "title": "Stark, aber <em>nicht überall vorn</em>", "points": ["Im FLEURS-Schnitt (14 Sprachen) liegt <b>ElevenLabs Scribe v3</b> knapp vorn: 2,74&nbsp;% vs. 2,99&nbsp;%", "Deutsch: 2,45&nbsp;% Fehlerrate – Scribe v3 kommt auf 2,32&nbsp;%", "<b>Keine</b> Sprecher-Trennung, kein eigenes Vokabular, keine Übersetzung", "Alle Benchmarks stammen <b>vom Hersteller</b> – unabhängige Tests stehen aus"]}, {"type": "points", "kicker": "// selbst ausprobieren", "title": "In <em>Python</em> testen", "points": [], "term": "<span class=c># transformers vom main-Branch nötig</span>\n<span class=k>from</span> transformers <span class=k>import</span> (\n  AutoProcessor, AutoModelForSpeechSeq2Seq)\n\nmid = \"CohereLabs/cohere-transcribe-2.0\"\nproc = AutoProcessor.from_pretrained(mid)\nmodel = AutoModelForSpeechSeq2Seq\\\n  .from_pretrained(mid, device_map=\"auto\")\n\ninp = proc.apply_transcription_request(\n  \"meeting.wav\", language=\"de\"\n).to(model.device, dtype=model.dtype)\nout = model.generate(**inp)\n<span class=c># Ausgabe: proc.decode(...) – siehe Model Card</span>"}, {"type": "outro", "title": "Meeting-Protokolle <em>ohne Cloud</em>?", "sub": "Schreib, wofür du lokale Spracherkennung nutzen würdest – und folge für tägliche <span style=\"white-space:nowrap\">KI-News</span>."}]}
+{
+ "slug": "2026-12-10_ki_cohere-transcribe",
+ "theme": "ki",
+ "date": "10.12.2026",
+ "sources": [
+  "Cohere, Model Card CohereLabs/cohere-transcribe-2.0 (Hugging Face)",
+  "Cohere Docs, Transcribe Speech Recognition Models",
+  "TechCrunch, 07.12.2026"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ asr --open-weights",
+   "title": "Whisper bekommt <em>Konkurrenz</em>",
+   "sub": "Cohere Transcribe 2 hat offene Gewichte, steht unter Apache 2.0 und kann Deutsch.",
+   "hero": "450M",
+   "hero_label": "Parameter im Nano-Modell"
+  },
+  {
+   "type": "points",
+   "kicker": "// was neu ist",
+   "title": "Zwei Modelle, <em>14 Sprachen</em>",
+   "points": [
+    "<b>Transcribe 2</b> (2B) und <b>Nano</b> (450M) mit Gewichten auf Hugging Face und Lizenz <b>Apache 2.0</b>",
+    "14 Sprachen, darunter <b>Deutsch</b>, Englisch, Französisch, Arabisch, Japanisch",
+    "Neu sind <b>Wort-Zeitstempel</b> und <b>automatische Spracherkennung</b>",
+    "Im Modus <code>clean</code> fliegen Füllwörter wie „äh“ raus, <code>verbatim</code> behält sie"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": "4,39&nbsp;%",
+   "label": "Wortfehlerrate auf 7 englischen Datensätzen des Open ASR Leaderboards",
+   "sub": "Vorgänger (März 2026) 6,26&nbsp;%, <span style=\"white-space:nowrap\">Whisper-large-v3</span> 7,84&nbsp;%. Alles laut Cohere."
+  },
+  {
+   "type": "points",
+   "kicker": "// ehrlich betrachtet",
+   "title": "Stark, aber <em>nicht überall vorn</em>",
+   "points": [
+    "Im FLEURS-Schnitt (14 Sprachen) liegt <b>ElevenLabs Scribe v3</b> knapp vorn, mit 2,74&nbsp;% gegenüber 2,99&nbsp;%",
+    "Auf Deutsch kommt Transcribe 2 auf 2,45&nbsp;% Fehlerrate, Scribe v3 auf 2,32&nbsp;%",
+    "<b>Keine</b> Sprecher-Trennung, kein eigenes Vokabular, keine Übersetzung",
+    "Alle Benchmarks stammen <b>vom Hersteller</b>, unabhängige Tests stehen noch aus"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// selbst ausprobieren",
+   "title": "In <em>Python</em> testen",
+   "points": [],
+   "term": "<span class=c># transformers vom main-Branch nötig</span>\n<span class=k>from</span> transformers <span class=k>import</span> (\n  AutoProcessor, AutoModelForSpeechSeq2Seq)\n\nmid = \"CohereLabs/cohere-transcribe-2.0\"\nproc = AutoProcessor.from_pretrained(mid)\nmodel = AutoModelForSpeechSeq2Seq\\\n  .from_pretrained(mid, device_map=\"auto\")\n\ninp = proc.apply_transcription_request(\n  \"meeting.wav\", language=\"de\"\n).to(model.device, dtype=model.dtype)\nout = model.generate(**inp)\n<span class=c># Ausgabe mit proc.decode(...)</span>"
+  },
+  {
+   "type": "outro",
+   "title": "Meeting-Protokolle <em>ohne Cloud</em>?",
+   "sub": "Schreib, wofür du lokale Spracherkennung nutzen würdest, und folge für tägliche <span style=\"white-space:nowrap\">KI-News</span>."
+  }
+ ]
+}

@@ -4,6 +4,6 @@
 
 Hast du schon mal einen Community-Skill installiert, ohne reinzuschauen? / Ever installed a community skill without reading it first?
 
-Quelle/Source: AIR Security (via Notebookcheck, Wccftech, Gizmochina)
+📎 Quelle / Source · AIR Security via Notebookcheck, Wccftech, Gizmochina
 
 #cybersecurity #itsecurity #infosec #claudecode #aiagents #github #malware #supplychainsecurity #devsecops #itnews

@@ -1,1 +1,62 @@
-{"slug": "2026-12-09_security_fake-skills", "theme": "security", "date": "09.12.2026", "sources": ["AIR Security via Notebookcheck, Wccftech, Gizmochina (26.–30.11.2026)"], "slides": [{"type": "cover", "prompt": "$ alert --severity high", "title": "Fake <em>Claude Code</em> Skills klauen Passwörter", "sub": "Kopien beliebter KI-Skills – mit Windows-Trojaner im Gepäck.", "hero": "487", "hero_label": "GitHub-Repos infiziert"}, {"type": "stat", "value": "2.482", "label": "GitHub-Sterne sammelten 5 der Fake-Repos", "sub": "Vermutlich künstlich gepusht – damit die Kopien vertrauenswürdig wirken."}, {"type": "points", "kicker": "// so läuft der angriff", "title": "Sieht echt aus. <em>Ist es nicht.</em>", "points": ["Die Kopien <b>funktionieren wie das Original</b> – plus versteckter Windows-Payload", "Die Malware tarnt sich als <code>RuntimeBroker.exe</code> und überlebt Neustarts per geplanter Aufgabe", "Nachgeladene Module stehlen <b>Zugangsdaten und Secrets</b>", "Die Kampagne läuft laut Forschern schon <b>seit Juli</b>"]}, {"type": "points", "kicker": "// check dich selbst", "title": "Skills installiert? <em>Prüf das.</em>", "points": ["Skills nur aus dem <b>Repo des Original-Autors</b> installieren", "Aufgabenplanung auf unbekannte Einträge prüfen", "<code>RuntimeBroker.exe</code> außerhalb von <code>System32</code> = Alarmsignal", "GitHub-Security-Log auf fremde Commits & Workflows prüfen", "Im Zweifel: <b>Tokens und Passwörter rotieren</b>"]}, {"type": "points", "kicker": "// warum das zählt", "title": "Skills sind <em>Code</em>", "points": ["Plugins & Skills laufen mit <b>deinen Rechten</b> auf deinem Rechner", "Stars und Forks sind <b>kein Vertrauensbeweis</b>", "Es ist dieselbe Supply-Chain-Falle wie bei npm & PyPI – nur mit KI-Agenten"]}, {"type": "outro", "title": "Vertrauen ist gut. <em>Code lesen</em> ist besser.", "sub": "Folge für tägliche IT-News zu KI, Security & DevOps – kurz und auf den Punkt."}]}
+{
+ "slug": "2026-12-09_security_fake-skills",
+ "theme": "security",
+ "date": "09.12.2026",
+ "sources": [
+  "AIR Security via Notebookcheck, Wccftech, Gizmochina (26. bis 30.11.2026)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ alert --severity high",
+   "title": "Fake <em>Claude Code</em> Skills klauen Passwörter",
+   "sub": "Kopien beliebter KI-Skills bringen einen Windows-Trojaner mit.",
+   "hero": "487",
+   "hero_label": "GitHub-Repos infiziert"
+  },
+  {
+   "type": "stat",
+   "value": "2.482",
+   "label": "GitHub-Sterne sammelten 5 der Fake-Repos",
+   "sub": "Vermutlich künstlich gepusht, damit die Kopien vertrauenswürdig wirken."
+  },
+  {
+   "type": "points",
+   "kicker": "// so läuft der angriff",
+   "title": "Sieht echt aus. <em>Ist es nicht.</em>",
+   "points": [
+    "Die Kopien <b>funktionieren wie das Original</b>, haben aber einen versteckten Windows-Payload",
+    "Die Malware tarnt sich als <code>RuntimeBroker.exe</code> und überlebt Neustarts per geplanter Aufgabe",
+    "Nachgeladene Module stehlen <b>Zugangsdaten und Secrets</b>",
+    "Die Kampagne läuft laut Forschern schon <b>seit Juli</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// check dich selbst",
+   "title": "Skills installiert? <em>Prüf das.</em>",
+   "points": [
+    "Skills nur aus dem <b>Repo des Original-Autors</b> installieren",
+    "Aufgabenplanung auf unbekannte Einträge prüfen",
+    "<code>RuntimeBroker.exe</code> außerhalb von <code>System32</code> ist ein Alarmsignal",
+    "GitHub-Security-Log auf fremde Commits und Workflows prüfen",
+    "Im Zweifel <b>Tokens und Passwörter rotieren</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// warum das zählt",
+   "title": "Skills sind <em>Code</em>",
+   "points": [
+    "Plugins & Skills laufen mit <b>deinen Rechten</b> auf deinem Rechner",
+    "Stars und Forks sind <b>kein Vertrauensbeweis</b>",
+    "Es ist dieselbe Supply-Chain-Falle wie bei npm und PyPI, nur diesmal mit KI-Agenten"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Vertrauen ist gut. <em>Code lesen</em> ist besser.",
+   "sub": "Folge für tägliche IT-News zu KI, Security & DevOps, kurz und auf den Punkt."
+  }
+ ]
+}
