@@ -14,6 +14,7 @@ THEMES = {
     "ki":       {"accent": "#a78bfa", "accent2": "#6d28d9", "label": "KI / AI"},
     "security": {"accent": "#f87171", "accent2": "#b91c1c", "label": "SECURITY"},
     "devops":   {"accent": "#22d3ee", "accent2": "#0e7490", "label": "DEVOPS / HOMELAB"},
+    "vibe":     {"accent": "#34d399", "accent2": "#047857", "label": "VIBE CODING"},
 }
 
 CSS = """
