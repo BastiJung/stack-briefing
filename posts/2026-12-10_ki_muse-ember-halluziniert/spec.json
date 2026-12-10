@@ -1,0 +1,63 @@
+{
+ "slug": "2026-12-10_ki_muse-ember-halluziniert",
+ "theme": "ki",
+ "date": "10.12.2026",
+ "sources": [
+  "Artificial Analysis, Modellseiten Muse Ember 1.1 und Muse Ember 1.0 (Stand 09.12.2026)",
+  "The Neuron, Everything that happened in AI today (09.12.2026)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ llm --update muse-ember",
+   "title": "Klüger, billiger und <em>öfter erfunden</em>",
+   "sub": "Metas Muse Ember 1.1 legt in Benchmarks zu, liegt bei Wissensfragen aber häufiger daneben.",
+   "hero": "24%",
+   "hero_label": "Halluzinationsrate, vorher 17%"
+  },
+  {
+   "type": "points",
+   "kicker": "// was neu ist",
+   "title": "Mehr Punkte, <em>weniger Kosten</em>",
+   "points": [
+    "Seit 8. Dezember ersetzt <b>Muse Ember 1.1</b> die Version 1.0 vom November, nur per API und ohne offene Gewichte",
+    "Im Intelligence Index von Artificial Analysis steigt es von <b>36 auf 41 Punkte</b>",
+    "Pro Million Tokens kostet es jetzt <b>0,07&nbsp;$</b> Input und <b>0,35&nbsp;$</b> Output, vorher 0,10 und 0,50&nbsp;$",
+    "Das Kontextfenster bleibt bei <b>1 Million Tokens</b>"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": "24,2&nbsp;%",
+   "label": "Halluzinationsrate im Wissenstest <span style=\"white-space:nowrap\">AA-Omniscience</span>",
+   "sub": "Version 1.0 lag bei 17,4&nbsp;%. Die Trefferquote stieg nur von 21,1 auf 25,0&nbsp;%. Alle Werte laut Artificial Analysis."
+  },
+  {
+   "type": "points",
+   "kicker": "// das eigentliche problem",
+   "title": "Besserer Score heißt nicht <em>verlässlicher</em>",
+   "points": [
+    "Im <b>Terminal-Bench 4.1</b> springt das Modell von 41,9 auf <b>54,0&nbsp;%</b>",
+    "Eine Index-Aufgabe kostet nur noch <b>0,08&nbsp;$</b> statt 0,14&nbsp;$",
+    "Weiß das Modell etwas nicht, rät es aber <b>öfter</b>, statt das zuzugeben",
+    "Ein einzelner Gesamtscore versteckt genau diesen Rückschritt"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// für dein team",
+   "title": "Vor jedem Umstieg <em>selbst testen</em>",
+   "points": [
+    "Eigene Testfragen mit bekannter Antwort laufen lassen, nicht nur Leaderboards lesen",
+    "Fakten und Zahlen ohne Quelle als <b>ungeprüft</b> behandeln",
+    "Im Prompt ausdrücklich erlauben, dass das Modell „weiß ich nicht“ sagt",
+    "Modellversion in der API <b>fest pinnen</b>, damit ein Update nicht still dein Verhalten ändert"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Lieber schlau <em>oder ehrlich</em>?",
+   "sub": "Was zählt bei dir mehr, Benchmark-Punkte oder weniger erfundene Antworten? Folge für tägliche <span style=\"white-space:nowrap\">KI-News</span>."
+  }
+ ]
+}
