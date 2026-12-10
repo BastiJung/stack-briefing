@@ -1,6 +1,8 @@
-"""Render Instagram carousel slides (1080x1350) from a JSON post spec.
+"""Render carousel slides from a JSON post spec.
 
-Usage: python3 render.py post.json outdir/
+Usage: python3 render.py post.json outdir/ [feed|story]
+  feed  (Standard): 1080x1350 für Instagram, Dateien <slug>_01.png …
+  story: 1080x1920 für TikTok, Dateien <slug>_story_01.png …, mit Abstand für die TikTok-Bedienelemente
 """
 import json, sys, html, pathlib
 from playwright.sync_api import sync_playwright
@@ -66,9 +68,20 @@ li code { background: #ffffff14; padding: 2px 10px; border-radius: 6px; font-siz
 """
 
 
-def slide_html(post, slide, idx, total):
+STORY_CSS = """
+html, body { height: 1920px; }
+body { padding: 190px 170px 470px 84px; }
+.foot { bottom: 390px; right: 170px; }
+.src { bottom: 470px; right: 170px; }
+.term { font-size: 25px; padding: 28px 28px; }
+"""
+
+
+def slide_html(post, slide, idx, total, story=False):
     t = THEMES[post["theme"]]
     css = CSS % {"W": W, "H": H, "a": t["accent"], "a2": t["accent2"]}
+    if story:
+        css += STORY_CSS
     kind = slide["type"]
     body = ""
     if kind == "cover":
@@ -98,20 +111,22 @@ def slide_html(post, slide, idx, total):
     </body></html>"""
 
 
-def render(spec_path, outdir):
+def render(spec_path, outdir, fmt="feed"):
+    story = fmt == "story"
+    h = 1920 if story else H
     post = json.loads(pathlib.Path(spec_path).read_text())
     out = pathlib.Path(outdir); out.mkdir(parents=True, exist_ok=True)
     slides = post["slides"]
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pg = b.new_page(viewport={"width": W, "height": H})
+        pg = b.new_page(viewport={"width": W, "height": h})
         for i, s in enumerate(slides, 1):
-            pg.set_content(slide_html(post, s, i, len(slides)))
+            pg.set_content(slide_html(post, s, i, len(slides), story))
             pg.wait_for_timeout(150)
-            pg.screenshot(path=str(out / f"{post['slug']}_{i:02d}.png"))
+            pg.screenshot(path=str(out / f"{post['slug']}_{'story_' if story else ''}{i:02d}.png"))
         b.close()
     print(f"{len(slides)} slides -> {out}")
 
 
 if __name__ == "__main__":
-    render(sys.argv[1], sys.argv[2])
+    render(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "feed")
