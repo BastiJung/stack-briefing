@@ -1,0 +1,62 @@
+{
+ "slug": "2026-12-10_vibe_vibe-coding-regeln",
+ "theme": "vibe",
+ "date": "10.12.2026",
+ "sources": [
+  "Andrej Karpathy, Post auf X, 02.2025",
+  "Collins Dictionary, Word of the Year 2025"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ claude \"bau mir eine app\"",
+   "title": "Vibe Coding. <em>Aber richtig.</em>",
+   "sub": "Apps bauen, ohne selbst zu programmieren. Klappt, wenn du fünf Regeln kennst.",
+   "hero": "5",
+   "hero_label": "Regeln für Vibe Coder"
+  },
+  {
+   "type": "points",
+   "kicker": "// was ist das",
+   "title": "Programmieren <em>per Satz</em>",
+   "points": [
+    "Du beschreibst in normaler Sprache, was du willst. Die KI schreibt den Code",
+    "Den Begriff prägte Andrej Karpathy im Februar 2025, früher KI-Chef bei Tesla und Mitgründer von OpenAI",
+    "Collins kürte <b>Vibe Coding</b> zum Wort des Jahres 2025",
+    "Typische Tools sind Claude Code, Cursor, Lovable oder Replit"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// regel 01 + 02",
+   "title": "Klein anfangen. <em>Oft sichern.</em>",
+   "points": [
+    "Ein Feature pro Prompt statt der ganzen App auf einmal",
+    "Nach jedem Schritt, der funktioniert, einen <code>git commit</code> machen",
+    "Geht etwas kaputt, springst du einfach zurück statt die KI raten zu lassen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// regel 03 + 04 + 05",
+   "title": "Nicht <em>blind</em> vertrauen",
+   "points": [
+    "API-Keys und Passwörter <b>nie</b> in den Code oder ins Frontend, sondern in eine <code>.env</code>",
+    "Lass dir jeden größeren Schritt von der KI erklären, bevor du ihn übernimmst",
+    "Frag am Ende gezielt nach Sicherheitslücken und lass Tests schreiben"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// copy & paste",
+   "title": "Dein <em>Start-Prompt</em>",
+   "points": [],
+   "term": "<span class=c># erst planen, dann bauen</span>\nIch will eine kleine Web-App bauen.\nZiel ist eine Einkaufsliste,\ndie ich mit meiner WG teile.\n\nMach zuerst einen Plan mit Schritten.\nSchreib noch keinen Code.\nFrag nach, wenn etwas unklar ist.\nKeine Secrets im Code, nutze .env"
+  },
+  {
+   "type": "outro",
+   "title": "Speichern für dein <em>erstes Projekt</em>.",
+   "sub": "Folge für Tipps zu Vibe Coding, KI und DevOps."
+  }
+ ]
+}
