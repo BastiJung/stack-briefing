@@ -1,0 +1,62 @@
+{
+ "slug": "2026-12-11_security_doordash-ki-angriff",
+ "theme": "security",
+ "date": "",
+ "sources": [
+  "DoorDash Stellungnahme vom 3. Dezember 2026 via GBHackers, FireCompass und BleepingComputer"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ alert --severity high",
+   "title": "DoorDash gehackt, mit <em>KI-Tools</em>",
+   "sub": "Angreifer nutzten laut DoorDash automatisierte KI-Werkzeuge.",
+   "hero": "KI",
+   "hero_label": "als Einbruchswerkzeug"
+  },
+  {
+   "type": "stat",
+   "value": "5 Wochen",
+   "label": "wurden DoorDash-Systeme abgetastet",
+   "sub": "Zwischen 22. Oktober und 25. November, so BleepingComputer. Wann der Zugriff begann, ist offen."
+  },
+  {
+   "type": "points",
+   "kicker": "// das war drin",
+   "title": "Kontaktdaten <em>und Adressen</em>",
+   "points": [
+    "<b>Namen, E-Mail-Adressen und Telefonnummern</b> von Kunden",
+    "<b>Lieferadressen und Abgabeorte</b>",
+    "Bei einigen Fahrern auch Zahl der Lieferungen, Datum der ersten Lieferung und Prämienbeträge",
+    "Betroffen sind Nutzer in <b>USA, Kanada, Australien und Neuseeland</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// laut doordash nicht betroffen",
+   "title": "Das blieb <em>sicher</em>",
+   "points": [
+    "<b>Passwörter</b>",
+    "<b>Zahlungskarten</b>",
+    "<b>Vollständige Bankkontodaten</b>",
+    "Wie viele Menschen betroffen sind, hat DoorDash <b>nicht genannt</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// check dich selbst",
+   "title": "Nutzt du den Dienst? <em>Dann das.</em>",
+   "points": [
+    "Bei Mails und SMS zu DoorDash <b>die App selbst öffnen</b>, nicht auf Links tippen",
+    "Passwörter und Anmeldecodes <b>niemals am Telefon</b> weitergeben",
+    "Bei Zahlungsdaten und dringenden Konto-Prüfungen sofort <b>misstrauisch</b> werden",
+    "Mit Lieferadresse und Name klingen Fake-Anrufe <b>sehr echt</b>"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Angriffe laufen <em>automatisch</em>. Deine Vorsicht auch.",
+   "sub": "Folge für tägliche IT-News zu KI, Security und DevOps, kurz und auf den Punkt."
+  }
+ ]
+}

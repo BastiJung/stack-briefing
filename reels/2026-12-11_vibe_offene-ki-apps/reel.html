@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'Inter',sans-serif;color:#e5e7eb;background:#0b0f14;
+ background-image:radial-gradient(circle at 85% 12%,#04785755 0,transparent 42%),
+ radial-gradient(circle at 10% 90%,#04785733 0,transparent 40%),
+ linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);
+ background-size:auto,auto,54px 54px,54px 54px;position:relative}
+.top{position:absolute;top:150px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;
+ font-family:'DejaVu Sans Mono',monospace;font-size:30px;color:#9ca3af}
+.tag{color:#34d399;border:2px solid #34d399;padding:10px 22px;border-radius:8px;letter-spacing:3px;font-weight:bold}
+.handle{position:absolute;left:84px;bottom:330px;font-family:'DejaVu Sans Mono',monospace;font-size:30px;color:#6b7280}
+.bar{position:absolute;left:84px;right:84px;bottom:290px;height:6px;background:#ffffff14;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#34d399}
+.scene{position:absolute;left:84px;right:84px;top:330px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.mono{font-family:'DejaVu Sans Mono',monospace;color:#34d399;font-size:36px;margin-bottom:28px}
+.big{font-family:'Inter Display';font-weight:800;color:#34d399;font-size:168px;letter-spacing:-5px;line-height:1}
+.lbl{font-family:'DejaVu Sans Mono',monospace;font-size:44px;color:#9ca3af;margin-top:24px}
+h1{font-family:'Inter Display','Inter';font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-3px;color:#fff}
+h1 em,h2 em{font-style:normal;color:#34d399}
+h2{font-family:'Inter Display','Inter';font-weight:800;font-size:92px;line-height:1.05;letter-spacing:-2px;color:#fff;margin-bottom:56px}
+.sub{font-size:50px;line-height:1.35;color:#cbd5e1;margin-top:44px}
+.item{font-size:58px;line-height:1.25;color:#e5e7eb;padding:22px 0 22px 84px;position:relative;font-weight:600}
+.item::before{content:'';position:absolute;left:0;top:30px;width:46px;height:46px;border-radius:10px}
+.y .item::before{background:#34d399}
+.n .item{color:#9ca3af}
+.n .item::before{border:4px solid #4ade80;background:transparent}
+.n .item s{text-decoration-color:#4ade80;text-decoration-thickness:6px}
+.ok{color:#4ade80}
+.cursor{display:inline-block;width:34px;height:70px;background:#34d399;vertical-align:-8px;margin-left:10px}
+</style></head>
+<body>
+<div class="top"><span class="tag">VIBE CODING</span><span></span></div>
+
+<div class="scene" id="s1">
+ <div class="mono">$ vibe --exposed</div>
+ <div class="big" id="count">0</div>
+ <div class="lbl">KI-Apps mit offenen Firmendaten</div>
+</div>
+
+<div class="scene" id="s2">
+ <h1>Vibe Coding <em>ohne Schloss</em></h1>
+ <div class="sub" data-step>Forscher von RedAccess fanden rund 380.000 öffentlich erreichbare KI-Apps.</div>
+ <div class="sub" data-step>Etwa 5.000 davon enthielten sensible Firmendaten.</div>
+</div>
+
+<div class="scene y" id="s3">
+ <h2>Das lag <em>offen</em></h2>
+ <div class="item" data-step>Kundengespräche eines Schrankherstellers</div>
+ <div class="item" data-step>Interne Finanzdaten einer Bank in Brasilien</div>
+ <div class="item" data-step>Patientengespräche einer Pflegeeinrichtung</div>
+ <div class="item" data-step>Routen einer Reederei</div>
+</div>
+
+<div class="scene" id="s4">
+ <div class="mono">// warum das passiert</div>
+ <h1>Öffentlich, bis du <em>privat</em> stellst</h1>
+ <div class="sub" data-step>Bei manchen Tools sind Apps erst mal erreichbar. Privat musst du selbst einstellen.</div>
+ <div class="sub" data-step>Viele Apps wurden laut RedAccess von Suchmaschinen indexiert.</div>
+</div>
+
+<div class="scene y" id="s5">
+ <h2>Dein <em>Check</em></h2>
+ <div class="item" data-step>App auf privat stellen</div>
+ <div class="item" data-step>Login einbauen</div>
+ <div class="item" data-step>Keine echten Kundendaten zum Testen</div>
+</div>
+
+<div class="scene" id="s6">
+ <div class="mono">$ follow @stack.briefing<span class="cursor" id="cur"></span></div>
+ <h1>Jeden Tag <em style="white-space:nowrap">IT-News</em> zum Swipen</h1>
+ <div class="sub">KI, Security, DevOps und Homelab.</div>
+</div>
+
+<div class="handle">@stack.briefing</div>
+<div class="bar"><i id="bar"></i></div>
+
+<script>
+// scene timeline (seconds)
+const S=[['s1',0,3.2],['s2',3.2,8.2],['s3',8.2,13.4],['s4',13.4,18.4],['s5',18.4,22.4],['s6',22.4,25.4]];
+const TOTAL=25.4;
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+function fmt(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+window.render=function(t){
+ document.getElementById('bar').style.width=(100*t/TOTAL)+'%';
+ for(const [id,a,b] of S){
+  const el=document.getElementById(id);
+  const lt=t-a, dur=b-a;
+  if(t<a||t>=b){el.style.opacity=0;continue}
+  const fin=ease(lt/0.35), fout=1-ease((lt-(dur-0.3))/0.3);
+  el.style.opacity=Math.min(fin,fout);
+  el.style.transform=`translateY(${(1-fin)*40}px)`;
+  const steps=[...el.querySelectorAll('[data-step]')];
+  steps.forEach((s,i)=>{
+   const st=0.45+i*(id==='s3'?0.6:id==='s5'?0.6:1.3);
+   const p=ease((lt-st)/0.3);
+   s.style.opacity=p; s.style.transform=`translateX(${(1-p)*-30}px)`;
+  });
+  if(id==='s1'){
+   const p=ease((lt-0.25)/1.7);
+   document.getElementById('count').textContent=fmt(5000*p);
+  }
+  if(id==='s6'){document.getElementById('cur').style.opacity=(Math.floor(lt*2.5)%2)?0:1}
+ }
+};
+window.SCENES=S;window.TOTAL=TOTAL;
+render(0);
+</script>
+</body></html>
