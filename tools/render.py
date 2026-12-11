@@ -39,7 +39,7 @@ body {
   font-size: 26px; color: #6b7280; }
 .foot .swipe { color: %(a)s; }
 .prompt { font-family: 'DejaVu Sans Mono', monospace; color: %(a)s; font-size: 30px; margin-bottom: 26px; }
-main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }
 h1 { font-family: 'Inter Display', 'Inter'; font-weight: 800; font-size: 104px; line-height: 1.02;
   letter-spacing: -2px; color: #fff; }
 h1 em { font-style: normal; color: %(a)s; }
@@ -71,9 +71,11 @@ li code { background: #ffffff14; padding: 2px 10px; border-radius: 6px; font-siz
 
 STORY_CSS = """
 html, body { height: 1920px; }
-body { padding: 190px 170px 470px 84px; }
-.foot { bottom: 390px; right: 170px; }
-.src { bottom: 470px; right: 170px; }
+/* TikTok legt oben Statusleiste und Suchfeld über das Bild, die Kategorie muss darunter sitzen */
+body { padding: 400px 170px 430px 84px; }
+.top { margin-bottom: 10px; }
+.foot { bottom: 360px; right: 170px; }
+.src { bottom: 430px; right: 170px; }
 .term { font-size: 25px; padding: 28px 28px; }
 """
 
@@ -124,6 +126,14 @@ def render(spec_path, outdir, fmt="feed"):
         for i, s in enumerate(slides, 1):
             pg.set_content(slide_html(post, s, i, len(slides), story))
             pg.wait_for_timeout(150)
+            # Lange Slides verkleinern, bis sie in den freien Bereich passen
+            pg.evaluate("""() => {
+              const m = document.querySelector('main');
+              const room = m.getBoundingClientRect().height;
+              let z = 1;
+              const h = () => [...m.children].reduce((s, k) => s + k.getBoundingClientRect().height, 0);
+              while (h() + 60 > room && z > 0.7) { z -= 0.03; [...m.children].forEach(k => k.style.zoom = z); }
+            }""")
             pg.screenshot(path=str(out / f"{post['slug']}_{'story_' if story else ''}{i:02d}.png"))
         b.close()
     print(f"{len(slides)} slides -> {out}")
