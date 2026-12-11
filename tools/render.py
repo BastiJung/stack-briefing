@@ -108,7 +108,7 @@ def slide_html(post, slide, idx, total, story=False):
         <h1>{slide['title']}</h1><div class=sub>{slide.get('sub','')}</div></div>{src_block}"""
     swipe = "swipe →" if idx < total else "save ✦ share"
     return f"""<!DOCTYPE html><html><head><meta charset=utf-8><style>{css}</style></head><body>
-    <div class=top><span class=tag>{t['label']}</span><span>{post.get('date','') if idx == 1 else ''}</span></div>
+    <div class=top><span class=tag>{t['label']}</span><span></span></div>
     <main>{body}</main>
     <div class=foot><span>{HANDLE}</span><span>{idx}/{total}</span><span class=swipe>{swipe}</span></div>
     </body></html>"""
