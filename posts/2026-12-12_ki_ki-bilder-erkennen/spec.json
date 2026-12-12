@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-12_ki_ki-bilder-erkennen",
+ "theme": "ki",
+ "date": "",
+ "sources": [
+  "The Neuron, Everything that happened in AI today (11.12.2026)",
+  "eWeek, Googles SynthID Detector geht öffentlich (08.10.2026)",
+  "Google Blog, Making it easier to understand how content was created and edited (19.05.2026)",
+  "Google Blog, AI image verification in the Gemini app (20.11.2025)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ synthid --check bild.jpg",
+   "title": "Echtes Foto oder <em>KI-Bild</em>?",
+   "sub": "Googles Prüfwerkzeug sucht jetzt auch nach Herkunftsangaben in der Datei. So nutzt du es.",
+   "hero": "KI?",
+   "hero_label": "Echt oder generiert"
+  },
+  {
+   "type": "points",
+   "kicker": "// was neu ist",
+   "title": "Zwei Spuren, <em>ein Check</em>",
+   "points": [
+    "Der <b>SynthID Detector</b> prüft Bilder, Videos und Audio auf unsichtbare Wasserzeichen",
+    "Laut The Neuron erkennt er jetzt auch <b>Content Credentials</b>, also Herkunftsangaben in der Datei",
+    "Die Website ist seit Oktober für alle offen, bisher auf Englisch",
+    "Auch in der Gemini App kannst du ein Bild prüfen lassen"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": "180 Mrd.",
+   "label": "Bilder und Videos mit SynthID markiert",
+   "sub": "Angabe von Google zum Start der öffentlichen Website am 7. Oktober. Dazu kommt Audio mit einer Länge von 240 000 Jahren."
+  },
+  {
+   "type": "points",
+   "kicker": "// so geht's",
+   "title": "In drei Schritten <em>prüfen</em>",
+   "points": [
+    "Datei im <b>SynthID Detector</b> hochladen oder in der Gemini App fragen, ob sie mit Google KI erstellt wurde",
+    "Wird ein Wasserzeichen gefunden, war KI beteiligt",
+    "Content Credentials zeigen, ob eine Datei <b>unverändert aus der Kamera</b> stammt oder bearbeitet wurde"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// wichtig",
+   "title": "Kein Fund ist <em>kein Beweis</em>",
+   "points": [
+    "Fehlt ein Wasserzeichen, ist das <b>kein Beweis</b> für ein Foto von Menschenhand",
+    "Andere KI-Systeme setzen oft keine kompatiblen Zeichen",
+    "Ein Fund sagt nur, dass KI im Spiel war, nicht ob der Inhalt stimmt",
+    "Bei Zweifel zusätzlich Quelle, Ort und Zeitpunkt prüfen"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Woran erkennst du <em>KI-Bilder</em>?",
+   "sub": "Schreib es in die Kommentare. Speichern und folgen für mehr KI-Wissen jeden Tag."
+  }
+ ]
+}
