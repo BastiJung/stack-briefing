@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-13_security_hashicorp-terraform",
+ "theme": "security",
+ "date": "",
+ "sources": [
+  "HashiCorp Statusseite zum Vorfall in HCP Terraform (Meldung vom 9. Dezember 2026, Update vom 11. Dezember)",
+  "The Hacker News, HashiCorp Confirms HCP Terraform Breach Impacted Customers (12.12.2026)",
+  "Techzine, HashiCorp suspends cloud services following cyberattack (10.12.2026)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ terraform apply --offline",
+   "title": "Terraform Cloud nach <em>Einbruch</em> abgeschaltet",
+   "sub": "HashiCorp fand unbefugten Zugriff und legte HCP Terraform am 9. Dezember still.",
+   "hero": "OFF",
+   "hero_label": "Vollausfall bei HCP Terraform"
+  },
+  {
+   "type": "stat",
+   "value": "Vollausfall",
+   "label": "so führt HashiCorp den Vorfall auf der Statusseite",
+   "sub": "Der Dienst ist seit dem 9. Dezember ausgesetzt. Ein Termin für die Rückkehr ist nicht genannt. Stand 12. Dezember."
+  },
+  {
+   "type": "points",
+   "kicker": "// das bestätigt hashicorp",
+   "title": "Die <em>gesicherten</em> Fakten",
+   "points": [
+    "Unbefugter Zugriff in der Umgebung von <b>HCP Terraform</b>, früher Terraform Cloud",
+    "Der Dienst wurde <b>ausgesetzt</b>, auch HCP Waypoint ist betroffen",
+    "Laut Update vom 11. Dezember traf es eine <b>kleine Gruppe von Kunden</b>, sie wurden direkt benachrichtigt",
+    "Selbst betriebene Produkte wie <b>Vault, Terraform und Consul</b> sind laut HashiCorp nicht betroffen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// das ist noch offen",
+   "title": "Was noch <em>offen</em> ist",
+   "points": [
+    "Welche Daten abgerufen wurden, hat HashiCorp <b>nicht gesagt</b>",
+    "In HCP Terraform liegen laut Hacker News <b>State-Dateien, Variablen und Zugangsdaten</b>",
+    "Ob ein Zusammenhang mit den gekaperten GitHub-Bot-Konten besteht, ist <b>unbestätigt</b>",
+    "Wann der Angreifer hineinkam, ist offen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// check für teams",
+   "title": "Nutzt ihr es? <em>Dann das.</em>",
+   "points": [
+    "Zuerst prüfen, ob eine <b>direkte Nachricht von HashiCorp</b> vorliegt",
+    "Zugangsdaten in <b>Workspace-Variablen und State</b> auflisten und Cloud-Audit-Logs auf fremde Aktionen prüfen",
+    "Abhängigkeiten per <b>Lock-Datei festnageln</b> und Provider nur aus der offiziellen Registry holen",
+    "Automatische Upgrades von Terraform und Providern <b>vorerst pausieren</b>"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Wo liegen deine <em>Secrets</em>?",
+   "sub": "Schreib es in die Kommentare. Folge für tägliche IT-News zu KI, Security und DevOps, kurz und auf den Punkt."
+  }
+ ]
+}
