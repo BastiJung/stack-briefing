@@ -1,0 +1,63 @@
+{
+ "slug": "2026-12-14_ki_gemini-brille",
+ "theme": "ki",
+ "date": "",
+ "sources": [
+  "Google Blog, Intelligent eyewear is here (10.12.2026)",
+  "Digital Trends, Google's AI smart glasses are now on sale (10.12.2026)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ gemini --brille",
+   "title": "Die erste <em>Gemini Brille</em> ist da",
+   "sub": "Seit dem 10. Dezember im Verkauf. Aber nicht überall.",
+   "hero": "70+",
+   "hero_label": "Sprachen live übersetzt"
+  },
+  {
+   "type": "points",
+   "kicker": "// was neu ist",
+   "title": "Eine Brille mit <em>KI</em> eingebaut",
+   "points": [
+    "Google und Samsung haben die Brille gemeinsam entwickelt",
+    "Verkauft wird sie bei <b>Gentle Monster</b> und <b>Warby Parker</b>, online und im Laden",
+    "Du sprichst die KI einfach mit <b>Hey, Gemini</b> an",
+    "Videos nimmt die Brille in 3K oder 2K HDR auf"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// was sie kann",
+   "title": "Übersetzen, <em>navigieren</em>, telefonieren",
+   "points": [
+    "<b>Live Übersetzung</b> in mehr als 70 Sprachen über Google Translate",
+    "<b>Navigation</b> mit Google Maps, zu Fuß, mit dem Rad oder im Auto",
+    "<b>Anrufe und Musik</b>, zum Beispiel über Spotify oder YouTube Music",
+    "Gesprochene Benachrichtigungen gibt es laut Google noch als Beta"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": "395 $",
+   "label": "Einstiegspreis bei Warby Parker",
+   "sub": "Mit Korrekturgläsern 495 Dollar. Bei Gentle Monster kostet sie laut Digital Trends 449 bis 489 Dollar."
+  },
+  {
+   "type": "points",
+   "kicker": "// wichtig",
+   "title": "Bisher nur in <em>zwei Ländern</em>",
+   "points": [
+    "Der Verkauf läuft in den <b>USA</b> und in <b>Südkorea</b>",
+    "Einen Termin für Deutschland nennt Google in der Ankündigung nicht",
+    "Zum Einrichten brauchst du ein Google Konto ab 18 Jahren",
+    "Einige Funktionen gibt es nur mit einem Pixel oder Galaxy Handy"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Wer braucht so eine <em>Brille</em>?",
+   "sub": "Schick das deinem Reisefreund, der im Urlaub ständig den Übersetzer zückt. Folg @stack.briefing für mehr KI News."
+  }
+ ]
+}
