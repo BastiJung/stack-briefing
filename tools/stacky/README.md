@@ -14,14 +14,22 @@ Reels mit dem Maskottchen Stacky (kleiner Server-Roboter), Basti spricht den Tex
 
 ## Ablauf für ein neues Reel
 
+Täglich legt die Morgenaufgabe den Ordner `reels/<datum>_<thema>_<slug>/` schon fertig an, mit `skript.md` (Text zum
+Einsprechen), `scene.json`, `caption.md`, `tiktok.md`, `youtube.md`, `musik.txt` und wenn möglich `quelle.png`.
+Basti spricht `skript.md` ein, dann geht es ab Schritt 2 weiter.
+
 1. Ordner `reels/<datum>_<thema>_<slug>/` anlegen
-2. Sprachaufnahme als `voice.m4a` (oder mp4, wav) und optional `quelle.png` (Screenshot der Quelle) hineinlegen
+2. Sprachaufnahme als `voice.m4a` (aus mp4 mit `ffmpeg -i in.mp4 -vn -c:a copy voice.m4a`) und optional `quelle.png` (Screenshot der Quelle) hineinlegen
 3. `scene.json` schreiben, siehe unten
-4. Zuordnung prüfen:
+4. Aufnahme prüfen (Wortgrenzen, doppelte Durchgänge, Luftholer):
+   `python3 tools/stacky/pruefen.py reels/<ordner>/scene.json`
+   Doppelten Durchgang entfernen (den ersten, der letzte bleibt): `--cut <roh_start> <roh_start_zweiter>`
+   Luftholer stummschalten: `--mute-breaths`. Original bleibt als `voice_roh.m4a`, Änderungen stehen in `edits.json`
+5. Zuordnung prüfen:
    `python3 tools/stacky/render_stacky.py reels/<ordner>/scene.json --timing`
-5. Testbilder (Sekunden angeben):
+6. Testbilder (Sekunden angeben):
    `python3 tools/stacky/render_stacky.py reels/<ordner>/scene.json --stills 2 10 25`
-6. Rendern (ca. 20 Sekunden):
+7. Rendern (ca. 20 Sekunden):
    `python3 tools/stacky/render_stacky.py reels/<ordner>/scene.json`
    Ergebnis `reel.mp4` und `words.json` (Wort-Zeitstempel) im selben Ordner
 
@@ -60,6 +68,15 @@ Es gibt hier kein Spracherkennungsmodell. Das Skript sucht die Sprechpausen in d
 (an Kommas geteilt) per Silbenschätzung auf die Abschnitte. Innerhalb eines Abschnitts werden die Wörter nach Silben
 verteilt. Das passt gut, solange der Text fast wörtlich und mit kurzen Pausen zwischen den Sätzen gesprochen wird.
 Mit `--timing` immer erst prüfen. Wenn ein Satz falsch landet, `segments` von Hand setzen.
+
+## Skript schreiben
+
+- 40 bis 50 Sekunden gesprochen, 12 bis 16 kurze Sätze, höchstens 130 Wörter
+- Aufbau: staunen (Hook mit Suchbegriff), warnen (Problem), zeigen (Quelle oder Beispiel), denken (Erklärung),
+  sprechen (Tipp), warnen (Haken), neutral (Teilen-Aufforderung an eine benannte Person)
+- So schreiben, wie es gesprochen wird. Zahlen als Wort ("drei Kopien"), keine Abkürzungen, die anders gesprochen
+  werden. Dateinamen wie Rechnung.pdf.js zählt der Renderer automatisch mit gesprochenen Endungen
+- Karten (panel) über mehrere Sätze stehen lassen, ein Panel pro Gedanke, 2 bis 3 Einträge
 
 ## Stil
 
