@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-15_security_iis-zero-day",
+ "theme": "security",
+ "date": "",
+ "sources": [
+  "Tenable Blog, CVE-2026-105519 FAQ (10.12.2026)",
+  "SecPod, IIS Zero Day Notfall Update (11.12.2026)",
+  "Red Tiger Security, IIS Advisory (10.12.2026)"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ patch --iis",
+   "title": "Windows IIS Sicherheitslücke wird <em>aktiv angegriffen</em>",
+   "sub": "Microsoft hat am 10. Dezember außer der Reihe ein Update veröffentlicht.",
+   "hero": "0-Day",
+   "hero_label": "Zero Day im Windows IIS"
+  },
+  {
+   "type": "points",
+   "kicker": "// was los ist",
+   "title": "Ein Fehler in der <em>Zugriffskontrolle</em>",
+   "points": [
+    "Die Lücke hat die Nummer <b>CVE-2026-105519</b> und steckt im Webserver IIS von Windows",
+    "Ein Angreifer ohne Login kann über das Netzwerk <b>Zugriffsbeschränkungen umgehen</b>",
+    "Microsoft stuft sie als kritisch ein und kennt <b>aktive Angriffe</b>",
+    "Wer dahintersteckt, ist bisher nicht bekannt"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// bin ich betroffen",
+   "title": "Nicht jeder Server ist <em>dran</em>",
+   "points": [
+    "Betroffen sind IIS Anwendungen mit <b>ASP.NET Forms Authentication</b>",
+    "dazu Zugriffsbeschränkungen, die nur in der <b>Konfiguration</b> stehen",
+    "Nicht jede IIS Installation nutzt diese Kombination",
+    "Betroffen sind Windows 10, Windows 11 und Windows Server 2016 bis 2025"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": "8.1",
+   "label": "CVSS Wert, von Microsoft als kritisch eingestuft",
+   "sub": "Die US Behörde CISA nahm die Lücke am 10. Dezember in ihre Liste ausgenutzter Lücken auf. Die Frist für Behörden lief am 13. Dezember ab."
+  },
+  {
+   "type": "points",
+   "kicker": "// was du tust",
+   "title": "Update <em>und Neustart</em>",
+   "points": [
+    "Das Notfall Update vom 10. Dezember installieren, es gibt eines pro Windows Version",
+    "Erst nach dem <b>Neustart</b> ist der Server geschützt, Hotpatch Varianten brauchen keinen",
+    "Server mit Zugriff aus dem Internet zuerst patchen",
+    "Bei Verdacht auf einen Einbruch die <b>Machine Keys</b> tauschen und den Server prüfen",
+    "Eine WAF Regel in Azure hilft übergangsweise, ersetzt das Update aber nicht"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir das für den <em>nächsten Patchtag</em>",
+   "sub": "Schick das dem Kollegen, der eure Windows Server betreut. Folg @stack.briefing für mehr Security News."
+  }
+ ]
+}
