@@ -1,0 +1,143 @@
+{
+ "audio": "voice.m4a",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "sentences": [
+  {
+   "text": "Datenleck bei Sweatcoin.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Dein Passwort ist laut App sicher.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Deine E-Mail-Adresse aber nicht.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Und was bringt das Kriminellen?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Mit deiner Adresse schicken sie dir Mails, die echt wirken.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Falsche Warnung",
+    "items": [
+     "Angeblich von der App",
+     "Link zum Anmelden"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Zum Beispiel eine falsche Sicherheitswarnung im Namen der App.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Falsche Warnung",
+    "items": [
+     "Angeblich von der App",
+     "Link zum Anmelden"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Sweatcoin hat den Angriff am ersten Dezember entdeckt und gestoppt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Sweatcoin Datenleck",
+    "items": [
+     "Entdeckt am 1. Dezember",
+     "Zugriff gestoppt"
+    ]
+   }
+  },
+  {
+   "text": "Draußen sind E-Mail-Adressen, Wallet-Adressen und IP-Adressen.",
+   "pose": "denken",
+   "panel": {
+    "style": "list",
+    "title": "Das ist raus",
+    "items": [
+     "E-Mail-Adressen",
+     "Wallet-Adressen",
+     "IP-Adressen"
+    ]
+   }
+  },
+  {
+   "text": "Zahlungsdaten und Passwörter waren laut Firma nicht dabei.",
+   "pose": "denken",
+   "panel": {
+    "style": "list",
+    "title": "Das ist raus",
+    "items": [
+     "E-Mail-Adressen",
+     "Wallet-Adressen",
+     "IP-Adressen"
+    ]
+   }
+  },
+  {
+   "text": "Klick in so einer Mail auf nichts.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Bei so einer Mail",
+    "items": [
+     "Nichts anklicken",
+     "App selbst öffnen",
+     "Zwei-Faktor an"
+    ]
+   }
+  },
+  {
+   "text": "Öffne die App selbst und schalte die Zwei-Faktor-Anmeldung ein.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Bei so einer Mail",
+    "items": [
+     "Nichts anklicken",
+     "App selbst öffnen",
+     "Zwei-Faktor an"
+    ]
+   }
+  },
+  {
+   "text": "Hast du deine Recovery-Phrase weitergegeben, folge sofort der offiziellen Anleitung.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Recovery-Phrase",
+    "items": [
+     "Nie weitergeben",
+     "Anleitung befolgen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Die App fragt nie danach.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Recovery-Phrase",
+    "items": [
+     "Nie weitergeben",
+     "Anleitung befolgen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Schick das jemandem, der jeden Tag Schritte sammelt.",
+   "pose": "neutral"
+  }
+ ]
+}
