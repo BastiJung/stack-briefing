@@ -1,5 +1,5 @@
 {
- "hinweis": "Zeitlose Themen für Stacky-Reels. Sparten security, ki, alltag, devops (Homelab), tools, vibe. Die Tagesaufgabe nimmt das oberste Thema ohne Ordner aus der Sparte des Tages, trägt danach den Reel-Ordner bei ordner ein und darf neue Themen anhängen. teilen_an leer heißt, die Aufgabe legt die Zielperson selbst fest. Basti darf die Liste jederzeit umsortieren oder ergänzen.",
+ "hinweis": "Zeitlose Themen für Stacky-Reels. Sparten security, ki, alltag, devops (Homelab), tools, vibe. Die Tagesaufgabe betrachtet die ersten drei freien passenden Einträge als Kandidaten und behält Bastis Reihenfolge bei vergleichbarer Eignung bei. Nach erfolgreicher Prüfung trägt sie beim gewählten Eintrag den Reel-Ordner ein. Neue geeignete Themen darf sie anhängen. teilen_an leer heißt, die Aufgabe legt die Zielperson selbst fest.",
  "zeitlos": [
   {
    "sparte": "security",
@@ -364,6 +364,168 @@
   {
    "sparte": "tools",
    "thema": "Webseiten, die kaum jemand kennt",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Kann mein Arbeitgeber meinen Browserverlauf sehen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was weiß mein Internetanbieter über mich",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Hört mein Handy heimlich mit",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was bringt der Inkognito-Modus wirklich",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Warum bekomme ich Werbung für Dinge, über die ich gesprochen habe",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was passiert mit gelöschten Fotos",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum ist mein WLAN abends langsamer",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was passiert, wenn Google einen Tag ausfällt",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Kann man den Besitzer einer IP-Adresse herausfinden",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum sind Druckerpatronen so teuer",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Was macht eigentlich ein VPN",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Was passiert mit meinem digitalen Leben nach dem Tod",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Wie funktioniert Gesichtserkennung",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum werden Smartphones mit der Zeit langsamer",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Brauche ich wirklich einen Passwortmanager",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Wie funktioniert kontaktloses Bezahlen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was passiert, wenn der Cloud-Speicher voll ist",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Warum gibt es noch Spam-Mails",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Wie funktioniert ein QR-Code",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Warum braucht KI so viel Strom",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Was passiert mit meinen Daten bei ChatGPT",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Kann KI meinen Beruf ersetzen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Kann ich meine eigene Cloud kostenlos betreiben",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Wie überprüfe ich eine KI-Antwort",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was macht ein DevOps Engineer im Alltag",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was lernt man in der IT-Ausbildung",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Welche Windows-Funktion spart einen Klick",
    "teilen_an": "",
    "ordner": ""
   }
