@@ -48,6 +48,9 @@ SPOKEN_DIGITS = {"0": "null", "1": "eins", "2": "zwei", "3": "drei", "4": "vier"
 
 def syl(word):
     w = word.strip(".,?!:;\"'()").lower()
+    if re.fullmatch(r"[\wäöü-]+(\.[\wäöü-]+)+", w):  # Dateinamen wie rechnung.pdf.js: "Punkt" plus Endungen buchstabiert
+        head, *exts = w.split(".")
+        return syl(head) + sum(1 + (len(e) if len(e) <= 4 else syl(e)) for e in exts)
     if re.fullmatch(r"\d+", w):
         return max(2, len(w) * 2)          # Zahlen grob: zwei Silben pro Ziffer
     if re.fullmatch(r"[a-zäöü]{1,4}", w) and w.upper() == word.strip(".,?!"):

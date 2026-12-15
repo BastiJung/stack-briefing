@@ -1,0 +1,134 @@
+{
+ "audio": "voice.m4a",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "sentences": [
+  {
+   "text": "Eine Mail von der Post.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Zwei Pakete warten auf dich.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Ein Klick und alles ist geklärt.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Oder doch nicht?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Genau so fangen viele Angriffe an.",
+   "pose": "warnen",
+   "warn": true
+  },
+  {
+   "text": "Die Mail sieht echt aus, das Logo stimmt und der Ton ist freundlich.",
+   "pose": "warnen",
+   "panel": {
+    "style": "list",
+    "title": "Wirkt echt",
+    "items": [
+     "Logo stimmt",
+     "Ton ist freundlich",
+     "Absender klingt bekannt"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Eine Datei im Anhang mit doppelter Endung, zum Beispiel Rechnung.pdf.js.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung.pdf.js",
+    "items": [
+     "Sieht aus wie ein PDF",
+     "Ist ein Skript"
+    ]
+   }
+  },
+  {
+   "text": "Achte auf doppelte Dateiendungen.",
+   "pose": "denken",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung.pdf.js",
+    "items": [
+     "Sieht aus wie ein PDF",
+     "Ist ein Skript"
+    ]
+   }
+  },
+  {
+   "text": "Windows zeigt die echte Endung oft nicht an.",
+   "pose": "denken",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung.pdf.js",
+    "items": [
+     "Sieht aus wie ein PDF",
+     "Ist ein Skript"
+    ]
+   }
+  },
+  {
+   "text": "Öffne keine Anhänge, die du nicht erwartest.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Bevor du klickst",
+    "items": [
+     "Mail erwartet?",
+     "Absender selbst prüfen",
+     "Über Webseite oder App"
+    ]
+   }
+  },
+  {
+   "text": "Prüfe den Absender lieber selbst, über die Webseite oder die App.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Bevor du klickst",
+    "items": [
+     "Mail erwartet?",
+     "Absender selbst prüfen",
+     "Über Webseite oder App"
+    ]
+   }
+  },
+  {
+   "text": "Hast du den Anhang schon geöffnet, reicht Löschen oft nicht.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Anhang schon geöffnet?",
+    "items": [
+     "Löschen reicht oft nicht",
+     "Rechner neu aufsetzen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Dann lieber den Rechner neu aufsetzen lassen.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Anhang schon geöffnet?",
+    "items": [
+     "Löschen reicht oft nicht",
+     "Rechner neu aufsetzen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Schick das jemandem, der viele Rechnungen per Mail bekommt.",
+   "pose": "neutral"
+  }
+ ]
+}

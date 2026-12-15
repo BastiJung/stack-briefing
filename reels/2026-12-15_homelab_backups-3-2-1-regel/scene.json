@@ -1,0 +1,103 @@
+{
+ "audio": "voice.m4a",
+ "category": "HOMELAB",
+ "category_color": "#4ADE80",
+ "sentences": [
+  {
+   "text": "Dein Heimserver läuft seit Jahren.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Und dann stirbt die Festplatte.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Sind alle Fotos jetzt weg?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Ohne Backup ist das ein echtes Problem.",
+   "pose": "warnen",
+   "warn": true
+  },
+  {
+   "text": "Mit einem Plan ist es nur ein ärgerlicher Tag.",
+   "pose": "warnen"
+  },
+  {
+   "text": "Backup-Einstellungen auf dem Server, zum Beispiel der Backup-Plan im Unraid-Dashboard.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Backup-Plan im Unraid",
+    "items": [
+     "Was wird gesichert",
+     "Wie oft",
+     "Wohin"
+    ]
+   }
+  },
+  {
+   "text": "Dafür gibt es eine einfache Regel.",
+   "pose": "denken"
+  },
+  {
+   "text": "Drei Kopien deiner Daten, auf zwei verschiedenen Medien, eine davon außer Haus.",
+   "pose": "denken",
+   "panel": {
+    "style": "numbered",
+    "title": "Die 3-2-1-Regel",
+    "items": [
+     "3 Kopien deiner Daten",
+     "2 verschiedene Medien",
+     "1 Kopie außer Haus"
+    ]
+   }
+  },
+  {
+   "text": "Das Original auf dem Server, ein Backup auf einer externen Festplatte und eine Kopie in der Cloud oder bei Freunden.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So sieht das aus",
+    "items": [
+     "Original auf dem Server",
+     "Externe Festplatte",
+     "Cloud oder bei Freunden"
+    ]
+   }
+  },
+  {
+   "text": "Ein Backup, das du nie getestet hast, ist nur eine Hoffnung.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Backup testen",
+    "items": [
+     "Einmal im Monat",
+     "Eine Datei wiederherstellen"
+    ],
+    "note": "sonst ist es nur eine Hoffnung"
+   },
+   "warn": true
+  },
+  {
+   "text": "Stell einmal im Monat eine Datei wieder her.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Backup testen",
+    "items": [
+     "Einmal im Monat",
+     "Eine Datei wiederherstellen"
+    ],
+    "note": "sonst ist es nur eine Hoffnung"
+   },
+   "warn": true
+  },
+  {
+   "text": "Schick das an jemanden, dem seine Fotos wichtig sind.",
+   "pose": "neutral"
+  }
+ ]
+}
