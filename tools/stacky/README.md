@@ -69,6 +69,13 @@ Es gibt hier kein Spracherkennungsmodell. Das Skript sucht die Sprechpausen in d
 verteilt. Das passt gut, solange der Text fast wörtlich und mit kurzen Pausen zwischen den Sätzen gesprochen wird.
 Mit `--timing` immer erst prüfen. Wenn ein Satz falsch landet, `segments` von Hand setzen.
 
+## Cover-Titel
+
+`"cover_title": "Ist diese Mail wirklich von der Post?"` in scene.json zeigt eine große Überschrift über Stacky, solange der
+Hook läuft (bis zum ersten Satz ohne Pose staunen oder mit Karte, höchstens 8 s). So ist das Thema im Vorschaubild und im
+Profilraster sofort lesbar. Höchstens etwa 8 Wörter, eine Frage oder Auswirkung, kein Fachbegriff. In Buffer
+`thumbnailOffset: 500` setzen.
+
 ## Skript schreiben
 
 - 40 bis 50 Sekunden gesprochen, 12 bis 16 kurze Sätze, höchstens 130 Wörter

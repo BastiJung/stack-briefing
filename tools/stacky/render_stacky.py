@@ -321,6 +321,33 @@ def main():
             if ch[0]["s"] - 0.04 <= t <= ch[-1]["e"] + 0.25: best = ch
         return best
 
+    # Cover-Titel: steht gross oben, bis die erste Karte kommt (fuer Vorschaubild und Profilraster)
+    cover = sc.get("cover_title", "").strip()
+    hook_end = next((i for i, s in enumerate(sents) if i in panels or s.get("pose", "sprechen") != "staunen"), None)
+    cover_end = min(8.0, min((w["s"] for w in words if w["sent"] == hook_end), default=6.0)) if cover else 0
+    cover_srf = None
+    if cover:
+        cover_srf = cairo.ImageSurface(cairo.FORMAT_ARGB32, PW, PH); cc = cairo.Context(cover_srf)
+        acc_c = hexc(sc.get("category_color", "#22D3EE"))
+        size = 124
+        while True:
+            cc.select_font_face(FONT, 0, cairo.FONT_WEIGHT_BOLD); cc.set_font_size(size)
+            lines, cur = [], ""
+            for wd in cover.split():
+                tst = (cur + " " + wd).strip()
+                if cc.text_extents(tst)[4] <= PW - 40 or not cur: cur = tst
+                else: lines.append(cur); cur = wd
+            lines.append(cur)
+            if (len(lines) <= 3 and all(cc.text_extents(l)[4] <= PW - 40 for l in lines)) or size <= 60: break
+            size -= 6
+        lh = size * 1.12; top = (PH - lh * len(lines)) / 2 + size * 0.85
+        for i, l in enumerate(lines):
+            cc.move_to(20, top + i * lh); cc.text_path(l)
+            cc.set_source_rgb(*DARK); cc.set_line_width(18); cc.set_line_join(cairo.LINE_JOIN_ROUND); cc.stroke_preserve()
+            cc.set_source_rgb(*WHITE); cc.fill()
+        ux = 20; uy = top + (len(lines) - 1) * lh + size * 0.32
+        rrect(cc, ux, uy, min(PW - 40, 260), 16, 8); cc.set_source_rgb(*acc_c); cc.fill()
+
     LA, LB = (240, 600, 600), (320, 860, 440)
     stills = set(int(round(x * FPS)) for x in (a.stills or []))
     out = os.path.join(folder, sc.get("output", "reel.mp4"))
@@ -333,9 +360,14 @@ def main():
     for f in range(nfr):
         t = f / FPS; si = sentence_at(t); pk = si if si in panels else None
         if pk != prev: since, prev = f, pk
-        lt += ((1.0 if pk is not None else 0.0) - lt) * 0.25
+        cover_on = cover_srf is not None and t < cover_end
+        if f == 0 and cover_on: lt = 1.0
+        lt += ((1.0 if (pk is not None or cover_on) else 0.0) - lt) * 0.25
         if stills and f not in stills: continue
         cr = cairo.Context(frame); cr.set_source_surface(bg); cr.paint()
+        if cover_srf is not None and t < cover_end + 0.3 and pk is None:
+            k = 1.0 - ease((t - cover_end) / 0.3) if t > cover_end else 1.0
+            cr.save(); cr.translate(90, 230); cr.set_source_surface(cover_srf); cr.paint_with_alpha(k); cr.restore()
         if pk is not None:
             k = ease((f - since) / 8); s = 0.9 + 0.1 * k
             cr.save(); cr.translate(90 + PW / 2, 230 + PH / 2); cr.scale(s, s); cr.translate(-PW / 2, -PH / 2)

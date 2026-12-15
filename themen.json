@@ -1,29 +1,371 @@
 {
- "hinweis": "Zeitlose Themen für Stacky-Reels. Die Tagesaufgabe nimmt das oberste Thema ohne Ordner aus der passenden Sparte, trägt danach den Reel-Ordner bei ordner ein und darf neue Themen unten anhängen. Basti darf die Liste jederzeit umsortieren oder ergänzen.",
+ "hinweis": "Zeitlose Themen für Stacky-Reels. Sparten security, ki, alltag, devops (Homelab), tools, vibe. Die Tagesaufgabe nimmt das oberste Thema ohne Ordner aus der Sparte des Tages, trägt danach den Reel-Ordner bei ordner ein und darf neue Themen anhängen. teilen_an leer heißt, die Aufgabe legt die Zielperson selbst fest. Basti darf die Liste jederzeit umsortieren oder ergänzen.",
  "zeitlos": [
-  {"sparte": "security", "thema": "Fake-Paket-SMS erkennen", "teilen_an": "Eltern", "ordner": ""},
-  {"sparte": "security", "thema": "Der falsche Microsoft-Support am Telefon", "teilen_an": "Eltern und Großeltern", "ordner": ""},
-  {"sparte": "security", "thema": "QR-Code-Betrug an Parkautomaten und Ladesäulen", "teilen_an": "Autofahrer im Freundeskreis", "ordner": ""},
-  {"sparte": "security", "thema": "Warum ein Passwort-Manager sicherer ist als ein gutes Passwort", "teilen_an": "jemand, der überall dasselbe Passwort nutzt", "ordner": ""},
-  {"sparte": "security", "thema": "Zwei-Faktor-Anmeldung in zwei Minuten einrichten", "teilen_an": "Partner oder Partnerin", "ordner": ""},
-  {"sparte": "security", "thema": "WhatsApp-Betrug mit Hallo Mama, das ist meine neue Nummer", "teilen_an": "Eltern", "ordner": ""},
-  {"sparte": "security", "thema": "Den eigenen WLAN-Router in fünf Minuten absichern", "teilen_an": "WG oder Familie", "ordner": ""},
-  {"sparte": "security", "thema": "Prüfen, ob die eigene Mail in einem Datenleck steckt", "teilen_an": "alle", "ordner": ""},
-  {"sparte": "security", "thema": "Fake-Shops erkennen vor dem Bezahlen", "teilen_an": "jemand, der viel online bestellt", "ordner": ""},
-  {"sparte": "security", "thema": "Öffentliches WLAN im Café, was wirklich gefährlich ist", "teilen_an": "Pendler und Studierende", "ordner": ""},
-  {"sparte": "ki", "thema": "ChatGPT-Tricks, die kaum einer kennt", "teilen_an": "Kollegen", "ordner": ""},
-  {"sparte": "ki", "thema": "KI-Fotos und Fake-Videos erkennen", "teilen_an": "Eltern", "ordner": ""},
-  {"sparte": "ki", "thema": "Was man einem KI-Chat besser nicht erzählt", "teilen_an": "Kollegen", "ordner": ""},
-  {"sparte": "ki", "thema": "Stimmen-Klon-Betrug am Telefon und das Familien-Codewort", "teilen_an": "Eltern und Großeltern", "ordner": ""},
-  {"sparte": "ki", "thema": "Mit KI eine Bewerbung schreiben, ohne dass es nach KI klingt", "teilen_an": "jemand auf Jobsuche", "ordner": ""},
-  {"sparte": "devops", "thema": "Was ein NAS ist und wer eins braucht", "teilen_an": "jemand mit vollem Handyspeicher", "ordner": ""},
-  {"sparte": "devops", "thema": "Werbung im ganzen WLAN blocken", "teilen_an": "WG oder Familie", "ordner": ""},
-  {"sparte": "devops", "thema": "Eigene Cloud statt Google Drive und iCloud", "teilen_an": "jemand, der für Speicher bezahlt", "ordner": ""},
-  {"sparte": "devops", "thema": "Was ein Raspberry Pi alles kann", "teilen_an": "der Bastler im Freundeskreis", "ordner": ""},
-  {"sparte": "devops", "thema": "Was Docker ist, einfach erklärt", "teilen_an": "Kollegen", "ordner": ""},
-  {"sparte": "vibe", "thema": "Eine eigene App bauen ohne Programmieren", "teilen_an": "jemand mit App-Idee", "ordner": ""},
-  {"sparte": "vibe", "thema": "Was KI-Coding-Tools wirklich kosten", "teilen_an": "jemand mit App-Idee", "ordner": ""},
-  {"sparte": "vibe", "thema": "Die drei häufigsten Anfängerfehler beim Vibe Coding", "teilen_an": "Kollegen", "ordner": ""},
-  {"sparte": "vibe", "thema": "Warum der API-Key nie in den Code gehört", "teilen_an": "jemand, der gerade seine erste App baut", "ordner": ""}
+  {
+   "sparte": "security",
+   "thema": "Fake-Paket-SMS erkennen",
+   "teilen_an": "Eltern",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Der falsche Microsoft-Support am Telefon",
+   "teilen_an": "Eltern und Großeltern",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "QR-Code-Betrug an Parkautomaten und Ladesäulen",
+   "teilen_an": "Autofahrer im Freundeskreis",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Warum ein Passwort-Manager sicherer ist als ein gutes Passwort",
+   "teilen_an": "jemand, der überall dasselbe Passwort nutzt",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Zwei-Faktor-Anmeldung in zwei Minuten einrichten",
+   "teilen_an": "Partner oder Partnerin",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "WhatsApp-Betrug mit Hallo Mama, das ist meine neue Nummer",
+   "teilen_an": "Eltern",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Den eigenen WLAN-Router in fünf Minuten absichern",
+   "teilen_an": "WG oder Familie",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Prüfen, ob die eigene Mail in einem Datenleck steckt",
+   "teilen_an": "alle",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Fake-Shops erkennen vor dem Bezahlen",
+   "teilen_an": "jemand, der viel online bestellt",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Öffentliches WLAN im Café, was wirklich gefährlich ist",
+   "teilen_an": "Pendler und Studierende",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "ChatGPT-Tricks, die kaum einer kennt",
+   "teilen_an": "Kollegen",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "KI-Fotos und Fake-Videos erkennen",
+   "teilen_an": "Eltern",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Was man einem KI-Chat besser nicht erzählt",
+   "teilen_an": "Kollegen",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Stimmen-Klon-Betrug am Telefon und das Familien-Codewort",
+   "teilen_an": "Eltern und Großeltern",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Mit KI eine Bewerbung schreiben, ohne dass es nach KI klingt",
+   "teilen_an": "jemand auf Jobsuche",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Was ein NAS ist und wer eins braucht",
+   "teilen_an": "jemand mit vollem Handyspeicher",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Werbung im ganzen WLAN blocken",
+   "teilen_an": "WG oder Familie",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Eigene Cloud statt Google Drive und iCloud",
+   "teilen_an": "jemand, der für Speicher bezahlt",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Was ein Raspberry Pi alles kann",
+   "teilen_an": "der Bastler im Freundeskreis",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Was Docker ist, einfach erklärt",
+   "teilen_an": "Kollegen",
+   "ordner": ""
+  },
+  {
+   "sparte": "vibe",
+   "thema": "Eine eigene App bauen ohne Programmieren",
+   "teilen_an": "jemand mit App-Idee",
+   "ordner": ""
+  },
+  {
+   "sparte": "vibe",
+   "thema": "Was KI-Coding-Tools wirklich kosten",
+   "teilen_an": "jemand mit App-Idee",
+   "ordner": ""
+  },
+  {
+   "sparte": "vibe",
+   "thema": "Die drei häufigsten Anfängerfehler beim Vibe Coding",
+   "teilen_an": "Kollegen",
+   "ordner": ""
+  },
+  {
+   "sparte": "vibe",
+   "thema": "Warum der API-Key nie in den Code gehört",
+   "teilen_an": "jemand, der gerade seine erste App baut",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Was kann jemand mit deiner IP-Adresse anfangen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Warum du deine Handynummer nicht überall angibst",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Kann dein Arbeitgeber sehen, welche Webseiten du besuchst",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Was passiert, wenn du auf einen Phishing-Link klickst",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Wie sicher ist der Passwortmanager von Google",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Kann dich dein Smartphone wirklich abhören",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "security",
+   "thema": "Was passiert mit deinen Daten im Darknet",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "ChatGPT, Claude oder Gemini, welche KI wofür",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Fünf KI-Tools, die du kennen solltest",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Eine KI lokal auf dem eigenen PC betreiben",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Was kostet eine KI-Anfrage eigentlich",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Was ist ein KI-Agent und was kann er wirklich",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "ki",
+   "thema": "Den Alltag mit n8n automatisieren",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was passiert, wenn du eine Webseite öffnest",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum 1 TB keine 1000 angezeigten GB sind",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum dein WLAN langsam ist, obwohl das Internet schnell ist",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was dein Internetanbieter über dich weiß",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was der Inkognito-Modus wirklich bringt",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum eine Domain jedes Jahr Geld kostet",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Was passiert, wenn ein Unterseekabel reißt",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Wie das Internet weltweit funktioniert",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Der Unterschied zwischen WLAN und Internet",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "alltag",
+   "thema": "Warum kostenlose Apps kostenlos sind",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Ein alter Laptop als Homeserver",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Was ein Homeserver im Monat wirklich kostet",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Smart-Home-Geräte gehören in ein eigenes Netz",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "NAS oder Cloud, was lohnt sich langfristig",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Fünf Dienste, die du selbst hosten kannst",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "devops",
+   "thema": "Wie 20 Programme auf einem Mini-PC laufen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Fünf kostenlose Alternativen zu teurer Software",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Kostenlose Alternativen zu Microsoft 365",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Drei Browser-Erweiterungen für mehr Datenschutz",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Open-Source-Projekte, die du kennen solltest",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Windows-Tools, die den Alltag leichter machen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Was Linux kann, was Windows nicht kann",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "GitHub-Projekte, die echte Alltagsprobleme lösen",
+   "teilen_an": "",
+   "ordner": ""
+  },
+  {
+   "sparte": "tools",
+   "thema": "Webseiten, die kaum jemand kennt",
+   "teilen_an": "",
+   "ordner": ""
+  }
  ]
 }
