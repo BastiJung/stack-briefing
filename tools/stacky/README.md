@@ -72,7 +72,7 @@ Mit `--timing` immer erst prüfen. Wenn ein Satz falsch landet, `segments` von H
 ## Cover-Titel
 
 `"cover_title": "Ist diese Mail wirklich von der Post?"` in scene.json zeigt eine große Überschrift über Stacky, solange der
-Hook läuft (bis zum ersten Satz ohne Pose staunen oder mit Karte, höchstens 8 s). So ist das Thema im Vorschaubild und im
+Einstieg läuft (bis zum ersten weiteren Satz ohne Pose staunen oder mit Karte, mindestens bis Ende des ersten Satzes und 2,5 s, höchstens 8 s). So ist das Thema im Vorschaubild und im
 Profilraster sofort lesbar. Höchstens etwa 8 Wörter, eine Frage oder Auswirkung, kein Fachbegriff. In Buffer
 `thumbnailOffset: 500` setzen.
 

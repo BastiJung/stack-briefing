@@ -323,8 +323,10 @@ def main():
 
     # Cover-Titel: steht gross oben, bis die erste Karte kommt (fuer Vorschaubild und Profilraster)
     cover = sc.get("cover_title", "").strip()
-    hook_end = next((i for i, s in enumerate(sents) if i in panels or s.get("pose", "sprechen") != "staunen"), None)
-    cover_end = min(8.0, min((w["s"] for w in words if w["sent"] == hook_end), default=6.0)) if cover else 0
+    # bis zur ersten Karte oder zum ersten Satz nach dem Einstieg, mindestens bis Ende des ersten Satzes und 2,5 s
+    hook_end = next((i for i, s in enumerate(sents) if i > 0 and (i in panels or s.get("pose", "sprechen") != "staunen")), None)
+    first_end = max((w["e"] for w in words if w["sent"] == 0), default=2.5)
+    cover_end = min(8.0, max(2.5, first_end, min((w["s"] for w in words if w["sent"] == hook_end), default=6.0))) if cover else 0
     cover_srf = None
     if cover:
         cover_srf = cairo.ImageSurface(cairo.FORMAT_ARGB32, PW, PH); cc = cairo.Context(cover_srf)
