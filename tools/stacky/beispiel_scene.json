@@ -1,0 +1,169 @@
+{
+ "audio": "voice.m4a",
+ "screenshot": "quelle.png",
+ "screenshot_crop": [
+  165,
+  95,
+  1265,
+  900
+ ],
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "sentences": [
+  {
+   "text": "Du überweist 50 Euro an deinen Vermieter.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Auf dem Bildschirm sieht alles richtig aus.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Und trotzdem landet das Geld bei Betrügern.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Schuld ist eine Chrome-Erweiterung namens WalletLink.",
+   "pose": "warnen",
+   "panel": "shot",
+   "warn": true
+  },
+  {
+   "text": "Sie tauscht im Hintergrund Kontonummer und Betrag aus.",
+   "pose": "warnen",
+   "panel": "shot",
+   "warn": true
+  },
+  {
+   "text": "Du siehst davon nichts.",
+   "pose": "warnen",
+   "panel": "shot",
+   "warn": true
+  },
+  {
+   "text": "Entdeckt haben das Sicherheitsforscher von Cleafy.",
+   "pose": "zeigen",
+   "panel": "shot"
+  },
+  {
+   "text": "Betroffen sind 14 Banking-Seiten.",
+   "pose": "zeigen",
+   "panel": "shot"
+  },
+  {
+   "text": "Aber wie kommt sowas auf deinen PC?",
+   "pose": "denken"
+  },
+  {
+   "text": "Zum Beispiel über eine gefälschte Rechnung.",
+   "pose": "denken",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung_12-2026.pdf",
+    "items": [
+     "Sieht harmlos aus",
+     "Ein Klick genügt"
+    ]
+   }
+  },
+  {
+   "text": "Ein Klick darauf und die Erweiterung installiert sich selbst.",
+   "pose": "denken",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung_12-2026.pdf",
+    "items": [
+     "Sieht harmlos aus",
+     "Ein Klick genügt"
+    ]
+   }
+  },
+  {
+   "text": "Ohne dass du irgendwas bestätigen musst.",
+   "pose": "denken",
+   "panel": {
+    "style": "file",
+    "title": "Rechnung_12-2026.pdf",
+    "items": [
+     "Sieht harmlos aus",
+     "Ein Klick genügt"
+    ]
+   }
+  },
+  {
+   "text": "So schützt du dich.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Prüf vor jeder Freigabe in deiner Banking-App, wer das Geld wirklich bekommt und wie viel.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Vor jeder Freigabe prüfen",
+    "items": [
+     "Empfänger",
+     "Kontonummer",
+     "Betrag"
+    ]
+   }
+  },
+  {
+   "text": "Und schau in Chrome unter Erweiterungen nach.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Chrome Erweiterungen prüfen",
+    "items": [
+     "Alles, was du kennst, ist okay",
+     "Cloud plus Zufallszeichen?",
+     "Unbekannt heißt sofort handeln"
+    ]
+   }
+  },
+  {
+   "text": "Steht da etwas mit Cloud am Anfang, das du nicht kennst?",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Chrome Erweiterungen prüfen",
+    "items": [
+     "Alles, was du kennst, ist okay",
+     "Cloud plus Zufallszeichen?",
+     "Unbekannt heißt sofort handeln"
+    ]
+   }
+  },
+  {
+   "text": "Dann reicht Löschen nicht.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Löschen reicht nicht",
+    "items": [
+     "PC zurücksetzen",
+     "Passwörter ändern"
+    ],
+    "note": "von einem anderen Gerät aus"
+   },
+   "warn": true
+  },
+  {
+   "text": "PC zurücksetzen und Passwörter von einem anderen Gerät ändern.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Löschen reicht nicht",
+    "items": [
+     "PC zurücksetzen",
+     "Passwörter ändern"
+    ],
+    "note": "von einem anderen Gerät aus"
+   },
+   "warn": true
+  },
+  {
+   "text": "Schick das jemandem, der viel online überweist.",
+   "pose": "neutral"
+  }
+ ]
+}
