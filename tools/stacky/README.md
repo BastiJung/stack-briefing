@@ -78,9 +78,14 @@ Profilraster sofort lesbar. Höchstens etwa 8 Wörter, eine Frage oder Auswirkun
 
 ## Skript schreiben
 
-- 40 bis 50 Sekunden gesprochen, 12 bis 16 kurze Sätze, höchstens 130 Wörter
-- Aufbau: staunen (Hook mit Suchbegriff), warnen (Problem), zeigen (Quelle oder Beispiel), denken (Erklärung),
-  sprechen (Tipp), warnen (Haken), neutral (Teilen-Aufforderung an eine benannte Person)
+Die redaktionellen Regeln (Formate, Länge, Handlungsaufforderung) stehen in der Tagesaufgabe. Technisch gilt:
+
+- Länge nach Format, keine Mindestlänge und keine feste Satzzahl, höchstens 130 Wörter und etwa 60 Sekunden.
+  Richtwerte sind Humor 8 bis 15 s, Kuriosität 15 bis 25 s, Mythos 15 bis 30 s, Warnung 20 bis 35 s,
+  Nachricht 25 bis 40 s, Wissensvideo und Vergleich 25 bis 45 s, Tutorial 35 bis 60 s, Serienfolge 40 bis 60 s
+- Kein fester Aufbau. Pro Satz eine Pose nach Inhalt, staunen für den Einstieg, denken für eine Frage,
+  zeigen für Beispiel oder Quelle, sprechen für die Erklärung, warnen nur bei echter Gefahr, neutral zum Abschluss
+- Höchstens eine Handlungsaufforderung, sie darf auch fehlen
 - So schreiben, wie es gesprochen wird. Zahlen als Wort ("drei Kopien"), keine Abkürzungen, die anders gesprochen
   werden. Dateinamen wie Rechnung.pdf.js zählt der Renderer automatisch mit gesprochenen Endungen
 - Karten (panel) über mehrere Sätze stehen lassen, ein Panel pro Gedanke, 2 bis 3 Einträge
