@@ -228,6 +228,10 @@ def ease(x):
     x = max(0, min(1, x)); return 1 - (1 - x) ** 3
 
 
+# Untertitel bleiben in der Mitte, damit Instagram/TikTok-Symbole rechts und Profilbilder links nichts verdecken
+SUB_MAX_W = 720
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("scene"); ap.add_argument("--stills", nargs="*", type=float); ap.add_argument("--timing", action="store_true")
@@ -383,7 +387,7 @@ def main():
         if ch:
             cr.select_font_face(FONT, 0, cairo.FONT_WEIGHT_BOLD); size = 88; cr.set_font_size(size)
             full = " ".join(w["w"].upper().rstrip(".,") for w in ch)
-            while cr.text_extents(full)[4] > 960 and size > 50:
+            while cr.text_extents(full)[4] > SUB_MAX_W and size > 52:  # Rand frei fuer Like-Leiste und Profilbild
                 size -= 4; cr.set_font_size(size)
             cx = (W - cr.text_extents(full)[4]) / 2; sp = cr.text_extents(" ")[4]
             acc = RED if sents[si].get("warn") else CYAN
