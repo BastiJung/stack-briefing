@@ -1,0 +1,116 @@
+{
+ "audio": "voice.m4a",
+ "category": "HOMELAB",
+ "category_color": "#4ADE80",
+ "cover_title": "Kann dein alter Laptop deine Fotos sichern?",
+ "sentences": [
+  {
+   "text": "Kann dein alter Laptop deine Handyfotos sichern und Werbung blocken?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Ja, als Homelab.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das ist Teil eins der Serie Homelab von null.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Ein Homelab ist ein kleiner Computer bei dir zu Hause, der rund um die Uhr läuft.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Was ist ein Homelab",
+    "items": [
+     "Kleiner Computer zu Hause",
+     "Läuft rund um die Uhr",
+     "Übernimmt Cloud-Aufgaben"
+    ]
+   }
+  },
+  {
+   "text": "Er übernimmt Aufgaben, die sonst ein Cloud-Dienst erledigt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Was ist ein Homelab",
+    "items": [
+     "Kleiner Computer zu Hause",
+     "Läuft rund um die Uhr",
+     "Übernimmt Cloud-Aufgaben"
+    ]
+   }
+  },
+  {
+   "text": "Die kostenlose App Immich sichert zum Beispiel deine Handyfotos automatisch auf diesem Gerät.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Beispiele",
+    "items": [
+     "Immich sichert Fotos",
+     "Pi-hole blockt Werbung"
+    ],
+    "note": "beide kostenlos und Open Source"
+   }
+  },
+  {
+   "text": "Und Pi-hole blockt Werbung für alle Geräte im Netz, sogar auf dem Smart-TV.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Beispiele",
+    "items": [
+     "Immich sichert Fotos",
+     "Pi-hole blockt Werbung"
+    ],
+    "note": "beide kostenlos und Open Source"
+   }
+  },
+  {
+   "text": "Brauchst du dafür teure Hardware?",
+   "pose": "denken"
+  },
+  {
+   "text": "Nein, oft reicht ein alter Laptop, denn solche Dienste brauchen wenig Leistung.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Für den Anfang",
+    "items": [
+     "Alter Laptop reicht oft",
+     "Wenig Leistung nötig"
+    ]
+   }
+  },
+  {
+   "text": "Deine Daten liegen dann bei dir, nicht auf fremden Servern.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Deine Daten zu Hause",
+    "items": [
+     "Kein fremder Server",
+     "Backup trotzdem nötig"
+    ]
+   }
+  },
+  {
+   "text": "Ein Backup an einem zweiten Ort brauchst du trotzdem.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Deine Daten zu Hause",
+    "items": [
+     "Kein fremder Server",
+     "Backup trotzdem nötig"
+    ]
+   }
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil die passende Hardware finden willst.",
+   "pose": "neutral"
+  }
+ ]
+}

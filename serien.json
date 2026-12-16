@@ -1,4 +1,18 @@
 {
- "homelab-von-null": {"titel": "Homelab von null", "teil": 0, "folgen": []},
- "vibe-coding-von-null": {"titel": "Vibe Coding von null", "teil": 0, "folgen": []}
+ "homelab-von-null": {
+  "titel": "Homelab von null",
+  "teil": 1,
+  "folgen": [
+   {
+    "teil": 1,
+    "thema": "Was ist ein Homelab",
+    "ordner": "reels/2026-12-16_devops_was-ist-ein-homelab"
+   }
+  ]
+ },
+ "vibe-coding-von-null": {
+  "titel": "Vibe Coding von null",
+  "teil": 0,
+  "folgen": []
+ }
 }
