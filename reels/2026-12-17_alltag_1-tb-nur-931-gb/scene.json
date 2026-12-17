@@ -1,0 +1,76 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_title": "Fehlen dir wirklich 69 Gigabyte?",
+ "sentences": [
+  {
+   "text": "Du kaufst eine Festplatte mit einem Terabyte.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Und Windows zeigt dir nur neunhunderteinunddreißig Gigabyte an.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Wurdest du betrogen?",
+   "pose": "denken"
+  },
+  {
+   "text": "Nein, es wird nur unterschiedlich gerechnet.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Rechenwege",
+    "items": [
+     "Hersteller rechnet mit 1000",
+     "Windows rechnet mit 1024",
+     "Gleich viel Speicher"
+    ]
+   }
+  },
+  {
+   "text": "Der Hersteller rechnet in Tausenderschritten, ein Terabyte sind also eine Billion Byte.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Rechenwege",
+    "items": [
+     "Hersteller rechnet mit 1000",
+     "Windows rechnet mit 1024",
+     "Gleich viel Speicher"
+    ]
+   }
+  },
+  {
+   "text": "Windows rechnet in Schritten von tausendvierundzwanzig und teilt deshalb durch eine größere Zahl.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Rechenwege",
+    "items": [
+     "Hersteller rechnet mit 1000",
+     "Windows rechnet mit 1024",
+     "Gleich viel Speicher"
+    ]
+   }
+  },
+  {
+   "text": "Der Speicher ist also komplett da, er wird nur kleiner angezeigt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Zwei Rechenwege",
+    "items": [
+     "Hersteller rechnet mit 1000",
+     "Windows rechnet mit 1024",
+     "Gleich viel Speicher"
+    ]
+   }
+  },
+  {
+   "text": "Wusstest du das schon?",
+   "pose": "neutral"
+  }
+ ]
+}

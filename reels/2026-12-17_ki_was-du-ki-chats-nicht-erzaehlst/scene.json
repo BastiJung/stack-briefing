@@ -1,0 +1,107 @@
+{
+ "audio": "voice.m4a",
+ "category": "KI",
+ "category_color": "#A78BFA",
+ "cover_title": "Was du der KI besser nie erzählst",
+ "sentences": [
+  {
+   "text": "Würdest du deine Kontonummer einem Fremden diktieren?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Im KI-Chat machen das viele, ohne darüber nachzudenken.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Alles, was du eintippst, landet auf den Servern des Anbieters.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Je nach Einstellung wird es sogar genutzt, um die KI weiter zu trainieren.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Drei Dinge gehören deshalb nicht in den Chat.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Gehört nicht in den Chat",
+    "items": [
+     "Passwörter und Kontodaten",
+     "Gesundheitsdaten",
+     "Daten anderer Menschen"
+    ]
+   }
+  },
+  {
+   "text": "Passwörter und Kontodaten.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Gehört nicht in den Chat",
+    "items": [
+     "Passwörter und Kontodaten",
+     "Gesundheitsdaten",
+     "Daten anderer Menschen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Diagnosen und andere Gesundheitsdaten.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Gehört nicht in den Chat",
+    "items": [
+     "Passwörter und Kontodaten",
+     "Gesundheitsdaten",
+     "Daten anderer Menschen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Und Infos über andere Menschen, zum Beispiel über Kunden oder Kollegen.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Gehört nicht in den Chat",
+    "items": [
+     "Passwörter und Kontodaten",
+     "Gesundheitsdaten",
+     "Daten anderer Menschen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Brauchst du Hilfe bei einem Brief, ersetz Namen und Nummern einfach durch Platzhalter.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Besser so",
+    "items": [
+     "Platzhalter statt Namen",
+     "Training ausschalten"
+    ]
+   }
+  },
+  {
+   "text": "Und schalte in den Einstellungen aus, dass deine Chats zum Training genutzt werden.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Besser so",
+    "items": [
+     "Platzhalter statt Namen",
+     "Training ausschalten"
+    ]
+   }
+  },
+  {
+   "text": "Speicher dir das für deinen nächsten Chat.",
+   "pose": "neutral"
+  }
+ ]
+}

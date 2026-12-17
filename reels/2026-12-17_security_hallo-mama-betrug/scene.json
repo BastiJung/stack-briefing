@@ -1,0 +1,115 @@
+{
+ "audio": "voice.m4a",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "cover_title": "Dein Kind hat plötzlich eine neue Nummer?",
+ "sentences": [
+  {
+   "text": "Hallo Mama, mein Handy ist kaputt, das ist meine neue Nummer.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Klingt harmlos, ist aber eine der bekanntesten Betrugsmaschen auf WhatsApp.",
+   "pose": "warnen",
+   "warn": true
+  },
+  {
+   "text": "Kurz danach kommt eine Notlage.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "So läuft die Masche",
+    "items": [
+     "Neue Nummer",
+     "Plötzliche Notlage",
+     "Bitte um Überweisung"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Eine Rechnung muss dringend bezahlt werden, und das Onlinebanking geht angeblich gerade nicht.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "So läuft die Masche",
+    "items": [
+     "Neue Nummer",
+     "Plötzliche Notlage",
+     "Bitte um Überweisung"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Dahinter stecken Betrüger, die dein Kind nur spielen.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "So läuft die Masche",
+    "items": [
+     "Neue Nummer",
+     "Plötzliche Notlage",
+     "Bitte um Überweisung"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "So schützt du dich.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So schützt du dich",
+    "items": [
+     "Alte Nummer anrufen",
+     "Frage, die nur ihr kennt",
+     "Nie unter Druck zahlen"
+    ]
+   }
+  },
+  {
+   "text": "Ruf dein Kind unter der alten Nummer an.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So schützt du dich",
+    "items": [
+     "Alte Nummer anrufen",
+     "Frage, die nur ihr kennt",
+     "Nie unter Druck zahlen"
+    ]
+   }
+  },
+  {
+   "text": "Oder stell eine Frage, die nur ihr beide beantworten könnt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So schützt du dich",
+    "items": [
+     "Alte Nummer anrufen",
+     "Frage, die nur ihr kennt",
+     "Nie unter Druck zahlen"
+    ]
+   }
+  },
+  {
+   "text": "Und überweise nie Geld, nur weil eine Nachricht es eilig hat.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So schützt du dich",
+    "items": [
+     "Alte Nummer anrufen",
+     "Frage, die nur ihr kennt",
+     "Nie unter Druck zahlen"
+    ]
+   }
+  },
+  {
+   "text": "Schick das deinen Eltern, bevor die Nachricht bei ihnen ankommt.",
+   "pose": "neutral"
+  }
+ ]
+}
