@@ -1,0 +1,132 @@
+{
+ "audio": "voice.m4a",
+ "category": "VIBE CODING",
+ "category_color": "#34D399",
+ "cover_title": "Eigene App bauen, ohne programmieren zu können?",
+ "sentences": [
+  {
+   "text": "Kannst du eine eigene App bauen, ohne programmieren zu können?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Mit Vibe Coding geht das tatsächlich.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das ist Teil eins der Serie Vibe Coding von null.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Beim Vibe Coding beschreibst du in normalen Sätzen, was du willst.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So funktioniert es",
+    "items": [
+     "Du beschreibst in Sätzen",
+     "KI schreibt den Code",
+     "Du testest und änderst"
+    ]
+   }
+  },
+  {
+   "text": "Eine KI schreibt daraus den Code.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So funktioniert es",
+    "items": [
+     "Du beschreibst in Sätzen",
+     "KI schreibt den Code",
+     "Du testest und änderst"
+    ]
+   }
+  },
+  {
+   "text": "Du tippst zum Beispiel, dass du eine Seite willst, die dich an Geburtstage erinnert.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Ein Beispiel",
+    "items": [
+     "Seite für Geburtstage",
+     "KI baut sie",
+     "Du sagst, was fehlt"
+    ]
+   }
+  },
+  {
+   "text": "Die KI baut sie, du probierst sie aus und sagst, was sich ändern soll.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Ein Beispiel",
+    "items": [
+     "Seite für Geburtstage",
+     "KI baut sie",
+     "Du sagst, was fehlt"
+    ]
+   }
+  },
+  {
+   "text": "Den Begriff prägte der KI-Forscher Andrej Karpathy im Februar zweitausendfünfundzwanzig.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Woher der Begriff",
+    "items": [
+     "Begriff seit Februar 2025",
+     "Geprägt von Andrej Karpathy"
+    ]
+   }
+  },
+  {
+   "text": "Klingt zu einfach?",
+   "pose": "denken"
+  },
+  {
+   "text": "Einen Haken gibt es, denn du schaust dir den Code meist gar nicht an.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Der Haken",
+    "items": [
+     "Code bleibt ungeprüft",
+     "Gut für kleine Projekte",
+     "Riskant bei Passwörtern"
+    ]
+   }
+  },
+  {
+   "text": "Für kleine Wochenendprojekte ist das okay.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Der Haken",
+    "items": [
+     "Code bleibt ungeprüft",
+     "Gut für kleine Projekte",
+     "Riskant bei Passwörtern"
+    ]
+   }
+  },
+  {
+   "text": "Bei Apps mit Passwörtern oder Kundendaten können so Sicherheitslücken entstehen.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Der Haken",
+    "items": [
+     "Code bleibt ungeprüft",
+     "Gut für kleine Projekte",
+     "Riskant bei Passwörtern"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil das passende Einsteiger-Tool finden willst.",
+   "pose": "neutral"
+  }
+ ]
+}

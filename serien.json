@@ -12,7 +12,13 @@
  },
  "vibe-coding-von-null": {
   "titel": "Vibe Coding von null",
-  "teil": 0,
-  "folgen": []
+  "teil": 1,
+  "folgen": [
+   {
+    "teil": 1,
+    "thema": "Was ist Vibe Coding",
+    "ordner": "reels/2026-12-17_vibe_was-ist-vibe-coding"
+   }
+  ]
  }
 }
