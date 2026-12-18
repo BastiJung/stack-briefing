@@ -1,0 +1,64 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_title": "Macht dich Inkognito wirklich unsichtbar?",
+ "sentences": [
+  {
+   "text": "Macht dich der Inkognito-Modus im Internet unsichtbar?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Leider nein.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Er sorgt nur dafür, dass dein Browser danach keinen Verlauf und keine Cookies behält.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Wird nicht gespeichert",
+    "items": [
+     "Verlauf",
+     "Cookies",
+     "Formulareingaben"
+    ],
+    "note": "nach dem Schließen aller Inkognito-Fenster"
+   }
+  },
+  {
+   "text": "Die Webseiten selbst können dich trotzdem erkennen, spätestens wenn du dich einloggst.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Sieht trotzdem mit",
+    "items": [
+     "Webseiten",
+     "Arbeitgeber oder Schule",
+     "Internetanbieter"
+    ]
+   }
+  },
+  {
+   "text": "Im Firmennetz kann dein Arbeitgeber sehen, welche Seiten du aufrufst, zu Hause dein Internetanbieter.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Sieht trotzdem mit",
+    "items": [
+     "Webseiten",
+     "Arbeitgeber oder Schule",
+     "Internetanbieter"
+    ]
+   }
+  },
+  {
+   "text": "Inkognito heißt also privat am Gerät, aber nicht unsichtbar im Netz.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Schick das jemandem, der glaubt, inkognito sieht ihn keiner.",
+   "pose": "neutral"
+  }
+ ]
+}
