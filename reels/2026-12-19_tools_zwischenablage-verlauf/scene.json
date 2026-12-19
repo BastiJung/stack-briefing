@@ -1,0 +1,99 @@
+{
+ "audio": "voice.m4a",
+ "category": "TOOLS",
+ "category_color": "#60A5FA",
+ "cover_title": "Windows kann sich 25 Kopien merken",
+ "sentences": [
+  {
+   "text": "Du kopierst drei Sachen nacheinander und kannst trotzdem nur die letzte einfügen?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das muss nicht sein, denn die Zwischenablage in Windows, also der Ort, wo alles Kopierte landet, hat einen eigenen Verlauf.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Drück die Windows-Taste und gleichzeitig V.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "So geht's",
+    "items": [
+     "Windows-Taste + V",
+     "Einschalten klicken",
+     "Eintrag auswählen"
+    ]
+   }
+  },
+  {
+   "text": "Beim ersten Mal klickst du auf Einschalten.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "So geht's",
+    "items": [
+     "Windows-Taste + V",
+     "Einschalten klicken",
+     "Eintrag auswählen"
+    ]
+   }
+  },
+  {
+   "text": "Ab dann merkt sich Windows die letzten fünfundzwanzig Sachen, die du kopierst, auch Bilder.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "So geht's",
+    "items": [
+     "Windows-Taste + V",
+     "Einschalten klicken",
+     "Eintrag auswählen"
+    ]
+   }
+  },
+  {
+   "text": "Mit derselben Tastenkombination öffnest du die Liste und wählst aus, was du einfügen willst.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "So geht's",
+    "items": [
+     "Windows-Taste + V",
+     "Einschalten klicken",
+     "Eintrag auswählen"
+    ]
+   }
+  },
+  {
+   "text": "Nach einem Neustart ist die Liste leer, außer du heftest einen Eintrag an.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Gut zu wissen",
+    "items": [
+     "Neustart leert die Liste",
+     "Anheften hält Einträge",
+     "Passwörter danach löschen"
+    ]
+   }
+  },
+  {
+   "text": "Kopierte Passwörter landen übrigens auch dort, also lösch sie danach lieber wieder.",
+   "pose": "warnen",
+   "panel": {
+    "style": "list",
+    "title": "Gut zu wissen",
+    "items": [
+     "Neustart leert die Liste",
+     "Anheften hält Einträge",
+     "Passwörter danach löschen"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Speicher dir den Trick, dann hast du ihn beim nächsten Kopieren parat.",
+   "pose": "neutral"
+  }
+ ]
+}
