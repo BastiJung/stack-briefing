@@ -1,0 +1,102 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "Bankdaten auf Fake-Seite eingegeben? So reagierst du",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "sentences": [
+  {
+   "text": "Du hast dein Banking-Passwort auf einer gefälschten Seite eingetippt?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das nennt man Phishing, und jetzt heißt es ruhig bleiben, aber sofort handeln.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Ruf als Erstes den Sperr-Notruf an, eins eins sechs, eins eins sechs.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Sofort tun",
+    "items": [
+     "116 116 anrufen",
+     "Bank informieren",
+     "Passwörter ändern"
+    ],
+    "note": "Sperr-Notruf kostenlos in Deutschland"
+   }
+  },
+  {
+   "text": "Dort lässt du dein Konto und den Zugang zum Onlinebanking sperren.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Sofort tun",
+    "items": [
+     "116 116 anrufen",
+     "Bank informieren",
+     "Passwörter ändern"
+    ],
+    "note": "Sperr-Notruf kostenlos in Deutschland"
+   }
+  },
+  {
+   "text": "Danach meldest du dich bei deiner Bank, denn manchmal lassen sich Buchungen noch zurückholen.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Sofort tun",
+    "items": [
+     "116 116 anrufen",
+     "Bank informieren",
+     "Passwörter ändern"
+    ],
+    "note": "Sperr-Notruf kostenlos in Deutschland"
+   }
+  },
+  {
+   "text": "Dann änderst du das Passwort überall, wo du es benutzt hast.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Sofort tun",
+    "items": [
+     "116 116 anrufen",
+     "Bank informieren",
+     "Passwörter ändern"
+    ],
+    "note": "Sperr-Notruf kostenlos in Deutschland"
+   }
+  },
+  {
+   "text": "Lösch die Mail oder SMS nicht, denn Bank und Polizei brauchen sie.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Danach",
+    "items": [
+     "Nachricht aufheben",
+     "Anzeige erstatten"
+    ],
+    "note": "Anzeige geht auch online"
+   }
+  },
+  {
+   "text": "Und erstatte Anzeige, das geht auch online.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Danach",
+    "items": [
+     "Nachricht aufheben",
+     "Anzeige erstatten"
+    ],
+    "note": "Anzeige geht auch online"
+   }
+  },
+  {
+   "text": "Speicher dir die Reihenfolge, bevor du sie brauchst.",
+   "pose": "neutral"
+  }
+ ]
+}
