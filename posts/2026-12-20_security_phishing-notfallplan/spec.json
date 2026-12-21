@@ -12,51 +12,49 @@
   {
    "type": "cover",
    "prompt": "$ phishing --notfall",
-   "title": "Auf <em>Phishing</em> reingefallen? Dein Notfallplan",
-   "sub": "Was du tust, je nachdem, was passiert ist."
+   "title": "Phishing erwischt? <em>Dein Notfallplan.</em>",
+   "sub": "Was du jetzt tust, hängt davon ab, was du eingegeben hast.",
+   "hero": "116 116",
+   "hero_label": "Sperr-Notruf bei Bankdaten"
   },
   {
    "type": "points",
-   "kicker": "// nur geklickt",
-   "title": "Link geöffnet, <em>nichts eingegeben</em>",
+   "kicker": "// 01 nur geklickt",
+   "title": "Link offen, <em>nichts eingegeben</em>",
    "points": [
-    "Nichts eintippen, nichts herunterladen, die Seite schließen",
-    "Das Gerät vom Internet trennen, also WLAN und mobile Daten aus",
-    "Mit dem Virenscanner prüfen, das geht auch offline",
-    "Wurde eine Datei geöffnet, das Gerät <b>fachkundig bereinigen</b> lassen"
+    "Seite schließen, nichts eintippen, nichts herunterladen",
+    "<b>WLAN und mobile Daten aus</b>",
+    "Virenscanner laufen lassen, das geht auch offline"
    ]
   },
   {
    "type": "points",
-   "kicker": "// bankdaten eingegeben",
+   "kicker": "// 02 bankdaten",
    "title": "Erst <em>sperren</em>, dann reden",
    "points": [
-    "<b>116 116</b> anrufen und Konto samt Onlinebanking sperren lassen, aus dem Ausland +49 116 116",
-    "Alternativ sperrt dreimal eine falsche PIN beim Login den Zugang",
-    "Sofort die <b>Bank</b> informieren, manchmal lassen sich Buchungen zurückholen",
-    "Danach nur neue PIN und neue Passwörter nutzen"
+    "<b>116 116</b> anrufen, Konto und Onlinebanking sperren lassen",
+    "Aus dem Ausland <b>+49 116 116</b>",
+    "Dann sofort die <b>Bank</b> anrufen, manche Buchungen lassen sich zurückholen"
    ]
   },
   {
    "type": "points",
-   "kicker": "// passwort eingegeben",
-   "title": "Mail- oder <em>Shop-Konto</em> retten",
+   "kicker": "// 03 passwort",
+   "title": "Mail oder <em>Shop retten</em>",
    "points": [
-    "Sofort ein <b>neues Passwort</b> setzen, am besten von einem anderen Gerät",
+    "<b>Neues Passwort</b> setzen, am besten von einem anderen Gerät",
     "In den Einstellungen <b>alle Sitzungen beenden</b>",
-    "Prüfen, ob Einstellungen geändert oder Käufe gemacht wurden",
-    "Auch Konten ändern, die dieselbe Mail oder dasselbe Passwort nutzen"
+    "Gleiches Passwort woanders genutzt? Dort auch ändern"
    ]
   },
   {
    "type": "points",
-   "kicker": "// danach",
-   "title": "Beweise sichern, <em>Konten schützen</em>",
+   "kicker": "// 04 danach",
+   "title": "Beweise <em>sichern</em>",
    "points": [
     "Mail oder SMS <b>nicht löschen</b>, Bank und Polizei brauchen sie",
-    "<b>Anzeige</b> erstatten, online bei der Onlinewache deines Bundeslands oder vor Ort",
-    "<b>Zwei-Faktor-Anmeldung</b> einschalten, also ein zweiter Code beim Login",
-    "Nie einen Code bestätigen, nur weil jemand am Telefon darum bittet"
+    "<b>Anzeige</b> erstatten, online bei der Onlinewache",
+    "<b>Zwei-Faktor-Anmeldung</b> einschalten"
    ]
   },
   {
