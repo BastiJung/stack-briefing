@@ -2,7 +2,7 @@
 
 Ein Admin löscht nachts eine Datenbank, aus Versehen auf dem falschen Server.
 
-Nach zwei Sekunden bricht er ab, aber dreihundert Gigabyte sind schon weg.
+Nach ein, zwei Sekunden bricht er ab, aber dreihundert Gigabyte sind schon weg.
 
 Kein Problem, es gibt ja Backups.
 
