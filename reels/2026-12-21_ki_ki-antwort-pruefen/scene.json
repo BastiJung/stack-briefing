@@ -1,0 +1,124 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "Stimmt diese KI-Antwort wirklich?",
+ "category": "KI",
+ "category_color": "#A78BFA",
+ "sentences": [
+  {
+   "text": "Woran erkennst du, ob eine KI-Antwort stimmt?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Am Klang jedenfalls nicht.",
+   "pose": "denken"
+  },
+  {
+   "text": "Chatbots formulieren auch falsche Antworten so sicher, als wären sie richtig.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Halluzination",
+    "items": [
+     "Erfundene Fakten",
+     "Erfundene Quellen"
+    ],
+    "note": "klingt trotzdem sicher"
+   }
+  },
+  {
+   "text": "Das nennt man Halluzination, die KI erfindet dann Fakten oder sogar Quellen.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Halluzination",
+    "items": [
+     "Erfundene Fakten",
+     "Erfundene Quellen"
+    ],
+    "note": "klingt trotzdem sicher"
+   }
+  },
+  {
+   "text": "So prüfst du eine KI-Antwort in drei Schritten.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "KI-Antwort prüfen",
+    "items": [
+     "Nach Quellen fragen",
+     "Quelle selbst öffnen",
+     "Zweite Quelle checken"
+    ]
+   }
+  },
+  {
+   "text": "Erstens, frag nach den Quellen.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "KI-Antwort prüfen",
+    "items": [
+     "Nach Quellen fragen",
+     "Quelle selbst öffnen",
+     "Zweite Quelle checken"
+    ]
+   }
+  },
+  {
+   "text": "Zweitens, öffne die Quelle selbst und schau, ob sie das wirklich sagt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "KI-Antwort prüfen",
+    "items": [
+     "Nach Quellen fragen",
+     "Quelle selbst öffnen",
+     "Zweite Quelle checken"
+    ]
+   }
+  },
+  {
+   "text": "Findest du sie gar nicht, ist das ein Warnsignal.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "KI-Antwort prüfen",
+    "items": [
+     "Nach Quellen fragen",
+     "Quelle selbst öffnen",
+     "Zweite Quelle checken"
+    ]
+   }
+  },
+  {
+   "text": "Drittens, prüf wichtige Fakten bei einer zweiten, seriösen Quelle.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "KI-Antwort prüfen",
+    "items": [
+     "Nach Quellen fragen",
+     "Quelle selbst öffnen",
+     "Zweite Quelle checken"
+    ]
+   }
+  },
+  {
+   "text": "Und geht es um deine Gesundheit oder um viel Geld, frag lieber eine Fachperson.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Lieber Fachleute fragen",
+    "items": [
+     "Gesundheit",
+     "Viel Geld"
+    ],
+    "note": "KI ersetzt keine Beratung"
+   }
+  },
+  {
+   "text": "Schick das jemandem, der KI-Antworten einfach übernimmt.",
+   "pose": "neutral"
+  }
+ ]
+}
