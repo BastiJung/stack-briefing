@@ -286,9 +286,16 @@ def main():
                 poses[(p, st)] = cairo.ImageSurface.create_from_png(os.path.join(HERE, "poses", f"{p}_{st}.png"))
     shot = make_shot(os.path.join(folder, sc["screenshot"]), sc.get("screenshot_crop")) if sc.get("screenshot") else None
     panels = {}
+    shot_cache = {}
     for i, s in enumerate(sents):
         pn = s.get("panel")
         if pn == "shot": panels[i] = shot
+        elif isinstance(pn, dict) and "shot" in pn:
+            # weiterer Screenshot im Ordner, z. B. {"shot": "quelle2.png", "crop": [x0, y0, x1, y1]}
+            key = (pn["shot"], tuple(pn.get("crop") or ()))
+            if key not in shot_cache:
+                shot_cache[key] = make_shot(os.path.join(folder, pn["shot"]), pn.get("crop"))
+            panels[i] = shot_cache[key]
         elif isinstance(pn, dict): panels[i] = make_card(pn)
 
     bg = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(bg)

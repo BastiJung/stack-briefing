@@ -1,0 +1,68 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "Falscher Server. Alles weg.",
+ "category": "DEVOPS",
+ "category_color": "#22D3EE",
+ "screenshot": "quelle.png",
+ "screenshot_crop": [
+  0,
+  555,
+  695,
+  745
+ ],
+ "sentences": [
+  {
+   "text": "Ein Admin löscht nachts eine Datenbank, aus Versehen auf dem falschen Server.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Nach zwei Sekunden bricht er ab, aber dreihundert Gigabyte sind schon weg.",
+   "pose": "zeigen",
+   "panel": "shot"
+  },
+  {
+   "text": "Kein Problem, es gibt ja Backups.",
+   "pose": "denken"
+  },
+  {
+   "text": "Doch der Backup-Speicher war leer, denn das Backup brach wegen einer falschen Version jedes Mal ab.",
+   "pose": "warnen",
+   "panel": {
+    "shot": "quelle2.png",
+    "crop": [
+     0,
+     470,
+     695,
+     760
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Gerettet hat sie eine Kopie, die ein Kollege sechs Stunden vorher für einen Test angelegt hatte.",
+   "pose": "staunen",
+   "panel": {
+    "shot": "quelle3.png",
+    "crop": [
+     0,
+     520,
+     695,
+     720
+    ]
+   }
+  },
+  {
+   "text": "Ein Backup, das du nie zurückgespielt hast, ist kein Backup.",
+   "pose": "neutral",
+   "panel": {
+    "style": "check",
+    "title": "Backup testen",
+    "items": [
+     "Zurückspielen üben",
+     "Fehler melden lassen",
+     "Kopie außer Haus"
+    ]
+   }
+  }
+ ]
+}

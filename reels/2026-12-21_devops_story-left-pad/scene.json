@@ -1,0 +1,52 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "11 Zeilen. Tausende Projekte kaputt.",
+ "category": "DEVOPS",
+ "category_color": "#22D3EE",
+ "screenshot": "quelle.png",
+ "screenshot_crop": [
+  25,
+  100,
+  700,
+  415
+ ],
+ "sentences": [
+  {
+   "text": "Elf Zeilen Code haben zweitausendsechzehn tausende Software-Projekte lahmgelegt.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Ein Entwickler verliert einen Streit um den Namen seines Pakets.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Aus Protest löscht er alle seine Pakete, darunter eins namens left-pad.",
+   "pose": "warnen",
+   "warn": true
+  },
+  {
+   "text": "Das sind die elf Zeilen, sie füllen Text links mit Leerzeichen auf, mehr nicht.",
+   "pose": "zeigen",
+   "panel": "shot"
+  },
+  {
+   "text": "Aber große Projekte wie Babel und React hingen daran, und plötzlich ließ sich nichts mehr bauen.",
+   "pose": "warnen",
+   "panel": "shot",
+   "warn": true
+  },
+  {
+   "text": "Kleiner Code, riesige Abhängigkeit.",
+   "pose": "neutral",
+   "panel": {
+    "style": "check",
+    "title": "Lehre",
+    "items": [
+     "Abhängigkeiten kennen",
+     "Versionen festlegen",
+     "Lokaler Paket-Cache"
+    ]
+   }
+  }
+ ]
+}

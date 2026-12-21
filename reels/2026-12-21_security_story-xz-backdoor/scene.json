@@ -1,0 +1,69 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "Eine halbe Sekunde zu langsam",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "screenshot": "quelle.png",
+ "screenshot_crop": [
+  0,
+  280,
+  700,
+  660
+ ],
+ "sentences": [
+  {
+   "text": "Eine halbe Sekunde hat Linux vor einer gefährlichen Hintertür gerettet.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Ein Entwickler bei Microsoft merkt, dass sein SSH-Login plötzlich achthundert statt dreihundert Millisekunden dauert.",
+   "pose": "zeigen",
+   "panel": "shot"
+  },
+  {
+   "text": "Dahinter steckt eine Hintertür im Paket xz, mit der Angreifer an der SSH-Anmeldung vorbeigekommen wären.",
+   "pose": "warnen",
+   "panel": {
+    "shot": "quelle2.png",
+    "crop": [
+     0,
+     170,
+     700,
+     470
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Eingebaut hat sie ein Mitentwickler, der sich über Jahre das Vertrauen des Projekts erarbeitet hatte.",
+   "pose": "warnen",
+   "panel": {
+    "shot": "quelle2.png",
+    "crop": [
+     0,
+     170,
+     700,
+     470
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Zum Glück steckte sie erst in Testversionen von Linux.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Also Updates einspielen und genau hinschauen, wenn etwas komisch langsam ist.",
+   "pose": "neutral",
+   "panel": {
+    "style": "check",
+    "title": "Was du tun kannst",
+    "items": [
+     "Updates einspielen",
+     "SSH nicht offen ins Netz",
+     "Auffälliges prüfen"
+    ]
+   }
+  }
+ ]
+}

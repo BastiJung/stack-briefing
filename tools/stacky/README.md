@@ -56,6 +56,7 @@ Benötigt `ffmpeg` und `pip install cairocffi numpy pillow`.
 - `sentences` ist das Skript, Satz für Satz, genau so wie es eingesprochen wird
 - `pose` eine der sechs Posen
 - `panel` (optional) erscheint oben über Stacky. `"shot"` zeigt den Screenshot, sonst eine Karte
+  - weitere Screenshots als `{"shot": "quelle2.png", "crop": [x0, y0, x1, y1]}`, Datei im Reel-Ordner
   - `style` `check` (Häkchenliste), `numbered`, `warn` (rot, nummeriert), `list` (Punkte), `file` (Datei-Symbol, `title` = Dateiname, `items[0]` grau, `items[1]` rot)
   - `title`, `items` (bis 3 bis 4 Einträge), optional `note` (kleine Zeile unten)
 - `warn: true` färbt das aktive Untertitel-Wort rot statt cyan
