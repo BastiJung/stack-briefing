@@ -1,56 +1,136 @@
 {
- "audio": "voice.m4a",
- "cover_title": "Ein Tippfehler legt Amazon lahm",
- "category": "DEVOPS",
- "category_color": "#22D3EE",
- "screenshot": "quelle.png",
- "screenshot_crop": [
-  30,
-  388,
-  665,
-  548
- ],
- "sentences": [
-  {
-   "text": "Ein einziger Tippfehler hat zweitausendsiebzehn viele große Webseiten stundenlang lahmgelegt.",
-   "pose": "staunen"
-  },
-  {
-   "text": "Ein Amazon-Mitarbeiter wollte ein paar Server abschalten, hat sich aber bei einer Eingabe vertan.",
-   "pose": "zeigen",
-   "panel": "shot"
-  },
-  {
-   "text": "Es fielen viel mehr Server weg, und der Speicherdienst S3, an dem viele Webseiten hängen, stand still.",
-   "pose": "warnen",
-   "panel": "shot",
-   "warn": true
-  },
-  {
-   "text": "Das Beste, Amazons eigene Statusseite konnte die Störung nicht richtig anzeigen, weil sie selbst S3 brauchte.",
-   "pose": "staunen",
-   "panel": {
-    "shot": "quelle2.png",
-    "crop": [
-     30,
-     515,
-     665,
-     735
+  "audio": "voice.m4a",
+  "cover_title": "Ein Tippfehler legt Amazon lahm",
+  "category": "DEVOPS",
+  "category_color": "#22D3EE",
+  "screenshot": "quelle.png",
+  "screenshot_crop": [
+    30,
+    388,
+    665,
+    548
+  ],
+  "sentences": [
+    {
+      "text": "Ein einziger Tippfehler hat zweitausendsiebzehn viele große Webseiten stundenlang lahmgelegt.",
+      "pose": "staunen"
+    },
+    {
+      "text": "Ein Amazon-Mitarbeiter wollte ein paar Server abschalten, hat sich aber bei einer Eingabe vertan.",
+      "pose": "zeigen",
+      "panel": "shot"
+    },
+    {
+      "text": "Es fielen viel mehr Server weg, und der Speicherdienst S3, an dem viele Webseiten hängen, stand still.",
+      "pose": "warnen",
+      "panel": "shot",
+      "warn": true
+    },
+    {
+      "text": "Das Beste, Amazons eigene Statusseite konnte die Störung nicht richtig anzeigen, weil sie selbst S3 brauchte.",
+      "pose": "staunen",
+      "panel": {
+        "shot": "quelle2.png",
+        "crop": [
+          30,
+          515,
+          642,
+          735
+        ]
+      }
+    },
+    {
+      "text": "Seitdem bremst Amazon solche Befehle, damit nie wieder so viele Server auf einmal verschwinden.",
+      "pose": "neutral",
+      "panel": {
+        "style": "check",
+        "title": "Lehre fürs Homelab",
+        "items": [
+          "Gefährliche Befehle absichern",
+          "Abhängigkeiten kennen",
+          "Status extern prüfen"
+        ]
+      }
+    }
+  ],
+  "segments": [
+    [
+      1.49,
+      6.62,
+      [
+        0
+      ]
+    ],
+    [
+      7.27,
+      9.89,
+      [
+        1
+      ]
+    ],
+    [
+      10.42,
+      12.42,
+      [
+        2
+      ]
+    ],
+    [
+      13.03,
+      14.86,
+      [
+        3
+      ]
+    ],
+    [
+      15.2,
+      18.12,
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      18.3,
+      18.95,
+      [
+        6
+      ]
+    ],
+    [
+      19.58,
+      20.22,
+      [
+        7
+      ]
+    ],
+    [
+      20.66,
+      24.41,
+      [
+        8
+      ]
+    ],
+    [
+      24.75,
+      26.42,
+      [
+        9
+      ]
+    ],
+    [
+      26.95,
+      29.11,
+      [
+        10
+      ]
+    ],
+    [
+      29.51,
+      32.13,
+      [
+        11
+      ]
     ]
-   }
-  },
-  {
-   "text": "Seitdem bremst Amazon solche Befehle, damit nie wieder so viele Server auf einmal verschwinden.",
-   "pose": "neutral",
-   "panel": {
-    "style": "check",
-    "title": "Lehre fürs Homelab",
-    "items": [
-     "Gefährliche Befehle absichern",
-     "Abhängigkeiten kennen",
-     "Status extern prüfen"
-    ]
-   }
-  }
- ]
+  ]
 }
