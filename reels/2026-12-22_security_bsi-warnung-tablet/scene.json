@@ -1,0 +1,102 @@
+{
+ "audio": "voice.m4a",
+ "cover_title": "Rote BSI-Warnung auf dem Tablet. Echt?",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "sentences": [
+  {
+   "text": "Dein Tablet zeigt plötzlich eine rote Warnung vom BSI?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Die kann echt sein, denn die Cyber-Behörde des Bundes warnt erstmals direkt auf befallenen Geräten.",
+   "pose": "sprechen"
+  },
+  {
+   "text": "Betroffen sind vor allem günstige Android-Tablets mit der Schadsoftware Keenadu ab Werk.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "warn",
+    "title": "Keenadu ab Werk",
+    "items": [
+     "Günstige Android-Tablets",
+     "Vorinstalliert vom Hersteller",
+     "Volle Kontrolle möglich"
+    ]
+   }
+  },
+  {
+   "text": "Sie kann Angreifern die volle Kontrolle geben.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Keenadu ab Werk",
+    "items": [
+     "Günstige Android-Tablets",
+     "Vorinstalliert vom Hersteller",
+     "Volle Kontrolle möglich"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Zurücksetzen hilft nicht, sie steckt in der Grundsoftware.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Was du tun solltest",
+    "items": [
+     "Internet ausschalten",
+     "Hersteller nach Update fragen",
+     "Sonst Tablet nicht nutzen"
+    ],
+    "note": "Zurücksetzen hilft nicht"
+   }
+  },
+  {
+   "text": "Schalte das Internet aus und frag den Hersteller nach einem sauberen Update, sonst nutz das Tablet nicht mehr.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Was du tun solltest",
+    "items": [
+     "Internet ausschalten",
+     "Hersteller nach Update fragen",
+     "Sonst Tablet nicht nutzen"
+    ],
+    "note": "Zurücksetzen hilft nicht"
+   }
+  },
+  {
+   "text": "Passwörter änderst du an einem anderen Gerät.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Danach",
+    "items": [
+     "Passwörter ändern",
+     "Am anderen Gerät"
+    ],
+    "note": "Google, Mail und Bank zuerst"
+   }
+  },
+  {
+   "text": "Und die echte Warnung will nie Passwörter, Geld oder einen Klick.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Echte Warnung will nie",
+    "items": [
+     "Passwörter",
+     "Geld",
+     "Klick auf Link"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Schick das jemandem mit einem günstigen Android-Tablet.",
+   "pose": "neutral"
+  }
+ ]
+}
