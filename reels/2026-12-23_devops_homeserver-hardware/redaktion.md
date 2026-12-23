@@ -27,7 +27,7 @@ Begründung. Einstieg 1 öffnet eine konkrete Lücke (Geld), ist mit einer Zahl 
 
 - Hauptbegriff Homeserver Hardware, weitere Suchbegriffe Mini-PC Homeserver, Homeserver Stromverbrauch
 - Cover-Titel "Alter PC als Homeserver? Der Strom entscheidet."
-- Geplante Dauer etwa 57 Sekunden, 123 Wörter
+- Geplante Dauer etwa 60 Sekunden, 129 Wörter (Sätze am 23.12. auf Bastis Hinweis natürlicher formuliert, keine verkürzten Sätze ohne Verb mehr)
 - Abschluss Folgen, verbunden mit Ausblick auf Teil 3 (Unraid oder Proxmox)
 - Kein Screenshot nötig (Serienfolge)
 

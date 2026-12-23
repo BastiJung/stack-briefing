@@ -11,7 +11,7 @@
    "pose": "staunen"
   },
   {
-   "text": "Teil zwei von Homelab von null, die passende Hardware.",
+   "text": "Das ist Teil zwei von Homelab von null.",
    "pose": "sprechen",
    "panel": {
     "style": "check",
@@ -51,7 +51,7 @@
    }
   },
   {
-   "text": "Ein Mini-PC mit Intel N100 nur sechs bis neun.",
+   "text": "Ein Mini-PC mit Intel N100 braucht nur sechs bis neun.",
    "pose": "zeigen",
    "panel": {
     "style": "list",
@@ -65,7 +65,7 @@
    }
   },
   {
-   "text": "Ein Raspberry Pi fünf knapp drei.",
+   "text": "Und ein Raspberry Pi fünf nicht mal drei.",
    "pose": "zeigen",
    "panel": {
     "style": "list",
@@ -79,7 +79,7 @@
    }
   },
   {
-   "text": "Beim Mini-PC sind das unter dreißig Euro im Jahr.",
+   "text": "Beim Mini-PC macht das keine dreißig Euro im Jahr.",
    "pose": "sprechen",
    "panel": {
     "style": "check",
@@ -96,7 +96,7 @@
    "pose": "denken"
   },
   {
-   "text": "Guter Start, denn er braucht meist deutlich weniger Strom als ein Desktop.",
+   "text": "Der reicht für den Anfang oft und braucht deutlich weniger Strom als ein Desktop.",
    "pose": "sprechen",
    "panel": {
     "style": "check",
@@ -108,7 +108,7 @@
    }
   },
   {
-   "text": "Für viele Dienste nimm einen Mini-PC mit sechzehn Gigabyte RAM.",
+   "text": "Für mehr Dienste nimm lieber einen Mini-PC mit sechzehn Gigabyte RAM.",
    "pose": "sprechen",
    "panel": {
     "style": "list",
@@ -121,7 +121,7 @@
    }
   },
   {
-   "text": "Der Pi ist sparsamer, aber Proxmox läuft darauf nur inoffiziell.",
+   "text": "Der Pi ist zwar sparsamer, aber Proxmox läuft darauf nur inoffiziell.",
    "pose": "sprechen",
    "panel": {
     "style": "list",
