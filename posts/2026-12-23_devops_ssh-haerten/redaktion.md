@@ -41,3 +41,8 @@ Alle Handbuchseiten aus dem offiziellen Quelltext gelesen (Stand Dezember 2026)
 - Ubuntu ist ein Debian-Abkömmling, der Include-Block am Anfang ist dort ebenfalls Standard (nicht in einer eigenen Primärquelle geprüft)
 - Dienstname ssh unter Debian und Ubuntu, sshd unter Fedora und RHEL ist Distributionswissen, nicht aus den OpenSSH-Handbuchseiten
 - Keine zeitkritischen Aussagen
+
+## Buffer (Entwürfe, nichts veröffentlicht oder eingeplant)
+- Bilder aus Commit 6aa29877da38452a2568bd4b7a5403e4e4deecad
+- Instagram Entwurf 6b2b510be4cc67a486e72242, automatic, Typ post, 6 Bilder 4:5 in Reihenfolge
+- TikTok Entwurf 6b2b510ca30292cd834a1fa6, notification, Titel "SSH härten in 4 Zeilen", 6 Bilder 9:16 in Reihenfolge
