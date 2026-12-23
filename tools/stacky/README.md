@@ -77,11 +77,36 @@ Einstieg läuft (bis zum ersten weiteren Satz ohne Pose staunen oder mit Karte, 
 Profilraster sofort lesbar. Höchstens etwa 8 Wörter, eine Frage oder Auswirkung, kein Fachbegriff. In Buffer
 `thumbnailOffset: 500` setzen.
 
-## Vollbild-Cover (Story-Reels)
+## Startbild (Pflicht für jedes Reel)
 
-`"cover_image": "cover.png"` und `"cover_image_bg": "cover_bg.png"` (beide 1080×1920, im Reel-Ordner) ersetzen den Cover-Titel über Stacky.
-Das ganze Cover steht 1,2 s, danach das gleiche Motiv ohne untere Textzeile, damit die Untertitel Platz haben. Stacky kommt
-erst nach dem ersten Satz. Stil ist eine knallige Vollfarbe, ein großes Motiv, höchstens 4 bis 5 Wörter in Anton, wichtige Inhalte zwischen y 240 und 1680.
+Jedes Reel beginnt mit einem eigenen knalligen Startbild ohne Stacky. Stacky kommt erst nach dem ersten Satz.
+
+1. `cover.html` in den Reel-Ordner schreiben, nur das Innere. Vorlagen sind die vorhandenen `reels/*/cover.html`
+2. `python3 tools/stacky/cover.py reels/<ordner>` rendert `cover.png` (ganzes Bild) und `cover_bg.png` (ohne `data-low`, dort laufen
+   die Untertitel) und meldet zu breiten Text. Das Bild danach immer ansehen
+3. In scene.json `"cover_image": "cover.png"` und `"cover_image_bg": "cover_bg.png"` setzen. `cover_title` bleibt als Reserve
+
+```html
+<div class="c" style="background:#FFC61A;color:#14110A">
+<h1 style="font-size:184px">0,5 Sekunden</h1>
+<svg aria-hidden="true" width="1080" height="620" viewBox="0 0 1080 620" style="top:790px">…</svg>
+<div class="low" data-low="1" style="font-size:190px">Retten Linux</div>
+<div class="brand" data-low="1">stack.briefing</div>
+</div>
+```
+
+Regeln für das Bild
+
+- Eine knallige Vollfarbe als Hintergrund, nie dieselbe Farbe wie bei den letzten drei Reels. Kein dunkelblaues Raster, kein Verlauf
+- Genau ein großes, sofort erkennbares Motiv als flache Vektorgrafik mit dicken Formen, das die Geschichte zeigt (Server zerfällt in
+  Pixel, Passwort am Angelhaken). Gern mit Witz. Höchstens drei Farben plus Weiß
+- Höchstens 6 Wörter in Anton, oben die Überschrift (1 bis 2 Zeilen), unten die Wendung. Keine Doppelpunkte, Gedankenstriche, Semikolons
+- Kein Stacky, keine echten Personen, keine nachgezeichneten Logos oder bekannten Figuren, nichts vom Look anderer Accounts kopieren
+- Text muss belegt sein, bei Höchstwerten „bis zu“ dazuschreiben
+- Das Motiv liegt etwa zwischen y 780 und 1410, dunkler Text auf hellen Farben, heller Text auf dunklen
+- Im Profilraster muss man Motiv und Überschrift noch in Daumengröße erkennen
+
+Im Reel steht das ganze Bild 1,2 s, danach das gleiche Motiv mit Untertiteln bis zum Ende des ersten Satzes.
 
 ## Skript schreiben
 

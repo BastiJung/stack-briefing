@@ -2,6 +2,8 @@
  "audio": "voice.m4a",
  "category": "HOMELAB",
  "category_color": "#4ADE80",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
  "cover_title": "Alter PC als Homeserver? Der Strom entscheidet.",
  "sentences": [
   {
