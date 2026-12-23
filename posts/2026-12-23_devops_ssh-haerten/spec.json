@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-23_devops_ssh-haerten",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "OpenSSH, Handbuchseite sshd_config",
+  "OpenSSH, Handbuchseiten sshd, ssh-keygen und ssh-copy-id",
+  "Debian, sshd_config im Paket openssh-server"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ sudo sshd -t",
+   "title": "SSH härten. <em>In 4 Zeilen.</em>",
+   "sub": "Ab Werk erlaubt SSH den Login per Passwort. Bots im Netz probieren genau das rund um die Uhr.",
+   "hero": "4",
+   "hero_label": "Zeilen sshd_config"
+  },
+  {
+   "type": "points",
+   "kicker": "// 00 vorher",
+   "title": "Erst der <em>Schlüssel</em>",
+   "points": [
+    "<code>ssh-keygen -t ed25519</code> erzeugt auf deinem PC ein Schlüsselpaar",
+    "<code>ssh-copy-id user@server</code> legt den öffentlichen Schlüssel auf den Server",
+    "Das klappt nur, solange Passwort-Login noch an ist. <b>Also diesen Schritt zuerst</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 04",
+   "title": "Die vier <em>Zeilen</em>",
+   "points": [],
+   "term": "<span class=c># /etc/ssh/sshd_config.d/10-haerten.conf</span>\n<span class=k>PermitRootLogin</span> no\n<span class=k>PasswordAuthentication</span> no\n<span class=k>KbdInteractiveAuthentication</span> no\n<span class=k>MaxAuthTries</span> 3\n<span class=c># Debian und Ubuntu lesen sshd_config.d zuerst\n# bei doppelten Einträgen gilt der erste Wert</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// was sie tun",
+   "title": "Jede Zeile <em>erklärt</em>",
+   "points": [
+    "<code>PermitRootLogin no</code> sperrt root komplett, auch mit Schlüssel",
+    "<code>PasswordAuthentication no</code> schaltet Passwörter ab, ab Werk steht hier yes",
+    "<code>KbdInteractiveAuthentication no</code> schließt den zweiten Passwort-Weg",
+    "<code>MaxAuthTries 3</code> statt 6 Versuchen pro Verbindung"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// testen",
+   "title": "Erst prüfen, <em>dann neu laden</em>",
+   "points": [
+    "<code>sudo sshd -t</code> prüft die Konfiguration auf Fehler",
+    "<code>sudo sshd -T | grep -i password</code> zeigt, was wirklich gilt",
+    "<code>sudo systemctl reload ssh</code>, bei Fedora heißt der Dienst sshd",
+    "<b>Alte Sitzung offen lassen</b> und den Login in einem zweiten Fenster testen"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>4 Zeilen</em>",
+   "sub": "Dann hast du sie beim nächsten Server parat."
+  }
+ ]
+}
