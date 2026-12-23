@@ -2,6 +2,8 @@
  "audio": "voice.m4a",
  "category": "ALLTAG",
  "category_color": "#FBBF24",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
  "cover_title": "Macht dich Inkognito wirklich unsichtbar?",
  "sentences": [
   {

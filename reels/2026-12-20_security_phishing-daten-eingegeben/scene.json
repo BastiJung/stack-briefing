@@ -1,5 +1,7 @@
 {
  "audio": "voice.m4a",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
  "cover_title": "Bankdaten auf Fake-Seite eingegeben? So reagierst du",
  "category": "SECURITY",
  "category_color": "#F87171",

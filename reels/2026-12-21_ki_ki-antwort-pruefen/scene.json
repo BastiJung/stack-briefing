@@ -1,5 +1,7 @@
 {
  "audio": "voice.m4a",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
  "cover_title": "Stimmt diese KI-Antwort wirklich?",
  "category": "KI",
  "category_color": "#A78BFA",
