@@ -361,6 +361,15 @@ def main():
         ux = 20; uy = top + (len(lines) - 1) * lh + size * 0.32
         rrect(cc, ux, uy, min(PW - 40, 260), 16, 8); cc.set_source_rgb(*acc_c); cc.fill()
 
+    # Vollbild-Cover: "cover_image" (mit Titel, steht zuerst) und "cover_image_bg" (gleiches Motiv, unten frei fuer Untertitel)
+    cov_full, cov_bg = None, None
+    if sc.get("cover_image"):
+        cov_full = cairo.ImageSurface.create_from_png(os.path.join(folder, sc["cover_image"]))
+        cov_bg = cairo.ImageSurface.create_from_png(os.path.join(folder, sc["cover_image_bg"])) if sc.get("cover_image_bg") else cov_full
+        cover_srf = None
+        cover_end = min(8.0, max(2.5, first_end + 0.1))
+    COVER_HOLD = 1.2  # so lange steht das ganze Cover, dann kommen die Untertitel
+
     LA, LB = (240, 600, 600), (320, 860, 440)
     stills = set(int(round(x * FPS)) for x in (a.stills or []))
     out = os.path.join(folder, sc.get("output", "reel.mp4"))
@@ -390,14 +399,24 @@ def main():
         pose = poses[(sents[si].get("pose", "sprechen"), "open" if mouth[f] else "closed")]
         s = wd / pose.get_width()
         cr.save(); cr.translate(x, y); cr.scale(s, s); cr.set_source_surface(pose); cr.get_source().set_filter(cairo.FILTER_GOOD); cr.paint(); cr.restore()
+        on_full = cov_full is not None and t < cover_end
+        if cov_full is not None and t < cover_end + 0.2:
+            z = 1.0 + 0.05 * min(1.0, t / cover_end)
+            fade = 1.0 if t <= cover_end else 1.0 - (t - cover_end) / 0.2
+            swap = max(0.0, min(1.0, (t - COVER_HOLD) / 0.15))
+            cr.save(); cr.translate(W / 2, H / 2 - 100); cr.scale(z, z); cr.translate(-W / 2, -H / 2 + 100)
+            cr.set_source_surface(cov_bg if swap >= 1 else cov_full); cr.paint_with_alpha(fade)
+            if 0 < swap < 1: cr.set_source_surface(cov_bg); cr.paint_with_alpha(swap)
+            cr.restore()
         ch = chunk_at(t)
+        if on_full and t < COVER_HOLD: ch = None
         if ch:
             cr.select_font_face(FONT, 0, cairo.FONT_WEIGHT_BOLD); size = 88; cr.set_font_size(size)
             full = " ".join(w["w"].upper().rstrip(".,") for w in ch)
             while cr.text_extents(full)[4] > SUB_MAX_W and size > 52:  # Rand frei fuer Like-Leiste und Profilbild
                 size -= 4; cr.set_font_size(size)
             cx = (W - cr.text_extents(full)[4]) / 2; sp = cr.text_extents(" ")[4]
-            acc = RED if sents[si].get("warn") else CYAN
+            acc = hexc("#FFD21F") if on_full else RED if sents[si].get("warn") else CYAN
             for w in ch:
                 word = w["w"].upper().rstrip(".,"); adv = cr.text_extents(word)[4]
                 cr.move_to(cx, 1530); cr.text_path(word)

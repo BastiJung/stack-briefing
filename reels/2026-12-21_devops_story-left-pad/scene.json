@@ -1,5 +1,7 @@
 {
  "audio": "voice.m4a",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
  "cover_title": "11 Zeilen. Tausende Projekte kaputt.",
  "category": "DEVOPS",
  "category_color": "#22D3EE",

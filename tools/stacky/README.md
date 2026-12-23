@@ -77,6 +77,12 @@ Einstieg läuft (bis zum ersten weiteren Satz ohne Pose staunen oder mit Karte, 
 Profilraster sofort lesbar. Höchstens etwa 8 Wörter, eine Frage oder Auswirkung, kein Fachbegriff. In Buffer
 `thumbnailOffset: 500` setzen.
 
+## Vollbild-Cover (Story-Reels)
+
+`"cover_image": "cover.png"` und `"cover_image_bg": "cover_bg.png"` (beide 1080×1920, im Reel-Ordner) ersetzen den Cover-Titel über Stacky.
+Das ganze Cover steht 1,2 s, danach das gleiche Motiv ohne untere Textzeile, damit die Untertitel Platz haben. Stacky kommt
+erst nach dem ersten Satz. Stil ist eine knallige Vollfarbe, ein großes Motiv, höchstens 4 bis 5 Wörter in Anton, wichtige Inhalte zwischen y 240 und 1680.
+
 ## Skript schreiben
 
 Die redaktionellen Regeln (Formate, Länge, Handlungsaufforderung) stehen in der Tagesaufgabe. Technisch gilt:
