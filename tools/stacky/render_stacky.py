@@ -45,9 +45,16 @@ GREY, GREEN = hexc("#94A3B8"), hexc("#4ADE80")
 # ---------------------------------------------------------------- timing
 SPOKEN_DIGITS = {"0": "null", "1": "eins", "2": "zwei", "3": "drei", "4": "vier", "5": "fünf", "6": "sechs", "7": "sieben", "8": "acht", "9": "neun"}
 
+# Als Wort gesprochene Abkuerzungen und Produktnamen, die die Regeln unten falsch zaehlen
+SPOKEN_SYL = {"ram": 1, "rom": 1, "nas": 1, "lan": 1, "wlan": 2, "n100": 3, "gigabyte": 3, "terabyte": 3}
+
 
 def syl(word):
     w = word.strip(".,?!:;\"'()").lower()
+    if w in SPOKEN_SYL:
+        return SPOKEN_SYL[w]
+    if "-" in w.strip("-"):                 # Mini-PC: Teile einzeln zaehlen, PC wird buchstabiert
+        return sum(syl(p) for p in word.strip(".,?!:;\"'()").split("-") if p)
     if re.fullmatch(r"[\wäöü-]+(\.[\wäöü-]+)+", w):  # Dateinamen wie rechnung.pdf.js: "Punkt" plus Endungen buchstabiert
         head, *exts = w.split(".")
         return syl(head) + sum(1 + (len(e) if len(e) <= 4 else syl(e)) for e in exts)
