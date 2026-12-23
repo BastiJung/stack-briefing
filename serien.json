@@ -1,12 +1,17 @@
 {
  "homelab-von-null": {
   "titel": "Homelab von null",
-  "teil": 1,
+  "teil": 2,
   "folgen": [
    {
     "teil": 1,
     "thema": "Was ist ein Homelab",
     "ordner": "reels/2026-12-16_devops_was-ist-ein-homelab"
+   },
+   {
+    "teil": 2,
+    "thema": "Hardware für den Anfang",
+    "ordner": "reels/2026-12-23_devops_homeserver-hardware"
    }
   ]
  },

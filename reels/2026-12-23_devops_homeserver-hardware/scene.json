@@ -1,0 +1,139 @@
+{
+ "audio": "voice.m4a",
+ "category": "HOMELAB",
+ "category_color": "#4ADE80",
+ "cover_title": "Alter PC als Homeserver? Der Strom entscheidet.",
+ "sentences": [
+  {
+   "text": "Ein alter PC als Homeserver kann dich bis zu dreihundert Euro Strom im Jahr kosten.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Teil zwei von Homelab von null, die passende Hardware.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Warum Strom zählt",
+    "items": [
+     "Läuft Tag und Nacht",
+     "Jedes Watt zählt"
+    ],
+    "note": "1 Watt Dauerlast sind 8,8 kWh im Jahr"
+   }
+  },
+  {
+   "text": "Ein Homeserver läuft rund um die Uhr, also zählt jedes Watt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Warum Strom zählt",
+    "items": [
+     "Läuft Tag und Nacht",
+     "Jedes Watt zählt"
+    ],
+    "note": "1 Watt Dauerlast sind 8,8 kWh im Jahr"
+   }
+  },
+  {
+   "text": "Ein alter Desktop zieht im Leerlauf oft sechzig bis hundert Watt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Leerlauf in Watt",
+    "items": [
+     "Desktop 60 bis 100",
+     "Mini-PC 6 bis 9",
+     "Pi 5 knapp 3"
+    ],
+    "note": "typische Werte, Mini-PC mit Intel N100"
+   }
+  },
+  {
+   "text": "Ein Mini-PC mit Intel N100 nur sechs bis neun.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Leerlauf in Watt",
+    "items": [
+     "Desktop 60 bis 100",
+     "Mini-PC 6 bis 9",
+     "Pi 5 knapp 3"
+    ],
+    "note": "typische Werte, Mini-PC mit Intel N100"
+   }
+  },
+  {
+   "text": "Ein Raspberry Pi fünf knapp drei.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Leerlauf in Watt",
+    "items": [
+     "Desktop 60 bis 100",
+     "Mini-PC 6 bis 9",
+     "Pi 5 knapp 3"
+    ],
+    "note": "typische Werte, Mini-PC mit Intel N100"
+   }
+  },
+  {
+   "text": "Beim Mini-PC sind das unter dreißig Euro im Jahr.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Euro im Jahr",
+    "items": [
+     "Mini-PC unter 30",
+     "Desktop 180 bis 300"
+    ],
+    "note": "rund um die Uhr, 35 Cent pro kWh"
+   }
+  },
+  {
+   "text": "Und dein alter Laptop?",
+   "pose": "denken"
+  },
+  {
+   "text": "Guter Start, denn er braucht meist deutlich weniger Strom als ein Desktop.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Alter Laptop",
+    "items": [
+     "Kostet dich nichts",
+     "Weniger Strom als Desktop"
+    ]
+   }
+  },
+  {
+   "text": "Für viele Dienste nimm einen Mini-PC mit sechzehn Gigabyte RAM.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Für mehr Dienste",
+    "items": [
+     "Mini-PC, 16 GB RAM",
+     "Pi 5 sparsamer",
+     "Proxmox auf Pi inoffiziell"
+    ]
+   }
+  },
+  {
+   "text": "Der Pi ist sparsamer, aber Proxmox läuft darauf nur inoffiziell.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Für mehr Dienste",
+    "items": [
+     "Mini-PC, 16 GB RAM",
+     "Pi 5 sparsamer",
+     "Proxmox auf Pi inoffiziell"
+    ]
+   }
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil wissen willst, ob Unraid oder Proxmox zu dir passt.",
+   "pose": "neutral"
+  }
+ ]
+}
