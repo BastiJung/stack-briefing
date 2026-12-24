@@ -1,0 +1,123 @@
+{
+ "audio": "voice.m4a",
+ "category": "VIBE CODING",
+ "category_color": "#34D399",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Erste App bauen? Ohne etwas zu installieren.",
+ "sentences": [
+  {
+   "text": "Für deine erste App mit Vibe Coding musst du nichts installieren.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das ist Teil zwei von Vibe Coding von null, und es geht um das passende Tool.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Start im Browser",
+    "items": [
+     "Lovable",
+     "Bolt",
+     "Idee im Chat beschreiben"
+    ],
+    "note": "nichts installieren"
+   }
+  },
+  {
+   "text": "Am leichtesten startest du mit einem App-Baukasten im Browser, zum Beispiel Lovable oder Bolt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Start im Browser",
+    "items": [
+     "Lovable",
+     "Bolt",
+     "Idee im Chat beschreiben"
+    ],
+    "note": "nichts installieren"
+   }
+  },
+  {
+   "text": "Du beschreibst deine Idee im Chat, und die KI baut daraus die App.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Start im Browser",
+    "items": [
+     "Lovable",
+     "Bolt",
+     "Idee im Chat beschreiben"
+    ],
+    "note": "nichts installieren"
+   }
+  },
+  {
+   "text": "Beide haben einen kostenlosen Einstieg mit Tageslimit.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Gratis mit Limit",
+    "items": [
+     "Lovable 5 Credits täglich",
+     "Bolt mit Tageslimit"
+    ],
+    "note": "vorher planen spart Credits"
+   }
+  },
+  {
+   "text": "Bei Lovable sind das fünf Credits am Tag, also überleg dir vorher genau, was die App können soll.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Gratis mit Limit",
+    "items": [
+     "Lovable 5 Credits täglich",
+     "Bolt mit Tageslimit"
+    ],
+    "note": "vorher planen spart Credits"
+   }
+  },
+  {
+   "text": "Programme wie Cursor sind dagegen Code-Editoren.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Später Code-Editor",
+    "items": [
+     "Zum Beispiel Cursor",
+     "Code selbst lesen"
+    ]
+   }
+  },
+  {
+   "text": "Die lohnen sich erst, wenn du den Code auch selbst lesen willst.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Später Code-Editor",
+    "items": [
+     "Zum Beispiel Cursor",
+     "Code selbst lesen"
+    ]
+   }
+  },
+  {
+   "text": "Fang also im Browser mit einer kleinen Idee an, etwa einer Einkaufsliste für deine WG.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Dein Start",
+    "items": [
+     "Browser-Tool wählen",
+     "Kleine Idee",
+     "Ausprobieren"
+    ]
+   }
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil den ersten guten Prompt schreiben willst.",
+   "pose": "neutral"
+  }
+ ]
+}
