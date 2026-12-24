@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-29_devops_fail2ban",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Fail2ban, jail.conf im offiziellen Repository",
+  "Fail2ban, Handbuchseiten jail.conf und fail2ban-client"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ sudo fail2ban-client status sshd",
+   "title": "Bots aussperren. <em>Mit Fail2ban.</em>",
+   "sub": "Drei falsche Logins und die IP-Adresse ist gesperrt. Automatisch.",
+   "hero": "5",
+   "hero_label": "Zeilen jail.local"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 05",
+   "title": "Die fünf <em>Zeilen</em>",
+   "points": [],
+   "term": "<span class=c># sudo apt install fail2ban</span>\n<span class=c># /etc/fail2ban/jail.local</span>\n[sshd]\n<span class=k>enabled</span>  = true\n<span class=k>maxretry</span> = 3\n<span class=k>findtime</span> = 10m\n<span class=k>bantime</span>  = 1h\n<span class=k>ignoreip</span> = 127.0.0.1/8 192.168.178.0/24"
+  },
+  {
+   "type": "points",
+   "kicker": "// was sie tun",
+   "title": "Jede Zeile <em>erklärt</em>",
+   "points": [
+    "<code>maxretry</code> und <code>findtime</code> heißt 3 Fehler in 10 Minuten",
+    "<code>bantime</code> sperrt eine Stunde, ab Werk sind es 10 Minuten",
+    "<code>ignoreip</code> nimmt dein Heimnetz aus, <b>pass den Bereich an dein Netz an</b>",
+    "Nur <code>jail.local</code> ändern, <code>jail.conf</code> kann ein Update überschreiben"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// testen",
+   "title": "Starten und <em>nachsehen</em>",
+   "points": [],
+   "term": "<span class=k>sudo</span> systemctl restart fail2ban\n<span class=c># wer ist gerade gesperrt</span>\n<span class=k>sudo</span> fail2ban-client status sshd\n<span class=c># dich selbst wieder freigeben</span>\n<span class=k>sudo</span> fail2ban-client set sshd unbanip 1.2.3.4"
+  },
+  {
+   "type": "points",
+   "kicker": "// ehrlich gesagt",
+   "title": "Was es <em>nicht ersetzt</em>",
+   "points": [
+    "Der wichtigste Schutz bleibt Login nur mit Schlüssel",
+    "Fail2ban nimmt dir dann vor allem Lärm aus den Logs",
+    "Ist SSH nur im Heimnetz erreichbar, brauchst du es dafür kaum"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>5 Zeilen</em>",
+   "sub": "Und dazu den Befehl zum Entsperren."
+  }
+ ]
+}

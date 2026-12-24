@@ -1,0 +1,58 @@
+{
+ "slug": "2027-01-01_devops_caddy-https",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Caddy Dokumentation, Automatic HTTPS",
+  "Caddy Dokumentation, Reverse proxy quick-start"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ sudo systemctl reload caddy",
+   "title": "HTTPS für alles. <em>Mit Caddy.</em>",
+   "sub": "Kein Zertifikat von Hand, kein Cronjob zum Erneuern. Caddy macht beides selbst.",
+   "hero": "3",
+   "hero_label": "Zeilen Caddyfile"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 03",
+   "title": "Die drei <em>Zeilen</em>",
+   "points": [],
+   "term": "<span class=c># /etc/caddy/Caddyfile</span>\n<span class=k>app.domain.de</span> {\n    <span class=k>reverse_proxy</span> localhost:8080\n}\n<span class=c># 8080 ist der Port deines Dienstes</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// passiert von allein",
+   "title": "Darum <em>kümmert sich Caddy</em>",
+   "points": [
+    "Zertifikat holen, zum Beispiel von Let’s Encrypt",
+    "Zertifikat rechtzeitig erneuern",
+    "Aufrufe über HTTP auf HTTPS umleiten"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// vorher nötig",
+   "title": "Das brauchst <em>du dafür</em>",
+   "points": [
+    "Die Domain zeigt per DNS auf deinen Anschluss oder Server",
+    "Port 80 und 443 sind von außen erreichbar und führen zu Caddy",
+    "<b>Nichts ohne Login</b> ins Internet stellen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// nur im heimnetz",
+   "title": "Geht auch <em>ohne offene Ports</em>",
+   "points": [],
+   "term": "<span class=k>app.home.arpa</span> {\n    <span class=k>tls</span> internal\n    <span class=k>reverse_proxy</span> localhost:8080\n}\n<span class=c># Caddy stellt das Zertifikat selbst aus</span>\n<span class=c># das Root-Zertifikat muss auf deine Geräte</span>\n<span class=c># der Name braucht einen Eintrag im lokalen DNS</span>"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>3 Zeilen</em>",
+   "sub": "Für jeden weiteren Dienst kommt nur ein Block dazu."
+  }
+ ]
+}

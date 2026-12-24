@@ -1,0 +1,58 @@
+{
+ "slug": "2026-12-26_devops_compose-healthcheck",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Docker Docs, Control startup order in Compose",
+  "Compose Specification, healthcheck"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ docker compose up -d",
+   "title": "App startet. <em>Datenbank noch nicht.</em>",
+   "sub": "Compose wartet nur, bis ein Container läuft. Nicht, bis er wirklich bereit ist.",
+   "hero": "5",
+   "hero_label": "Zeilen docker-compose.yml"
+  },
+  {
+   "type": "points",
+   "kicker": "// das problem",
+   "title": "Läuft heißt <em>nicht bereit</em>",
+   "points": [
+    "<code>depends_on</code> allein regelt nur die Startreihenfolge",
+    "Die Datenbank braucht nach dem Start noch Zeit",
+    "Die App findet keine Verbindung und kann abstürzen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 05",
+   "title": "Die fünf <em>Zeilen</em>",
+   "points": [],
+   "term": "<span class=k>db:</span>\n  image: postgres:18\n  healthcheck:\n    <span class=k>test:</span> [\"CMD-SHELL\", \"pg_isready -U app -d app\"]\n    <span class=k>interval:</span> 10s\n    <span class=k>timeout:</span> 10s\n    <span class=k>retries:</span> 5\n    <span class=k>start_period:</span> 30s\n<span class=c># app durch Nutzer und Datenbank ersetzen</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// und die app",
+   "title": "Jetzt <em>wartet sie</em>",
+   "points": [],
+   "term": "<span class=k>app:</span>\n  image: ghcr.io/beispiel/app:1.4.2\n  depends_on:\n    db:\n      <span class=k>condition:</span> service_healthy\n      <span class=k>restart:</span> true\n<span class=c># restart zieht die App mit, wenn du</span>\n<span class=c># die Datenbank über Compose neu startest</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// prüfen",
+   "title": "Klappt es <em>wirklich</em>",
+   "points": [
+    "<code>docker compose ps</code> zeigt healthy oder unhealthy",
+    "<code>start_period</code> gibt der Datenbank Zeit, bevor Fehlversuche zählen",
+    "<b>Achtung</b>, Docker startet einen kranken Container nicht von allein neu"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>5 Zeilen</em>",
+   "sub": "Für dein nächstes Compose-File mit Datenbank."
+  }
+ ]
+}

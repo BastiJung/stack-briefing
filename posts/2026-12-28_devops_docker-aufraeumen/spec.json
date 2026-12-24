@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-28_devops_docker-aufraeumen",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Docker Docs, Prune unused Docker objects",
+  "Docker Docs, JSON File logging driver"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ docker system df",
+   "title": "Docker frisst <em>deine Platte.</em>",
+   "sub": "Alte Images und gestoppte Container bleiben liegen, bis du sie selbst löschst.",
+   "hero": "4",
+   "hero_label": "Befehle docker"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 04",
+   "title": "Die vier <em>Befehle</em>",
+   "points": [],
+   "term": "<span class=c># erst ansehen, was Platz belegt</span>\n<span class=k>docker</span> system df\n<span class=c># gestoppte Container löschen</span>\n<span class=k>docker</span> container prune\n<span class=c># Images ohne Container löschen</span>\n<span class=k>docker</span> image prune -a\n<span class=c># Build-Cache löschen</span>\n<span class=k>docker</span> builder prune"
+  },
+  {
+   "type": "points",
+   "kicker": "// vorher lesen",
+   "title": "Was dabei <em>verschwindet</em>",
+   "points": [
+    "<code>container prune</code> löscht <b>jeden</b> gestoppten Container",
+    "Was du behalten willst, vorher starten",
+    "Gelöschte Images lädt Docker beim nächsten Start neu, lokal gebaute nicht",
+    "Volumes bleiben unberührt"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// finger weg",
+   "title": "Der <em>gefährliche</em> Befehl",
+   "points": [
+    "<code>docker volume prune -a</code> löscht auch benannte Volumes ohne Container",
+    "Darin liegen oft Datenbanken und Uploads",
+    "Erst <code>docker volume ls</code> prüfen, dann ein <b>Backup</b>, dann löschen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// oft vergessen",
+   "title": "Logs wachsen <em>ohne Limit</em>",
+   "points": [],
+   "term": "<span class=c># /etc/docker/daemon.json</span>\n{\n  <span class=k>\"log-driver\":</span> \"json-file\",\n  <span class=k>\"log-opts\":</span> {\n    <span class=k>\"max-size\":</span> \"10m\",\n    <span class=k>\"max-file\":</span> \"3\"\n  }\n}\n<span class=c># danach Docker neu starten</span>\n<span class=c># gilt nur für neu erstellte Container</span>"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>4 Befehle</em>",
+   "sub": "Die nächste volle Platte kommt bestimmt."
+  }
+ ]
+}

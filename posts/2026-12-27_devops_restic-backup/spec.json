@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-27_devops_restic-backup",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "restic Dokumentation, Preparing a new repository",
+  "restic Dokumentation, Backing up, Restoring, Removing snapshots"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ restic backup",
+   "title": "Server Backup. <em>Verschlüsselt.</em>",
+   "sub": "Ein Backup zählt erst, wenn du es auch zurückholen kannst. Beides geht hier in vier Befehlen.",
+   "hero": "4",
+   "hero_label": "Befehle restic"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 04",
+   "title": "Die vier <em>Befehle</em>",
+   "points": [],
+   "term": "<span class=c># Ziel ist eine zweite Platte unter /mnt/backup</span>\n<span class=k>restic</span> -r /mnt/backup init\n<span class=k>restic</span> -r /mnt/backup backup /srv\n<span class=k>restic</span> -r /mnt/backup snapshots\n<span class=k>restic</span> -r /mnt/backup restore latest \\\n  --target /tmp/restore\n<span class=c># /srv ist der Ordner, den du sichern willst</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// was passiert",
+   "title": "Jeder Befehl <em>erklärt</em>",
+   "points": [
+    "<code>init</code> legt das Backup-Ziel an und fragt nach einem Passwort",
+    "<code>backup</code> überträgt beim nächsten Lauf nur, was neu ist",
+    "<code>snapshots</code> zeigt alle Stände",
+    "<code>restore latest</code> holt den neuesten Stand in einen eigenen Ordner"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// aufräumen",
+   "title": "Alte Stände <em>loswerden</em>",
+   "points": [],
+   "term": "<span class=k>restic</span> -r /mnt/backup forget \\\n  --keep-daily 7 --keep-weekly 4 \\\n  --prune --dry-run\n<span class=c># zeigt nur, was gelöscht würde</span>\n<span class=c># passt es, dann ohne --dry-run ausführen</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// wichtig",
+   "title": "Typische <em>Fehler</em>",
+   "points": [
+    "<b>Passwort weg heißt Backup weg.</b> Bewahr es nicht nur auf dem Server auf",
+    "Wiederherstellen nie getestet. Hol dir einmal im Monat eine Datei zurück",
+    "Bei Datenbanken vorher einen Dump machen, nicht nur den Ordner kopieren"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>4 Befehle</em>",
+   "sub": "Und teste heute noch, ob du eine Datei zurückbekommst."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-30_devops_proxmox-befehle",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Proxmox VE Dokumentation, qm und pct",
+  "Proxmox VE Dokumentation, vzdump und System Software Updates"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ qm list",
+   "title": "Proxmox. <em>Ohne Weboberfläche.</em>",
+   "sub": "Wenn die Oberfläche hängt oder du es eilig hast, reicht die Shell.",
+   "hero": "5",
+   "hero_label": "Befehle für die Shell"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 05",
+   "title": "Die fünf <em>Befehle</em>",
+   "points": [],
+   "term": "<span class=c># alle VMs, alle Container</span>\n<span class=k>qm</span> list\n<span class=k>pct</span> list\n<span class=c># Shell im Container 101</span>\n<span class=k>pct</span> enter 101\n<span class=c># Snapshot vor dem Update</span>\n<span class=k>pct</span> snapshot 101 vor_update\n<span class=c># Backup der VM 100</span>\n<span class=k>vzdump</span> 100 --storage local --compress zstd"
+  },
+  {
+   "type": "points",
+   "kicker": "// gut zu wissen",
+   "title": "Kleine <em>Unterschiede</em>",
+   "points": [
+    "<code>qm</code> ist für VMs, <code>pct</code> ist für Container",
+    "Snapshot einer VM geht mit <code>qm snapshot 100 vor_update</code>",
+    "Ohne <code>--compress</code> speichert vzdump das Backup unkomprimiert",
+    "<code>local</code> ist nur ein Beispiel, der Speicher muss Backups erlauben"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// schiefgegangen",
+   "title": "Zurück auf <em>vorher</em>",
+   "points": [],
+   "term": "<span class=k>pct</span> rollback 101 vor_update\n<span class=k>pct</span> start 101\n<span class=c># alles seit dem Snapshot ist dann weg</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// typische fehler",
+   "title": "Nicht <em>verwechseln</em>",
+   "points": [
+    "Ein Snapshot ist <b>kein Backup</b>. Stirbt die Platte, sind beide weg",
+    "Snapshots gehen nur, wenn dein Speicher sie unterstützt",
+    "Updates mit <code>apt full-upgrade</code>, nicht mit <code>apt upgrade</code>, davor warnt Proxmox selbst"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>5 Befehle</em>",
+   "sub": "Für den Tag, an dem die Oberfläche nicht lädt."
+  }
+ ]
+}

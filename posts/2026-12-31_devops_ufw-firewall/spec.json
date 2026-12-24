@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-31_devops_ufw-firewall",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Ubuntu, Handbuchseite ufw",
+  "Docker Docs, Packet filtering and firewalls"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ sudo ufw status verbose",
+   "title": "Firewall an. <em>Docker umgeht sie.</em>",
+   "sub": "Vier Befehle machen den Server dicht. Eine Lücke bleibt, wenn Docker darauf läuft.",
+   "hero": "4",
+   "hero_label": "Befehle ufw"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 04",
+   "title": "Die vier <em>Befehle</em>",
+   "points": [],
+   "term": "<span class=k>sudo</span> ufw default deny incoming\n<span class=c># SSH erlauben, bevor du einschaltest</span>\n<span class=k>sudo</span> ufw limit 22/tcp\n<span class=c># nur wenn ein Webserver läuft</span>\n<span class=k>sudo</span> ufw allow 443/tcp\n<span class=k>sudo</span> ufw enable"
+  },
+  {
+   "type": "points",
+   "kicker": "// was sie tun",
+   "title": "Jeder Befehl <em>erklärt</em>",
+   "points": [
+    "<code>default deny incoming</code> blockt alles, was du nicht erlaubst",
+    "<code>limit</code> bremst IPs mit 6 oder mehr Verbindungen in 30 Sekunden",
+    "<code>enable</code> gilt auch nach dem Neustart",
+    "<b>Ohne SSH-Regel sperrst du dich aus</b>"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// die lücke",
+   "title": "Docker geht <em>daran vorbei</em>",
+   "points": [
+    "Veröffentlichte Ports landen vor den UFW-Regeln",
+    "Dein Container ist erreichbar, obwohl UFW ihn blocken müsste",
+    "<code>ufw status</code> zeigt dir das nicht an"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// die lösung",
+   "title": "Port nur <em>lokal öffnen</em>",
+   "points": [],
+   "term": "<span class=c># docker-compose.yml, vorher</span>\nports: [\"8080:8080\"]\n<span class=c># nachher</span>\n<span class=k>ports:</span> [\"127.0.0.1:8080:8080\"]\n<span class=c># von außen nur noch über den Reverse Proxy</span>"
+  },
+  {
+   "type": "outro",
+   "title": "Schick das jemandem <em>mit Docker</em>",
+   "sub": "Viele merken erst spät, dass ihre Ports offen sind."
+  }
+ ]
+}

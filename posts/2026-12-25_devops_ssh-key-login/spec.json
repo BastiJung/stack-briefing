@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-25_devops_ssh-key-login",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "OpenSSH, Handbuchseiten ssh-keygen und ssh-copy-id",
+  "OpenSSH, Handbuchseite ssh_config"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ ssh heimserver",
+   "title": "SSH mit Key. <em>Ohne Passwort.</em>",
+   "sub": "Ihr habt gefragt, wie man nach dem Härten noch auf den Server kommt. So geht es.",
+   "hero": "4",
+   "hero_label": "Schritte bis zum Login"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 + 02",
+   "title": "Schlüssel <em>erzeugen und kopieren</em>",
+   "points": [],
+   "term": "<span class=c># auf deinem PC, nicht auf dem Server</span>\n<span class=k>ssh-keygen</span> -t ed25519\n<span class=k>ssh-copy-id</span> admin@192.168.178.20\n<span class=c># admin ist dein Nutzer auf dem Server</span>\n<span class=c># hier brauchst du das Passwort noch einmal</span>\n<span class=c># unter Windows geht das in der Git Bash</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// 03",
+   "title": "Einmal <em>eintragen</em>",
+   "points": [],
+   "term": "<span class=c># ~/.ssh/config auf deinem PC</span>\n<span class=k>Host</span> heimserver\n  <span class=k>HostName</span> 192.168.178.20\n  <span class=k>User</span> admin\n  <span class=k>IdentityFile</span> ~/.ssh/id_ed25519\n  <span class=k>IdentitiesOnly</span> yes"
+  },
+  {
+   "type": "points",
+   "kicker": "// 04",
+   "title": "Ab jetzt <em>reicht das</em>",
+   "points": [
+    "<code>ssh heimserver</code> statt Nutzer, IP und Passwort",
+    "<code>IdentitiesOnly yes</code> bietet dem Server nur den eingetragenen Schlüssel an",
+    "Gib dem Schlüssel eine <b>Passphrase</b>, dann nützt er einem Dieb allein nichts"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// wenn es klemmt",
+   "title": "Kurz <em>prüfen</em>",
+   "points": [
+    "<code>ssh -v heimserver</code> zeigt, welcher Schlüssel angeboten wird",
+    "<code>chmod 700 ~/.ssh</code> auf dem Server",
+    "<code>chmod 600 ~/.ssh/authorized_keys</code> auf dem Server",
+    "<b>Nie</b> die Datei ohne .pub weitergeben, das ist dein privater Schlüssel"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>4 Schritte</em>",
+   "sub": "Dann klappt der Login auch beim nächsten Server."
+  }
+ ]
+}
