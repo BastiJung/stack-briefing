@@ -1,0 +1,60 @@
+{
+ "slug": "2026-12-24_devops_cloudflare-tunnel",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "Cloudflare Docs, Cloudflare Tunnel",
+  "Cloudflare Docs, Create a locally-managed tunnel",
+  "Cloudflare Docs, Quick Tunnels"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ cloudflared tunnel run lab",
+   "title": "Cloudflare Tunnel. <em>Ohne offene Ports.</em>",
+   "sub": "Für Zugriff von außen gibst du meist Ports im Router frei. Mit einem Tunnel bleibt der Router zu.",
+   "hero": "4",
+   "hero_label": "Befehle cloudflared"
+  },
+  {
+   "type": "points",
+   "kicker": "// so funktioniert's",
+   "title": "Verbindung geht <em>nach außen</em>",
+   "points": [
+    "<code>cloudflared</code> baut von deinem Server eine ausgehende Verbindung zu Cloudflare auf",
+    "Keine Port-Freigabe, keine öffentliche IP, keine Änderung an der Firewall",
+    "Voraussetzung ist eine eigene Domain, deren Nameserver bei Cloudflare liegen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 bis 04",
+   "title": "Die vier <em>Befehle</em>",
+   "points": [],
+   "term": "<span class=c># vorher cloudflared per apt installieren</span>\n<span class=k>cloudflared</span> tunnel login\n<span class=k>cloudflared</span> tunnel create lab\n<span class=k>cloudflared</span> tunnel route dns lab app.domain.de\n<span class=k>cloudflared</span> tunnel run lab\n<span class=c># login öffnet den Browser\n# create zeigt die UUID an</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// config.yml",
+   "title": "Welcher Dienst <em>dahinter liegt</em>",
+   "points": [],
+   "term": "<span class=c># config.yml im Ordner .cloudflared</span>\n<span class=k>url:</span> http://localhost:8000\n<span class=k>tunnel:</span> &lt;UUID&gt;\n<span class=k>credentials-file:</span> /root/.cloudflared/&lt;UUID&gt;.json\n<span class=c># url ist dein Dienst im Heimnetz\n# als Dienst starten, siehe Doku</span>"
+  },
+  {
+   "type": "points",
+   "kicker": "// schnelltest",
+   "title": "Erst testen, <em>ohne Domain</em>",
+   "points": [
+    "<code>cloudflared tunnel --url http://localhost:8080</code> gibt dir eine trycloudflare.com-Adresse",
+    "Kein Konto und keine Domain nötig, aber nur zum Testen gedacht",
+    "Die Adresse ändert sich bei jedem Start",
+    "<b>Achtung</b>, jeder mit dem Link erreicht deinen Dienst. Nichts ohne eigenen Login freigeben"
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>4 Befehle</em>",
+   "sub": "Dann ist dein nächster Dienst ohne Port-Freigabe erreichbar."
+  }
+ ]
+}
