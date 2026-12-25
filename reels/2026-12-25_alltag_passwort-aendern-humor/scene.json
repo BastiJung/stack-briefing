@@ -1,0 +1,56 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Schon wieder Passwort ändern? Muss nicht sein.",
+ "sentences": [
+  {
+   "text": "Die Firma will schon wieder, dass du dein Passwort änderst?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Also wird aus Hund zwölf ganz kreativ Hund dreizehn.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Neues Passwort",
+    "items": [
+     "Vorher Hund12",
+     "Jetzt Hund13"
+    ],
+    "note": "sehr kreativ"
+   }
+  },
+  {
+   "text": "Dabei rät das BSI seit zweitausendzwanzig davon ab, Passwörter ohne Grund regelmäßig zu wechseln.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "BSI seit 2020",
+    "items": [
+     "Kein Wechsel nach Kalender",
+     "Ändern bei Verdacht"
+    ],
+    "note": "Sicherheitsbehörde des Bundes"
+   }
+  },
+  {
+   "text": "Ein starkes Passwort darfst du also behalten.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Lieber so",
+    "items": [
+     "Lang und einzigartig",
+     "Dann behalten"
+    ]
+   }
+  },
+  {
+   "text": "Hund dreizehn eher nicht.",
+   "pose": "neutral"
+  }
+ ]
+}
