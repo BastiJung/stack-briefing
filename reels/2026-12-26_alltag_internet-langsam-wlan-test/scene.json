@@ -1,0 +1,133 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Internet langsam? Vielleicht ist es das WLAN.",
+ "sentences": [
+  {
+   "text": "Dein Internet ist langsam, obwohl du einen schnellen Tarif bezahlst?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Vielleicht bremst nur dein WLAN und die Leitung ist in Ordnung.",
+   "pose": "denken",
+   "panel": {
+    "style": "list",
+    "title": "Wer bremst?",
+    "items": [
+     "Die Leitung",
+     "Oder dein WLAN"
+    ]
+   }
+  },
+  {
+   "text": "So findest du es heraus.",
+   "pose": "denken",
+   "panel": {
+    "style": "list",
+    "title": "Wer bremst?",
+    "items": [
+     "Die Leitung",
+     "Oder dein WLAN"
+    ]
+   }
+  },
+  {
+   "text": "Schließ einen Laptop per Kabel an den Router an und mach einen Speedtest.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Der Kabeltest",
+    "items": [
+     "Speedtest per Kabel",
+     "Speedtest per WLAN",
+     "Ergebnisse vergleichen"
+    ]
+   }
+  },
+  {
+   "text": "Dann machst du denselben Test per WLAN in dem Zimmer, wo es hakt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Der Kabeltest",
+    "items": [
+     "Speedtest per Kabel",
+     "Speedtest per WLAN",
+     "Ergebnisse vergleichen"
+    ]
+   }
+  },
+  {
+   "text": "Ist es per Kabel schnell und per WLAN lahm, liegt es am WLAN.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Router besser hinstellen",
+    "items": [
+     "Frei und mittig",
+     "Auf Augenhöhe",
+     "Weg von Mikrowelle"
+    ]
+   }
+  },
+  {
+   "text": "Dann stell den Router frei auf, mittig in der Wohnung und auf Augenhöhe.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Router besser hinstellen",
+    "items": [
+     "Frei und mittig",
+     "Auf Augenhöhe",
+     "Weg von Mikrowelle"
+    ]
+   }
+  },
+  {
+   "text": "Nicht in den Schrank, nicht auf den Boden und mit Abstand zur Mikrowelle.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Router besser hinstellen",
+    "items": [
+     "Frei und mittig",
+     "Auf Augenhöhe",
+     "Weg von Mikrowelle"
+    ]
+   }
+  },
+  {
+   "text": "Ist es auch per Kabel zu langsam, sprich mit deinem Anbieter.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Kabel auch langsam",
+    "items": [
+     "Anbieter kontaktieren",
+     "Breitbandmessung per Kabel"
+    ],
+    "note": "Tool der Bundesnetzagentur"
+   }
+  },
+  {
+   "text": "Als Nachweis zählt nur eine Messung per Kabel, mit der Breitbandmessung der Bundesnetzagentur.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Kabel auch langsam",
+    "items": [
+     "Anbieter kontaktieren",
+     "Breitbandmessung per Kabel"
+    ],
+    "note": "Tool der Bundesnetzagentur"
+   }
+  },
+  {
+   "text": "Schick das jemandem, der gerade über sein lahmes Internet schimpft.",
+   "pose": "neutral"
+  }
+ ]
+}
