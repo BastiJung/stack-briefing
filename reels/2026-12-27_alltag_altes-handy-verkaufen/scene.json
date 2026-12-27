@@ -1,0 +1,108 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Altes Handy verkaufen? Erst richtig abmelden.",
+ "sentences": [
+  {
+   "text": "Du willst dein altes Handy verkaufen und setzt es einfach zurück?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Dann kann es passieren, dass der Käufer es gar nicht benutzen kann.",
+   "pose": "warnen",
+   "warn": true,
+   "panel": {
+    "style": "warn",
+    "title": "Zurücksetzen reicht nicht",
+    "items": [
+     "Konto noch verbunden",
+     "Käufer sieht Sperre"
+    ]
+   }
+  },
+  {
+   "text": "Der Grund ist eine Sperre gegen Diebstahl, solange dein Konto noch verbunden ist.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Zurücksetzen reicht nicht",
+    "items": [
+     "Konto noch verbunden",
+     "Käufer sieht Sperre"
+    ]
+   }
+  },
+  {
+   "text": "Deshalb erst sichern, Fotos, Kontakte und Dokumente auf den Computer oder in die Cloud.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Vor dem Verkauf",
+    "items": [
+     "Daten sichern",
+     "Konto abmelden",
+     "Dann zurücksetzen"
+    ]
+   }
+  },
+  {
+   "text": "Beim iPhone schaltest du dann Wo ist aus und meldest dich von deinem Apple Account ab.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "So meldest du ab",
+    "items": [
+     "iPhone Wo ist aus",
+     "Apple Account abmelden",
+     "Android Google-Konto weg"
+    ]
+   }
+  },
+  {
+   "text": "Bei Android entfernst du dein Google-Konto vom Handy.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "So meldest du ab",
+    "items": [
+     "iPhone Wo ist aus",
+     "Apple Account abmelden",
+     "Android Google-Konto weg"
+    ]
+   }
+  },
+  {
+   "text": "Erst danach setzt du das Handy auf Werkseinstellungen zurück.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Vor dem Verkauf",
+    "items": [
+     "Daten sichern",
+     "Konto abmelden",
+     "Dann zurücksetzen"
+    ]
+   }
+  },
+  {
+   "text": "SIM-Karte und Speicherkarte nimmst du raus, eine Smartwatch entkoppelst du vorher.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Nicht vergessen",
+    "items": [
+     "SIM-Karte raus",
+     "Speicherkarte raus",
+     "Smartwatch entkoppeln"
+    ]
+   }
+  },
+  {
+   "text": "Speicher dir die Reihenfolge für deinen nächsten Handywechsel.",
+   "pose": "neutral"
+  }
+ ]
+}
