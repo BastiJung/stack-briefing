@@ -1,0 +1,58 @@
+{
+ "slug": "2027-01-02_devops_datenbank-backup",
+ "theme": "devops",
+ "date": "",
+ "sources": [
+  "PostgreSQL Doku, pg_dump und pg_dumpall",
+  "MySQL Doku, mysqldump",
+  "Docker Hub, offizielles MySQL Image",
+  "restic Doku und Proxmox VE Doku"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ pg_dumpall",
+   "title": "Datenbank Backup. <em>Ohne Stopp.</em>",
+   "sub": "Nur den Ordner einer laufenden Datenbank zu kopieren kann schiefgehen. So machst du es richtig.",
+   "hero": "3",
+   "hero_label": "Schritte Dump, restic, Cron"
+  },
+  {
+   "type": "points",
+   "kicker": "// /root/backup.sh",
+   "title": "Das ganze <em>Script</em>",
+   "points": [],
+   "term": "<span class=c>#!/bin/bash</span>\n<span class=k>set</span> -euo pipefail\n<span class=k>umask</span> 077\n<span class=k>export</span> PATH=$PATH:/usr/sbin:/usr/local/bin\n<span class=k>export</span> RESTIC_PASSWORD_FILE=/root/.restic-pw\n<span class=k>mkdir</span> -p /srv/dumps\n\n<span class=c># 1. Postgres</span>\n<span class=k>docker</span> exec postgres pg_dumpall -U postgres \\\n  &gt; /srv/dumps/postgres.sql\n\n<span class=c># 2. MySQL</span>\n<span class=k>docker</span> exec mysql sh -c 'exec mysqldump \\\n  --all-databases --single-transaction \\\n  -uroot -p\"$MYSQL_ROOT_PASSWORD\"' \\\n  &gt; /srv/dumps/mysql.sql\n\n<span class=c># 3. beides sichern</span>\n<span class=k>restic</span> -r /mnt/backup backup /srv"
+  },
+  {
+   "type": "points",
+   "kicker": "// was passiert",
+   "title": "Warum das <em>klappt</em>",
+   "points": [
+    "Ein Dump ist ein sauberer Stand, auch wenn gerade jemand schreibt",
+    "<code>--single-transaction</code> gilt für InnoDB, den Standard bei MySQL",
+    "<code>set -e</code> bricht ab, wenn ein Dump fehlschlägt",
+    "<code>postgres</code> und <code>mysql</code> sind Containernamen, setz deine ein"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// jede nacht um drei",
+   "title": "Einmal einrichten, <em>dann läuft es</em>",
+   "points": [],
+   "term": "<span class=c># Passwort vom restic Repo ablegen</span>\n<span class=k>nano</span> /root/.restic-pw\n<span class=k>chmod</span> 600 /root/.restic-pw\n\n<span class=c># einmal von Hand testen</span>\n<span class=k>chmod</span> 700 /root/backup.sh\n<span class=k>/root/backup.sh</span>\n\n<span class=c># dann crontab -e und diese Zeile rein</span>\n0 3 * * * /root/backup.sh"
+  },
+  {
+   "type": "points",
+   "kicker": "// lxc und rückweg",
+   "title": "Proxmox und <em>Wiederherstellen</em>",
+   "points": [],
+   "term": "<span class=c># Postgres im LXC 101, auf dem Proxmox Host</span>\n<span class=k>pct</span> exec 101 -- su - postgres -c pg_dumpall \\\n  &gt; /srv/dumps/lxc101.sql\n\n<span class=c># Rückweg, erst in einem leeren Container testen</span>\n<span class=k>docker</span> exec -i pg-test psql -U postgres \\\n  &lt; /srv/dumps/postgres.sql\n\n<span class=k>docker</span> exec -i mysql-test sh -c 'exec mysql \\\n  -uroot -p\"$MYSQL_ROOT_PASSWORD\"' \\\n  &lt; /srv/dumps/mysql.sql"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir <em>das Script</em>",
+   "sub": "Und spiel den Dump einmal testweise zurück, bevor du ihn brauchst."
+  }
+ ]
+}
