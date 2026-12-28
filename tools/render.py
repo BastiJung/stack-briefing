@@ -120,6 +120,10 @@ def render(spec_path, outdir, fmt="feed"):
     post = json.loads(pathlib.Path(spec_path).read_text())
     out = pathlib.Path(outdir); out.mkdir(parents=True, exist_ok=True)
     slides = post["slides"]
+    if post.get("layout", "dunkel") != "dunkel":
+        if not story: sys.exit("Die neuen Layouts gibt es nur im Format story")
+        import layouts
+        return layouts.render(post, out)
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = b.new_page(viewport={"width": W, "height": h})

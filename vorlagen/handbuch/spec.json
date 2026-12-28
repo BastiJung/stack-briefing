@@ -1,0 +1,157 @@
+{
+ "slug": "vorlage_handbuch",
+ "theme": "devops",
+ "layout": "handbuch",
+ "date": "",
+ "seite": 37,
+ "sources": [
+  "Docker, Dokumentation zu Volumes",
+  "Docker, Dokumentation zu Bind Mounts"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "kapitel": "Heimserver, Kapitel 4",
+   "title": "Wo wohnen deine Daten?",
+   "text": "Volume und Bind Mount einfach erklärt",
+   "figur": [
+    {
+     "form": "kiste",
+     "x": 8,
+     "y": 70,
+     "w": 390,
+     "h": 310,
+     "tiefe": 80,
+     "text": "Container"
+    },
+    {
+     "form": "pfeil",
+     "x": 490,
+     "y": 220,
+     "w": 66
+    },
+    {
+     "form": "zylinder",
+     "x": 570,
+     "y": 100,
+     "w": 240,
+     "h": 250,
+     "text": "Daten"
+    }
+   ],
+   "bildtext": "Abb. 1 Der Container geht, die Daten bleiben"
+  },
+  {
+   "type": "points",
+   "kapitel": "4.1 Volume",
+   "title": "Docker räumt für dich ein",
+   "text": "Ein Volume legt Docker selbst an und verwaltet es. Du gibst ihm nur einen Namen.",
+   "term": "volumes:\n  - db_daten:/var/lib/postgresql/data",
+   "figur": [
+    {
+     "form": "kiste",
+     "x": 8,
+     "y": 60,
+     "w": 740,
+     "h": 310
+    },
+    {
+     "form": "zylinder",
+     "x": 60,
+     "y": 150,
+     "w": 190,
+     "h": 150,
+     "text": "db_daten"
+    },
+    {
+     "form": "zylinder",
+     "x": 285,
+     "y": 150,
+     "w": 190,
+     "h": 150,
+     "text": "fotos"
+    },
+    {
+     "form": "zylinder",
+     "x": 510,
+     "y": 150,
+     "w": 190,
+     "h": 150,
+     "text": "cache"
+    }
+   ],
+   "bildtext": "Abb. 2 Bleibt auch ohne Container erhalten"
+  },
+  {
+   "type": "points",
+   "kapitel": "4.2 Bind Mount",
+   "title": "Du zeigst auf deinen Ordner",
+   "text": "Ein Bind Mount nimmt einen Ordner vom Server und legt ihn in den Container.",
+   "term": "volumes:\n  - ./Caddyfile:/etc/caddy/Caddyfile",
+   "figur": [
+    {
+     "form": "ordner",
+     "x": 8,
+     "y": 80,
+     "w": 340,
+     "h": 280,
+     "text": "Ordner"
+    },
+    {
+     "form": "pfeil",
+     "x": 375,
+     "y": 230,
+     "w": 80
+    },
+    {
+     "form": "kiste",
+     "x": 480,
+     "y": 80,
+     "w": 270,
+     "h": 280,
+     "text": "Container"
+    }
+   ],
+   "bildtext": "Abb. 3 Gut für Konfiguration und Medien"
+  },
+  {
+   "type": "points",
+   "kapitel": "4.3 Achtung",
+   "title": "Leerer Ordner, leere App",
+   "text": "Ein Bind Mount verdeckt, was im Container schon an der Stelle liegt. Gelöscht ist nichts. Ohne den Mount neu angelegt, sind die Dateien wieder da.",
+   "figur": [
+    {
+     "form": "blatt",
+     "x": 360,
+     "y": 90,
+     "w": 440,
+     "h": 230,
+     "gestrichelt": true
+    },
+    {
+     "form": "blatt",
+     "x": 60,
+     "y": 50,
+     "w": 480,
+     "h": 310,
+     "text": "dein Ordner, leer"
+    },
+    {
+     "form": "text",
+     "x": 545,
+     "y": 90,
+     "w": 250,
+     "h": 230,
+     "text": "verdeckt"
+    }
+   ],
+   "bildtext": "Abb. 4 Wie ein Blatt über dem anderen"
+  },
+  {
+   "type": "outro",
+   "kapitel": "4.4 Merksatz",
+   "title": "Speicher dir die Seite",
+   "text": "Daten der App gehören ins Volume. Deine eigenen Dateien kommen per Bind Mount hinein."
+  }
+ ]
+}

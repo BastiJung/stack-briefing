@@ -14,6 +14,7 @@ Bilder und Quellen für den Instagram-Account **@stack.briefing**: tägliche IT-
 - `reels/<datum>_<thema>_<slug>/`: Reels mit `reel.html` (Animation), `reel.mp4` und `caption.md`
 - `tools/render_reel.py`: rendert ein Reel aus `reel.html`
 - `tools/stacky/`: Reels mit dem Maskottchen Stacky und eingesprochener Stimme (Posen, Renderer, Anleitung in `tools/stacky/README.md`)
+- `tools/layouts.py` und `vorlagen/`: Layouts Kassenbon, Linienplan und Handbuch, Anleitung in `vorlagen/README.md`
 - `tools/stilcheck.py`: prüft Slides und Captions auf Gedankenstriche, Doppelpunkte und Semikolons
 - `brand/`: Profilbilder
 

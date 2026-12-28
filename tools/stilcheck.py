@@ -12,15 +12,24 @@ def clean(s):
     s = re.sub(r"<[^>]+>", "", s)
     return re.sub(r"&[a-z]+;", " ", s)
 
+def texte(v):
+    """Alle sichtbaren Texte aus verschachtelten Listen und Zeichnungen."""
+    if isinstance(v, str): yield v
+    elif isinstance(v, dict):
+        if "text" in v: yield v["text"]
+    elif isinstance(v, list):
+        for x in v: yield from texte(x)
+
 def main(folder):
     d = pathlib.Path(folder); hits = []
     spec = json.loads((d / "spec.json").read_text())
     for i, sl in enumerate(spec["slides"], 1):
         for k, v in sl.items():
-            if k in ("term", "prompt", "type", "hero"):
+            if k in ("term", "prompt", "type", "hero", "chip"):
                 continue
-            for x in v if isinstance(v, list) else [v]:
-                if isinstance(x, str) and BAD.search(clean(x)):
+            if k == "schritte": v = [x[0] for x in v]
+            for x in texte(v):
+                if BAD.search(clean(x)):
                     hits.append(f"Slide {i} {k}: {x}")
     for x in spec.get("sources", []):
         if BAD.search(x): hits.append(f"sources: {x}")
