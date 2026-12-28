@@ -1,0 +1,84 @@
+{
+ "audio": "voice.m4a",
+ "category": "KI",
+ "category_color": "#A78BFA",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Klingt wie dein Kind und ist nur KI?",
+ "sentences": [
+  {
+   "text": "Was, wenn dein Kind anruft, weint und Geld braucht, aber es gar nicht dein Kind ist?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Beim Betrug mit KI-Stimme reichen laut Verbraucherzentrale wenige Sekunden Audio, etwa aus Social Media.",
+   "pose": "warnen",
+   "warn": true,
+   "panel": {
+    "style": "warn",
+    "title": "Stimme geklont",
+    "items": [
+     "Wenige Sekunden Audio",
+     "Zum Beispiel Social Media"
+    ]
+   }
+  },
+  {
+   "text": "Dann kommt der Schockanruf mit angeblichem Unfall, und am Ende geht es um Geld.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Typischer Schockanruf",
+    "items": [
+     "Angeblicher Unfall",
+     "Druck am Telefon",
+     "Am Ende Geld"
+    ]
+   }
+  },
+  {
+   "text": "Dein Schutz ist ein Codewort, das nur deine Familie kennt und das nirgends online steht.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Euer Schutz",
+    "items": [
+     "Geheimes Codewort",
+     "Nur Familie kennt es",
+     "Nirgends online"
+    ]
+   }
+  },
+  {
+   "text": "Kennt der Anrufer es nicht, legst du auf und rufst selbst unter der bekannten Nummer zurück.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Kein Codewort?",
+    "items": [
+     "Auflegen",
+     "Bekannte Nummer wählen"
+    ],
+    "note": "Angezeigte Nummern lassen sich fälschen"
+   }
+  },
+  {
+   "text": "Denn auch die angezeigte Nummer lässt sich fälschen.",
+   "pose": "warnen",
+   "warn": true,
+   "panel": {
+    "style": "numbered",
+    "title": "Kein Codewort?",
+    "items": [
+     "Auflegen",
+     "Bekannte Nummer wählen"
+    ],
+    "note": "Angezeigte Nummern lassen sich fälschen"
+   }
+  },
+  {
+   "text": "Schick das deinen Eltern und vereinbart zusammen euer Codewort.",
+   "pose": "neutral"
+  }
+ ]
+}
