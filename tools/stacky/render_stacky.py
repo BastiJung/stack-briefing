@@ -322,6 +322,8 @@ def main():
     for si in sorted(set(w["sent"] for w in words)):
         cur = []
         for w in [x for x in words if x["sent"] == si]:
+            if cur and sum(len(x["w"]) for x in cur) + len(w["w"]) > 26:  # sehr lange Woerter allein zeigen
+                chunks.append(cur); cur = []
             cur.append(w)
             if len(cur) == 3 or sum(len(x["w"]) for x in cur) > 14 or w["w"][-1] in ".,?!":
                 chunks.append(cur); cur = []
