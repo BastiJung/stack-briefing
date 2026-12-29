@@ -1,0 +1,26 @@
+{
+ "audio": "voice.m4a",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Steckt deine Mail in einem Datenleck?",
+ "sentences": [
+  {"text": "Steckt deine E-Mail-Adresse schon in einem Datenleck?", "pose": "staunen"},
+  {"text": "Das kannst du selbst prüfen.", "pose": "sprechen",
+   "panel": {"style": "numbered", "title": "3 seriöse Prüfseiten", "items": ["HPI Identity Leak Checker", "Leak Checker Uni Bonn", "Have I Been Pwned"], "note": "Empfohlen von der Verbraucherzentrale"}},
+  {"text": "Die Verbraucherzentrale nennt drei seriöse Seiten, den Identity Leak Checker vom Hasso-Plattner-Institut, den Leak Checker der Uni Bonn und Have I Been Pwned.", "pose": "zeigen",
+   "panel": {"style": "numbered", "title": "3 seriöse Prüfseiten", "items": ["HPI Identity Leak Checker", "Leak Checker Uni Bonn", "Have I Been Pwned"], "note": "Empfohlen von der Verbraucherzentrale"}},
+  {"text": "Beim Hasso-Plattner-Institut gibst du deine Adresse ein und bekommst das Ergebnis per Mail an genau diese Adresse.", "pose": "sprechen",
+   "panel": {"style": "check", "title": "So läuft der Test", "items": ["Adresse eingeben", "Ergebnis kommt per Mail"]}},
+  {"text": "Und wenn du drin bist?", "pose": "denken"},
+  {"text": "Das heißt noch nicht, dass jemand deine Daten schon missbraucht hat.", "pose": "sprechen",
+   "panel": {"style": "list", "title": "Treffer im Leak", "items": ["Kein Beweis für Missbrauch", "Aber höheres Risiko"]}},
+  {"text": "Aber ändere sofort das Passwort, auch überall dort, wo du dasselbe benutzt.", "pose": "warnen", "warn": true,
+   "panel": {"style": "warn", "title": "Jetzt handeln", "items": ["Passwort sofort ändern", "Auch bei gleichem Passwort", "Zwei-Faktor einschalten"]}},
+  {"text": "Und schalte, wo es geht, die Zwei-Faktor-Anmeldung ein.", "pose": "sprechen",
+   "panel": {"style": "warn", "title": "Jetzt handeln", "items": ["Passwort sofort ändern", "Auch bei gleichem Passwort", "Zwei-Faktor einschalten"]}},
+  {"text": "Speicher dir die drei Seiten für deinen nächsten Check.", "pose": "neutral",
+   "panel": {"style": "numbered", "title": "3 seriöse Prüfseiten", "items": ["HPI Identity Leak Checker", "Leak Checker Uni Bonn", "Have I Been Pwned"]}}
+ ]
+}
