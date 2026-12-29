@@ -436,7 +436,11 @@ def main():
             p = os.path.join(folder, f"still_{f / FPS:.1f}s.png"); frame.write_to_png(p); print(p); continue
         frame.flush(); ff.stdin.write(bytes(frame.get_data()))
     if ff:
-        ff.stdin.close(); ff.wait(); print(out, f"{DUR:.1f}s")
+        ff.stdin.close(); ff.wait()
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from lautheit import angleichen
+        vor, nach = angleichen(out)
+        print(out, f"{DUR:.1f}s", f"Ton {vor:.1f} -> {nach:.1f} LUFS")
 
 
 if __name__ == "__main__":

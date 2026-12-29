@@ -5,6 +5,7 @@ Reels mit dem Maskottchen Stacky (kleiner Server-Roboter), Basti spricht den Tex
 ## Dateien
 
 - `render_stacky.py` baut aus Sprachaufnahme, Skript und `scene.json` ein fertiges Reel (1080×1920, 30 fps)
+- `lautheit.py` hebt den Ton auf etwa minus 15 LUFS an, läuft beim Rendern automatisch mit (Entscheidung von Basti am 29.12.2026)
 - `poses/` Stacky in sechs Posen, jeweils mit Mund zu (`_closed`) und offen (`_open`), 720×864 PNG mit Transparenz
   - `staunen` für den Hook, `warnen` für Lücken und Betrug, `zeigen` für Quellen und Screenshots,
     `denken` für Fragen, `sprechen` für Tipps, `neutral` für den Abschluss
