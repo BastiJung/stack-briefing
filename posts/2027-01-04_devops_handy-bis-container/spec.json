@@ -1,0 +1,59 @@
+{
+ "slug": "2027-01-04_devops_handy-bis-container",
+ "theme": "devops",
+ "layout": "linienplan",
+ "date": "",
+ "sources": [
+  "AdGuard Home, Dokumentation",
+  "Caddy, Automatic HTTPS",
+  "Docker, Bridge-Netzwerke"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Vom Handy bis zum Container",
+   "text": "Eine Adresse, drei Haltestellen und kein offener Port im Router.",
+   "start": "Dein Handy"
+  },
+  {
+   "type": "points",
+   "title": "Halt 1<br>DNS",
+   "text": "Dein Handy fragt, wohin filme.example.de gehört. Dein DNS im Heimnetz kennt die Antwort.",
+   "chip": "192.168.1.10",
+   "note": "Ein Eintrag bei AdGuard Home oder Pi-hole reicht"
+  },
+  {
+   "type": "points",
+   "title": "Halt 2<br>Reverse Proxy",
+   "text": "Er nimmt alles auf Port 443 an, kümmert sich um HTTPS und liest den Namen.",
+   "chip": "filme.example.de",
+   "note": "Ohne offene Ports kommt das Zertifikat per DNS-Challenge"
+  },
+  {
+   "type": "points",
+   "title": "Endstation<br>Container",
+   "text": "Der Proxy reicht die Anfrage intern weiter. Der Port muss dafür nicht nach außen veröffentlicht sein.",
+   "chip": "jellyfin:8096",
+   "note": "Proxy und Container brauchen dafür dasselbe Docker Netz"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir den Plan",
+   "schritte": [
+    [
+     "DNS prüfen",
+     "nslookup filme.example.de"
+    ],
+    [
+     "Proxy prüfen",
+     "curl -I https://filme.example.de"
+    ],
+    [
+     "Container prüfen",
+     "docker ps"
+    ]
+   ],
+   "pose": "denken"
+  }
+ ]
+}

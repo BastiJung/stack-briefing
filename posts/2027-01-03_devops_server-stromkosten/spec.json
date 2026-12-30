@@ -1,0 +1,111 @@
+{
+ "slug": "2027-01-03_devops_server-stromkosten",
+ "theme": "devops",
+ "layout": "kassenbon",
+ "date": "",
+ "sources": [
+  "BDEW Strompreisanalyse, Oktober 2026",
+  "Eigene Rechnung"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Was dein Server im Jahr kostet",
+   "rows": [
+    [
+     "Mini PC, 10 W",
+     "32,41"
+    ],
+    [
+     "NAS, 25 W",
+     "81,03"
+    ],
+    [
+     "Alter Tower, 60 W",
+     "194,47"
+    ],
+    [
+     "Switch, 8 W",
+     "25,93"
+    ]
+   ],
+   "total": [
+    "Summe",
+    "333,84 €"
+   ],
+   "note": "Rechenbeispiel, 24 Stunden am Tag bei 37 Cent pro kWh"
+  },
+  {
+   "type": "points",
+   "title": "1 Watt kostet 3,24 € im Jahr",
+   "rows": [
+    [
+     "1 Watt",
+     ""
+    ],
+    [
+     "mal 8.760 Stunden",
+     "8,76 kWh"
+    ],
+    [
+     "mal 37 Cent",
+     "3,24 €"
+    ]
+   ],
+   "text": "Merk dir einfach die 3. Watt mal 3 ergibt grob deine Euro im Jahr.",
+   "note": "37 Cent sind der Durchschnitt für Haushalte 2026 laut BDEW. Dein Tarif kann günstiger sein."
+  },
+  {
+   "type": "points",
+   "title": "Lies deinen Posten ab",
+   "rows": [
+    [
+     "5 W",
+     "16,21 €"
+    ],
+    [
+     "15 W",
+     "48,62 €"
+    ],
+    [
+     "30 W",
+     "97,24 €"
+    ],
+    [
+     "50 W",
+     "162,06 €"
+    ],
+    [
+     "100 W",
+     "324,12 €"
+    ]
+   ],
+   "text": "Miss an der Steckdose. Auf dem Netzteil steht nur das Maximum."
+  },
+  {
+   "type": "points",
+   "title": "Hier gibt es Rabatt",
+   "rows": [
+    [
+     "Alter Tower, 60 W",
+     "194,47"
+    ],
+    [
+     "Mini PC, 10 W",
+     "32,41"
+    ]
+   ],
+   "total": [
+    "Gespart",
+    "162,06 €"
+   ],
+   "text": "Erst messen, dann kaufen. Kostet der Mini PC 200 €, hat er sich nach etwa 15 Monaten bezahlt gemacht."
+  },
+  {
+   "type": "outro",
+   "title": "Was steht auf deinem Bon?",
+   "text": "Schreib deine Watt in die Kommentare.",
+   "pose": "staunen"
+  }
+ ]
+}
