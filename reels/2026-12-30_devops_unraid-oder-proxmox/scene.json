@@ -1,0 +1,152 @@
+{
+ "audio": "voice.m4a",
+ "category": "HOMELAB",
+ "category_color": "#4ADE80",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Unraid oder Proxmox? Was passt zu dir?",
+ "sentences": [
+  {
+   "text": "Unraid oder Proxmox, welches System gehört auf deinen ersten Homeserver?",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das ist Teil drei von Homelab von null.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Zwei Wege",
+    "items": [
+     "Unraid für Speicher",
+     "Proxmox für VMs"
+    ]
+   }
+  },
+  {
+   "text": "Beide machen aus einem Rechner einen Server, mit anderem Schwerpunkt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Zwei Wege",
+    "items": [
+     "Unraid für Speicher",
+     "Proxmox für VMs"
+    ]
+   }
+  },
+  {
+   "text": "Unraid ist vor allem ein Datenspeicher.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Unraid",
+    "items": [
+     "Platten mischen",
+     "Größte wird Parität",
+     "Ab 49 Dollar"
+    ],
+    "note": "30 Tage kostenlos testen"
+   }
+  },
+  {
+   "text": "Du kannst Festplatten unterschiedlicher Größe mischen.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Unraid",
+    "items": [
+     "Platten mischen",
+     "Größte wird Parität",
+     "Ab 49 Dollar"
+    ],
+    "note": "30 Tage kostenlos testen"
+   }
+  },
+  {
+   "text": "Die größte wird zur Paritätsplatte, damit lässt sich eine kaputte Platte wiederherstellen.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Unraid",
+    "items": [
+     "Platten mischen",
+     "Größte wird Parität",
+     "Ab 49 Dollar"
+    ],
+    "note": "30 Tage kostenlos testen"
+   }
+  },
+  {
+   "text": "Unraid kostet ab neunundvierzig Dollar, testen kannst du es dreißig Tage kostenlos.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Unraid",
+    "items": [
+     "Platten mischen",
+     "Größte wird Parität",
+     "Ab 49 Dollar"
+    ],
+    "note": "30 Tage kostenlos testen"
+   }
+  },
+  {
+   "text": "Proxmox ist für virtuelle Maschinen gemacht, also Computer im Computer, und für Container.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "list",
+    "title": "Proxmox",
+    "items": [
+     "VMs und Container",
+     "Open Source, kostenlos",
+     "Abo nur für Support"
+    ]
+   }
+  },
+  {
+   "text": "Es ist Open Source und kostenlos, ein Abo bringt nur Support und einen eigenen Update-Kanal.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Proxmox",
+    "items": [
+     "VMs und Container",
+     "Open Source, kostenlos",
+     "Abo nur für Support"
+    ]
+   }
+  },
+  {
+   "text": "Was passt zu dir?",
+   "pose": "denken"
+  },
+  {
+   "text": "Willst du hauptsächlich Fotos und Filme ablegen, passt Unraid gut.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Was passt zu dir",
+    "items": [
+     "Daten ablegen, Unraid",
+     "Viel testen, Proxmox"
+    ]
+   }
+  },
+  {
+   "text": "Willst du viel ausprobieren und Systeme trennen, passt Proxmox besser.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Was passt zu dir",
+    "items": [
+     "Daten ablegen, Unraid",
+     "Viel testen, Proxmox"
+    ]
+   }
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil wissen willst, was Docker ist.",
+   "pose": "neutral"
+  }
+ ]
+}

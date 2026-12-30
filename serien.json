@@ -1,7 +1,7 @@
 {
  "homelab-von-null": {
   "titel": "Homelab von null",
-  "teil": 2,
+  "teil": 3,
   "folgen": [
    {
     "teil": 1,
@@ -12,6 +12,11 @@
     "teil": 2,
     "thema": "Hardware für den Anfang",
     "ordner": "reels/2026-12-23_devops_homeserver-hardware"
+   },
+   {
+    "teil": 3,
+    "thema": "Unraid oder Proxmox",
+    "ordner": "reels/2026-12-30_devops_unraid-oder-proxmox"
    }
   ]
  },
