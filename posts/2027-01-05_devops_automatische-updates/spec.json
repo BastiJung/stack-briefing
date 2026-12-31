@@ -1,0 +1,63 @@
+{
+ "slug": "2027-01-05_devops_automatische-updates",
+ "theme": "devops",
+ "layout": "handbuch",
+ "date": "",
+ "seite": 12,
+ "sources": [
+  "Ubuntu Server Doku, Automatic updates"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "kapitel": "Linux-Server, Kapitel 1",
+   "title": "Automatische Updates für deinen Server",
+   "text": "Sicherheitsupdates mit unattended-upgrades in vier Schritten",
+   "figur": [
+    {"form": "kiste", "x": 8, "y": 80, "w": 360, "h": 290, "tiefe": 70, "text": "Server"},
+    {"form": "pfeil", "x": 470, "y": 220, "w": 66},
+    {"form": "blatt", "x": 570, "y": 70, "w": 240, "h": 300, "text": "Update"}
+   ],
+   "bildtext": "Abb. 1 Läuft jeden Tag, auch ohne dich"
+  },
+  {
+   "type": "points",
+   "kapitel": "1.1 Installieren",
+   "title": "Meist schon an Bord",
+   "text": "Auf Ubuntu ist das Paket standardmäßig installiert. Fehlt es, holst du es so.",
+   "term": "sudo apt install unattended-upgrades"
+  },
+  {
+   "type": "points",
+   "kapitel": "1.2 Einschalten",
+   "title": "Zwei Zeilen, einmal am Tag",
+   "text": "Datei /etc/apt/apt.conf.d/20auto-upgrades. Die 1 heißt täglich, die 0 schaltet ab.",
+   "term": "APT::Periodic::Update-Package-Lists \"1\";\nAPT::Periodic::Unattended-Upgrade \"1\";"
+  },
+  {
+   "type": "points",
+   "kapitel": "1.3 Testen",
+   "title": "Erst nur so tun",
+   "text": "Der Probelauf zeigt, was passieren würde, und ändert nichts. Protokolle liegen in /var/log/unattended-upgrades.",
+   "term": "sudo unattended-upgrade -v --dry-run"
+  },
+  {
+   "type": "points",
+   "kapitel": "1.4 Achtung",
+   "title": "Neustart und fremde Quellen",
+   "points": [
+    "Ab Werk startet der Server nicht selbst neu",
+    "Automatic-Reboot true startet ohne Rückfrage neu",
+    "Dann lieber eine feste Uhrzeit nachts setzen",
+    "Pakete aus fremden Repos nur über Allowed-Origins"
+   ]
+  },
+  {
+   "type": "outro",
+   "kapitel": "1.5 Merksatz",
+   "title": "Speicher dir die Seite",
+   "text": "Sicherheitsupdates laufen dann täglich von selbst. Den Neustart planst du bewusst.",
+   "pose": "zeigen"
+  }
+ ]
+}
