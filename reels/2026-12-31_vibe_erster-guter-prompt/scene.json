@@ -1,0 +1,132 @@
+{
+ "audio": "voice.m4a",
+ "category": "VIBE CODING",
+ "category_color": "#34D399",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Dein erster Prompt? Lass die KI nicht raten.",
+ "sentences": [
+  {
+   "text": "Bau mir eine Einkaufsliste.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Bei so einem Prompt muss die KI fast alles raten.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Das ist Teil drei von Vibe Coding von null, und es geht um den ersten guten Prompt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Vier Fragen vorher",
+    "items": [
+     "Was ist die App?",
+     "Für wen?",
+     "Warum nutzt man sie?",
+     "Wichtigste Aktion"
+    ]
+   }
+  },
+  {
+   "text": "Lovable rät, vorher vier Fragen zu klären.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Vier Fragen vorher",
+    "items": [
+     "Was ist die App?",
+     "Für wen?",
+     "Warum nutzt man sie?",
+     "Wichtigste Aktion"
+    ]
+   }
+  },
+  {
+   "text": "Was ist die App, für wen ist sie, warum nutzt man sie, und was ist die eine wichtigste Aktion?",
+   "pose": "denken",
+   "panel": {
+    "style": "numbered",
+    "title": "Vier Fragen vorher",
+    "items": [
+     "Was ist die App?",
+     "Für wen?",
+     "Warum nutzt man sie?",
+     "Wichtigste Aktion"
+    ]
+   }
+  },
+  {
+   "text": "Schreib also lieber, eine Einkaufsliste für deine WG, in die jeder Sachen einträgt und abhakt.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Konkret statt vage",
+    "items": [
+     "Einkaufsliste für die WG",
+     "Eintragen und abhaken",
+     "Ruhig und übersichtlich"
+    ]
+   }
+  },
+  {
+   "text": "Beschreib auch, wie sich die App anfühlen soll, etwa ruhig und übersichtlich.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Konkret statt vage",
+    "items": [
+     "Einkaufsliste für die WG",
+     "Eintragen und abhaken",
+     "Ruhig und übersichtlich"
+    ]
+   }
+  },
+  {
+   "text": "Und halt die erste Version klein.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Erste Version klein",
+    "items": [
+     "Ein Bildschirm",
+     "Beispieldaten",
+     "Noch kein Login"
+    ],
+    "note": "eine Änderung pro Prompt"
+   }
+  },
+  {
+   "text": "Ein Bildschirm, Beispieldaten und noch kein Login.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Erste Version klein",
+    "items": [
+     "Ein Bildschirm",
+     "Beispieldaten",
+     "Noch kein Login"
+    ],
+    "note": "eine Änderung pro Prompt"
+   }
+  },
+  {
+   "text": "Danach baust du in kleinen Schritten weiter, mit einer Änderung pro Prompt.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "numbered",
+    "title": "Erste Version klein",
+    "items": [
+     "Ein Bildschirm",
+     "Beispieldaten",
+     "Noch kein Login"
+    ],
+    "note": "eine Änderung pro Prompt"
+   }
+  },
+  {
+   "text": "Folg Stack Briefing, wenn du im nächsten Teil die erste eigene App bauen willst.",
+   "pose": "neutral"
+  }
+ ]
+}

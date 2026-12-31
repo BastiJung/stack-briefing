@@ -22,7 +22,7 @@
  },
  "vibe-coding-von-null": {
   "titel": "Vibe Coding von null",
-  "teil": 2,
+  "teil": 3,
   "folgen": [
    {
     "teil": 1,
@@ -33,6 +33,11 @@
     "teil": 2,
     "thema": "Welches Tool für den Anfang",
     "ordner": "reels/2026-12-24_vibe_vibe-coding-tool-anfaenger"
+   },
+   {
+    "teil": 3,
+    "thema": "Der erste gute Prompt",
+    "ordner": "reels/2026-12-31_vibe_erster-guter-prompt"
    }
   ]
  }
