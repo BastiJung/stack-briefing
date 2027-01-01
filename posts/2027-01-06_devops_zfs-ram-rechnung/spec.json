@@ -1,0 +1,87 @@
+{
+ "slug": "2027-01-06_devops_zfs-ram-rechnung",
+ "theme": "devops",
+ "layout": "kassenbon",
+ "date": "",
+ "sources": [
+  "Proxmox Wiki, ZFS on Linux",
+  "Eigene Rechnung"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Wie viel RAM ZFS braucht",
+   "rows": [
+    [
+     "Basis",
+     "2 GiB"
+    ],
+    [
+     "8 TiB Pool, je TiB 1 GiB",
+     "8 GiB"
+    ]
+   ],
+   "total": [
+    "ARC mindestens",
+    "10 GiB"
+   ],
+   "note": "Faustregel aus dem Proxmox Wiki, Rechenbeispiel mit 8 TiB Pool"
+  },
+  {
+   "type": "points",
+   "title": "So viel nimmt ZFS von selbst",
+   "rows": [
+    [
+     "Neu ab Proxmox 8.1",
+     "10 % RAM"
+    ],
+    [
+     "Obergrenze",
+     "16 GiB"
+    ],
+    [
+     "Älter als 8.1",
+     "50 bis 62,5 %"
+    ]
+   ],
+   "text": "Bei 64 GiB RAM sind 10 % also 6,4 GiB für den ARC.",
+   "note": "Der ARC ist der Lesecache von ZFS im Arbeitsspeicher."
+  },
+  {
+   "type": "points",
+   "title": "Lies deinen Posten ab",
+   "rows": [
+    [
+     "1 TiB Pool",
+     "3 GiB"
+    ],
+    [
+     "4 TiB Pool",
+     "6 GiB"
+    ],
+    [
+     "8 TiB Pool",
+     "10 GiB"
+    ],
+    [
+     "16 TiB Pool",
+     "18 GiB"
+    ]
+   ],
+   "text": "2 GiB Basis plus 1 GiB je TiB Speicher. Der Rest bleibt für deine VMs."
+  },
+  {
+   "type": "points",
+   "title": "Limit dauerhaft setzen",
+   "term": "# /etc/modprobe.d/zfs.conf\noptions zfs zfs_arc_max=8589934592\n\nupdate-initramfs -u -k all",
+   "text": "8589934592 Bytes sind 8 GiB. Danach neu starten.",
+   "note": "update-initramfs nur, wenn das System selbst auf ZFS liegt. Nicht unter zfs_arc_min gehen, sonst wird der Wert ignoriert."
+  },
+  {
+   "type": "outro",
+   "title": "Passt dein RAM zum Pool?",
+   "text": "Speicher dir die Rechnung für deinen nächsten Pool.",
+   "pose": "zeigen"
+  }
+ ]
+}
