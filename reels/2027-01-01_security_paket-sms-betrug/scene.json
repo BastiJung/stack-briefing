@@ -1,0 +1,85 @@
+{
+ "audio": "voice.m4a",
+ "category": "SECURITY",
+ "category_color": "#F87171",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Paket hängt fest? Achtung, Fake-SMS",
+ "sentences": [
+  {
+   "text": "Dein Paket hängt fest und du sollst nur kurz die Adresse bestätigen?",
+   "pose": "staunen"
+  },
+  {
+   "text": "So beginnt ein typischer Paket-SMS-Betrug.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Typische Fake-Zeichen",
+    "items": [
+     "Link auf fremde Seite",
+     "Kleine Gebühr verlangt",
+     "Zeitdruck"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Der Link führt auf eine fremde Seite, nicht zum Paketdienst.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "warn",
+    "title": "Typische Fake-Zeichen",
+    "items": [
+     "Link auf fremde Seite",
+     "Kleine Gebühr verlangt",
+     "Zeitdruck"
+    ]
+   }
+  },
+  {
+   "text": "Dort sollst du eine kleine Gebühr zahlen, angeblich für Zoll oder die Adresse.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Typische Fake-Zeichen",
+    "items": [
+     "Link auf fremde Seite",
+     "Kleine Gebühr verlangt",
+     "Zeitdruck"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Laut Verbraucherzentrale verlangen Paketdienste keine Vorauszahlung.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "warn",
+    "title": "Typische Fake-Zeichen",
+    "items": [
+     "Link auf fremde Seite",
+     "Kleine Gebühr verlangt",
+     "Zeitdruck"
+    ]
+   }
+  },
+  {
+   "text": "Also nicht tippen, Nachricht löschen und die Sendung selbst in der App prüfen.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "So reagierst du",
+    "items": [
+     "Link nicht antippen",
+     "SMS löschen",
+     "Sendung selbst prüfen"
+    ]
+   }
+  },
+  {
+   "text": "Schick das jemandem, der gerade auf ein Paket wartet.",
+   "pose": "neutral"
+  }
+ ]
+}
