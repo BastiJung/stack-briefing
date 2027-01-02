@@ -1,0 +1,63 @@
+{
+ "slug": "2027-01-08_devops_vaultwarden-compose",
+ "theme": "devops",
+ "layout": "dunkel",
+ "date": "",
+ "sources": [
+  "Vaultwarden Wiki, Using Docker Compose",
+  "Vaultwarden Wiki, Hardening Guide"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "prompt": "$ docker compose up -d",
+   "title": "Vaultwarden selbst hosten. <em>Aber dicht.</em>",
+   "sub": "Dein eigener Passwortmanager in einer Compose-Datei. Eine Zeile entscheidet, ob Fremde ein Konto anlegen können.",
+   "hero": "5",
+   "hero_label": "Zeilen docker-compose.yml"
+  },
+  {
+   "type": "points",
+   "kicker": "// 01 + 02",
+   "title": "Image und <em>Tresor</em>",
+   "points": [
+    "<code>image: vaultwarden/server:latest</code> holt das offizielle Image",
+    "<code>./vw-data:/data</code> ist der Ordner mit deinen Daten",
+    "Genau dieser Ordner gehört in dein Backup"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// 03 + 04",
+   "title": "Nur über den <em>Proxy</em>",
+   "points": [
+    "Port an <code>127.0.0.1</code> binden, dann kommt nur dein Reverse Proxy ran",
+    "<code>DOMAIN</code> mit https setzen, laut Wiki Pflicht hinter einem Reverse Proxy",
+    "Ohne https-Domain machen zum Beispiel Anhänge Probleme"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// 05",
+   "title": "Fremde <em>aussperren</em>",
+   "points": [
+    "Ab Werk darf sich jeder ohne Einladung registrieren",
+    "Erst dein eigenes Konto anlegen, dann <code>SIGNUPS_ALLOWED: \"false\"</code>",
+    "Danach mit <code>docker compose up -d</code> neu starten",
+    "<b>Wichtig</b>, vergiss den Schritt nicht, sonst steht dein Tresor offen"
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "// copy & paste",
+   "title": "Alles <em>zusammen</em>",
+   "points": [],
+   "term": "<span class=k>services:</span>\n  vaultwarden:\n    image: vaultwarden/server:latest\n    restart: always\n    environment:\n      DOMAIN: \"https://vault.example.de\"\n      SIGNUPS_ALLOWED: \"false\"\n    volumes:\n      - ./vw-data:/data\n    ports:\n      - 127.0.0.1:11001:80\n<span class=c># Domain ist ein Beispiel\n# Konto vor dem false anlegen</span>"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir die <em>5 Zeilen</em>",
+   "sub": "Für den Tag, an dem du deinen eigenen Tresor aufsetzt."
+  }
+ ]
+}
