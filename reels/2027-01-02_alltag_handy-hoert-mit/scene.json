@@ -1,0 +1,99 @@
+{
+ "audio": "voice.m4a",
+ "category": "ALLTAG",
+ "category_color": "#FBBF24",
+ "cover_image": "cover.png",
+ "cover_image_bg": "cover_bg.png",
+ "cover_title": "Hört dein Handy mit für Werbung?",
+ "sentences": [
+  {
+   "text": "Du redest über Laufschuhe und kurz danach kommt Werbung dafür.",
+   "pose": "staunen"
+  },
+  {
+   "text": "Hört dein Handy heimlich mit?",
+   "pose": "denken"
+  },
+  {
+   "text": "Forscher haben über siebzehntausend beliebte Android-Apps geprüft.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "check",
+    "title": "Studie mit Android-Apps",
+    "items": [
+     "17.000 Apps geprüft",
+     "Mikrofon nie heimlich an"
+    ],
+    "note": "Northeastern University"
+   }
+  },
+  {
+   "text": "Keine einzige hat heimlich das Mikrofon eingeschaltet.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "check",
+    "title": "Studie mit Android-Apps",
+    "items": [
+     "17.000 Apps geprüft",
+     "Mikrofon nie heimlich an"
+    ],
+    "note": "Northeastern University"
+   }
+  },
+  {
+   "text": "Eine App hat aber heimlich den Bildschirm gefilmt und an eine Analysefirma geschickt.",
+   "pose": "warnen",
+   "panel": {
+    "style": "warn",
+    "title": "Stattdessen gefunden",
+    "items": [
+     "Bildschirm gefilmt",
+     "An Analysefirma geschickt"
+    ]
+   },
+   "warn": true
+  },
+  {
+   "text": "Für passende Werbung reicht meist die Werbe-ID deines Handys.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Die Werbe-ID",
+    "items": [
+     "Steckt in jedem Handy",
+     "Bündelt dein Verhalten"
+    ],
+    "note": "Laut Verbraucherzentrale"
+   }
+  },
+  {
+   "text": "Darüber bündeln Werbenetzwerke vieles, was du in Apps und im Netz machst.",
+   "pose": "sprechen",
+   "panel": {
+    "style": "list",
+    "title": "Die Werbe-ID",
+    "items": [
+     "Steckt in jedem Handy",
+     "Bündelt dein Verhalten"
+    ],
+    "note": "Laut Verbraucherzentrale"
+   }
+  },
+  {
+   "text": "Am iPhone stellst du das unter Datenschutz und Tracking ab, bei Android in den Google-Einstellungen unter Werbung.",
+   "pose": "zeigen",
+   "panel": {
+    "style": "numbered",
+    "title": "Tracking abstellen",
+    "items": [
+     "iPhone Datenschutz, Tracking",
+     "Android Google, Werbung"
+    ]
+   }
+  },
+  {
+   "text": "Wobei hattest du schon mal so eine verdächtig passende Werbung?",
+   "pose": "neutral"
+  }
+ ]
+}
