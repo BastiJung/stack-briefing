@@ -1,0 +1,64 @@
+{
+ "slug": "2027-01-07_devops_tailscale-subnet-router",
+ "theme": "devops",
+ "layout": "linienplan",
+ "date": "",
+ "sources": [
+  "Tailscale, Subnet routers"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Von unterwegs ins Heimnetz",
+   "text": "Ein Rechner zu Hause als Subnet Router. NAS und Drucker brauchen kein Tailscale.",
+   "start": "Dein Handy"
+  },
+  {
+   "type": "points",
+   "title": "Halt 1<br>Tailnet",
+   "text": "Dein Handy ist bei Tailscale angemeldet und erreicht so den Rechner zu Hause.",
+   "chip": "100.64.0.0/10",
+   "note": "Android und iOS übernehmen Routen von selbst"
+  },
+  {
+   "type": "points",
+   "title": "Halt 2<br>Subnet Router",
+   "text": "Ein Linux-Rechner zu Hause meldet dein Heimnetz an und reicht die Pakete weiter.",
+   "chip": "192.168.1.0/24",
+   "note": "Vorher IP-Weiterleitung in 99-tailscale.conf einschalten"
+  },
+  {
+   "type": "points",
+   "title": "Halt 3<br>Freigabe",
+   "text": "In der Admin-Konsole unter Machines die Route prüfen und speichern.",
+   "chip": "Subnets, Review",
+   "note": "Dazu eine Zugriffsregel für das Netz anlegen"
+  },
+  {
+   "type": "points",
+   "title": "Endstation<br>NAS",
+   "text": "NAS, Drucker oder Router erreichst du jetzt über ihre normale Adresse.",
+   "chip": "192.168.1.20",
+   "note": "Diese Geräte brauchen selbst kein Tailscale"
+  },
+  {
+   "type": "outro",
+   "title": "Speicher dir den Plan",
+   "schritte": [
+    [
+     "Weiterleitung laden",
+     "sysctl -p /etc/sysctl.d/99-tailscale.conf"
+    ],
+    [
+     "Netz anmelden",
+     "tailscale set --advertise-routes=192.168.1.0/24"
+    ],
+    [
+     "Linux-Client",
+     "tailscale set --accept-routes"
+    ]
+   ],
+   "pose": "zeigen"
+  }
+ ]
+}
